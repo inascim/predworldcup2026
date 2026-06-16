@@ -1,0 +1,5474 @@
+home_team,home_goals,away_goals,away_team,league
+Arsenal,2,2,AVL,Premier League
+Arsenal,1,2,BOU,Premier League
+Arsenal,1,1,BRE,Premier League
+Arsenal,1,1,BHA,Premier League
+Arsenal,1,0,CHE,Premier League
+Arsenal,2,2,CRY,Premier League
+Arsenal,0,0,EVE,Premier League
+Arsenal,2,1,FUL,Premier League
+Arsenal,1,0,IPS,Premier League
+Arsenal,4,2,LEI,Premier League
+Arsenal,2,2,LIV,Premier League
+Arsenal,5,1,MCI,Premier League
+Arsenal,2,0,MUN,Premier League
+Arsenal,1,0,NEW,Premier League
+Arsenal,3,0,NFO,Premier League
+Arsenal,3,1,SOU,Premier League
+Arsenal,2,1,TOT,Premier League
+Arsenal,0,1,WHU,Premier League
+Arsenal,2,0,WOL,Premier League
+Aston Villa,0,2,ARS,Premier League
+Aston Villa,1,1,BOU,Premier League
+Aston Villa,3,1,BRE,Premier League
+Aston Villa,2,2,BHA,Premier League
+Aston Villa,2,1,CHE,Premier League
+Aston Villa,2,2,CRY,Premier League
+Aston Villa,3,2,EVE,Premier League
+Aston Villa,1,0,FUL,Premier League
+Aston Villa,1,1,IPS,Premier League
+Aston Villa,2,1,LEI,Premier League
+Aston Villa,2,2,LIV,Premier League
+Aston Villa,2,1,MCI,Premier League
+Aston Villa,0,0,MUN,Premier League
+Aston Villa,4,1,NEW,Premier League
+Aston Villa,2,1,NFO,Premier League
+Aston Villa,1,0,SOU,Premier League
+Aston Villa,2,0,TOT,Premier League
+Aston Villa,1,1,WHU,Premier League
+Aston Villa,3,1,WOL,Premier League
+Bournemouth,2,0,ARS,Premier League
+Bournemouth,0,1,AVL,Premier League
+Bournemouth,1,2,BRE,Premier League
+Bournemouth,1,2,BHA,Premier League
+Bournemouth,0,1,CHE,Premier League
+Bournemouth,0,0,CRY,Premier League
+Bournemouth,1,0,EVE,Premier League
+Bournemouth,1,0,FUL,Premier League
+Bournemouth,1,2,IPS,Premier League
+Bournemouth,2,0,LEI,Premier League
+Bournemouth,0,2,LIV,Premier League
+Bournemouth,2,1,MCI,Premier League
+Bournemouth,1,1,MUN,Premier League
+Bournemouth,1,1,NEW,Premier League
+Bournemouth,5,0,NFO,Premier League
+Bournemouth,3,1,SOU,Premier League
+Bournemouth,1,0,TOT,Premier League
+Bournemouth,1,1,WHU,Premier League
+Bournemouth,0,1,WOL,Premier League
+Brentford,1,3,ARS,Premier League
+Brentford,0,1,AVL,Premier League
+Brentford,3,2,BOU,Premier League
+Brentford,4,2,BHA,Premier League
+Brentford,0,0,CHE,Premier League
+Brentford,2,1,CRY,Premier League
+Brentford,1,1,EVE,Premier League
+Brentford,2,3,FUL,Premier League
+Brentford,4,3,IPS,Premier League
+Brentford,4,1,LEI,Premier League
+Brentford,0,2,LIV,Premier League
+Brentford,2,2,MCI,Premier League
+Brentford,4,3,MUN,Premier League
+Brentford,4,2,NEW,Premier League
+Brentford,0,2,NFO,Premier League
+Brentford,3,1,SOU,Premier League
+Brentford,0,2,TOT,Premier League
+Brentford,1,1,WHU,Premier League
+Brentford,5,3,WOL,Premier League
+Brighton & Hove Albion,1,1,ARS,Premier League
+Brighton & Hove Albion,0,3,AVL,Premier League
+Brighton & Hove Albion,2,1,BOU,Premier League
+Brighton & Hove Albion,0,0,BRE,Premier League
+Brighton & Hove Albion,3,0,CHE,Premier League
+Brighton & Hove Albion,1,3,CRY,Premier League
+Brighton & Hove Albion,0,1,EVE,Premier League
+Brighton & Hove Albion,2,1,FUL,Premier League
+Brighton & Hove Albion,0,0,IPS,Premier League
+Brighton & Hove Albion,2,2,LEI,Premier League
+Brighton & Hove Albion,3,2,LIV,Premier League
+Brighton & Hove Albion,2,1,MCI,Premier League
+Brighton & Hove Albion,2,1,MUN,Premier League
+Brighton & Hove Albion,1,1,NEW,Premier League
+Brighton & Hove Albion,2,2,NFO,Premier League
+Brighton & Hove Albion,1,1,SOU,Premier League
+Brighton & Hove Albion,3,2,TOT,Premier League
+Brighton & Hove Albion,3,2,WHU,Premier League
+Brighton & Hove Albion,2,2,WOL,Premier League
+Chelsea,1,1,ARS,Premier League
+Chelsea,3,0,AVL,Premier League
+Chelsea,2,2,BOU,Premier League
+Chelsea,2,1,BRE,Premier League
+Chelsea,4,2,BHA,Premier League
+Chelsea,1,1,CRY,Premier League
+Chelsea,1,0,EVE,Premier League
+Chelsea,1,2,FUL,Premier League
+Chelsea,2,2,IPS,Premier League
+Chelsea,1,0,LEI,Premier League
+Chelsea,3,1,LIV,Premier League
+Chelsea,0,2,MCI,Premier League
+Chelsea,1,0,MUN,Premier League
+Chelsea,2,1,NEW,Premier League
+Chelsea,1,1,NFO,Premier League
+Chelsea,4,0,SOU,Premier League
+Chelsea,1,0,TOT,Premier League
+Chelsea,2,1,WHU,Premier League
+Chelsea,3,1,WOL,Premier League
+Crystal Palace,1,5,ARS,Premier League
+Crystal Palace,4,1,AVL,Premier League
+Crystal Palace,0,0,BOU,Premier League
+Crystal Palace,1,2,BRE,Premier League
+Crystal Palace,2,1,BHA,Premier League
+Crystal Palace,1,1,CHE,Premier League
+Crystal Palace,1,2,EVE,Premier League
+Crystal Palace,0,2,FUL,Premier League
+Crystal Palace,1,0,IPS,Premier League
+Crystal Palace,2,2,LEI,Premier League
+Crystal Palace,0,1,LIV,Premier League
+Crystal Palace,2,2,MCI,Premier League
+Crystal Palace,0,0,MUN,Premier League
+Crystal Palace,1,1,NEW,Premier League
+Crystal Palace,1,1,NFO,Premier League
+Crystal Palace,2,1,SOU,Premier League
+Crystal Palace,1,0,TOT,Premier League
+Crystal Palace,0,2,WHU,Premier League
+Crystal Palace,4,2,WOL,Premier League
+Everton,1,1,ARS,Premier League
+Everton,0,1,AVL,Premier League
+Everton,2,3,BOU,Premier League
+Everton,0,0,BRE,Premier League
+Everton,0,3,BHA,Premier League
+Everton,0,0,CHE,Premier League
+Everton,2,1,CRY,Premier League
+Everton,1,1,FUL,Premier League
+Everton,2,2,IPS,Premier League
+Everton,4,0,LEI,Premier League
+Everton,2,2,LIV,Premier League
+Everton,0,2,MCI,Premier League
+Everton,2,2,MUN,Premier League
+Everton,0,0,NEW,Premier League
+Everton,0,2,NFO,Premier League
+Everton,2,0,SOU,Premier League
+Everton,3,2,TOT,Premier League
+Everton,1,1,WHU,Premier League
+Everton,4,0,WOL,Premier League
+Fulham,1,1,ARS,Premier League
+Fulham,1,3,AVL,Premier League
+Fulham,2,2,BOU,Premier League
+Fulham,2,1,BRE,Premier League
+Fulham,3,1,BHA,Premier League
+Fulham,1,2,CHE,Premier League
+Fulham,0,2,CRY,Premier League
+Fulham,1,3,EVE,Premier League
+Fulham,2,2,IPS,Premier League
+Fulham,2,1,LEI,Premier League
+Fulham,3,2,LIV,Premier League
+Fulham,0,2,MCI,Premier League
+Fulham,0,1,MUN,Premier League
+Fulham,3,1,NEW,Premier League
+Fulham,2,1,NFO,Premier League
+Fulham,0,0,SOU,Premier League
+Fulham,2,0,TOT,Premier League
+Fulham,1,1,WHU,Premier League
+Fulham,1,4,WOL,Premier League
+Ipswich Town,0,4,ARS,Premier League
+Ipswich Town,2,2,AVL,Premier League
+Ipswich Town,1,2,BOU,Premier League
+Ipswich Town,0,1,BRE,Premier League
+Ipswich Town,0,2,BHA,Premier League
+Ipswich Town,2,0,CHE,Premier League
+Ipswich Town,0,1,CRY,Premier League
+Ipswich Town,0,2,EVE,Premier League
+Ipswich Town,1,1,FUL,Premier League
+Ipswich Town,1,1,LEI,Premier League
+Ipswich Town,0,2,LIV,Premier League
+Ipswich Town,0,6,MCI,Premier League
+Ipswich Town,1,1,MUN,Premier League
+Ipswich Town,0,4,NEW,Premier League
+Ipswich Town,2,4,NFO,Premier League
+Ipswich Town,1,2,SOU,Premier League
+Ipswich Town,1,4,TOT,Premier League
+Ipswich Town,1,3,WHU,Premier League
+Ipswich Town,1,2,WOL,Premier League
+Leicester City,0,2,ARS,Premier League
+Leicester City,1,2,AVL,Premier League
+Leicester City,1,0,BOU,Premier League
+Leicester City,0,4,BRE,Premier League
+Leicester City,2,2,BHA,Premier League
+Leicester City,1,2,CHE,Premier League
+Leicester City,0,2,CRY,Premier League
+Leicester City,1,1,EVE,Premier League
+Leicester City,0,2,FUL,Premier League
+Leicester City,2,0,IPS,Premier League
+Leicester City,0,1,LIV,Premier League
+Leicester City,0,2,MCI,Premier League
+Leicester City,0,3,MUN,Premier League
+Leicester City,0,3,NEW,Premier League
+Leicester City,1,3,NFO,Premier League
+Leicester City,2,0,SOU,Premier League
+Leicester City,1,1,TOT,Premier League
+Leicester City,3,1,WHU,Premier League
+Leicester City,0,3,WOL,Premier League
+Liverpool,2,2,ARS,Premier League
+Liverpool,2,0,AVL,Premier League
+Liverpool,3,0,BOU,Premier League
+Liverpool,2,0,BRE,Premier League
+Liverpool,2,1,BHA,Premier League
+Liverpool,2,1,CHE,Premier League
+Liverpool,1,1,CRY,Premier League
+Liverpool,1,0,EVE,Premier League
+Liverpool,2,2,FUL,Premier League
+Liverpool,4,1,IPS,Premier League
+Liverpool,3,1,LEI,Premier League
+Liverpool,2,0,MCI,Premier League
+Liverpool,2,2,MUN,Premier League
+Liverpool,2,0,NEW,Premier League
+Liverpool,0,1,NFO,Premier League
+Liverpool,3,1,SOU,Premier League
+Liverpool,5,1,TOT,Premier League
+Liverpool,2,1,WHU,Premier League
+Liverpool,2,1,WOL,Premier League
+Manchester City,2,2,ARS,Premier League
+Manchester City,2,1,AVL,Premier League
+Manchester City,3,1,BOU,Premier League
+Manchester City,2,1,BRE,Premier League
+Manchester City,2,2,BHA,Premier League
+Manchester City,3,1,CHE,Premier League
+Manchester City,5,2,CRY,Premier League
+Manchester City,1,1,EVE,Premier League
+Manchester City,3,2,FUL,Premier League
+Manchester City,4,1,IPS,Premier League
+Manchester City,2,0,LEI,Premier League
+Manchester City,0,2,LIV,Premier League
+Manchester City,1,2,MUN,Premier League
+Manchester City,4,0,NEW,Premier League
+Manchester City,3,0,NFO,Premier League
+Manchester City,1,0,SOU,Premier League
+Manchester City,0,4,TOT,Premier League
+Manchester City,4,1,WHU,Premier League
+Manchester City,1,0,WOL,Premier League
+Manchester United,1,1,ARS,Premier League
+Manchester United,2,0,AVL,Premier League
+Manchester United,0,3,BOU,Premier League
+Manchester United,2,1,BRE,Premier League
+Manchester United,1,3,BHA,Premier League
+Manchester United,1,1,CHE,Premier League
+Manchester United,0,2,CRY,Premier League
+Manchester United,4,0,EVE,Premier League
+Manchester United,1,0,FUL,Premier League
+Manchester United,3,2,IPS,Premier League
+Manchester United,3,0,LEI,Premier League
+Manchester United,0,3,LIV,Premier League
+Manchester United,0,0,MCI,Premier League
+Manchester United,0,2,NEW,Premier League
+Manchester United,2,3,NFO,Premier League
+Manchester United,3,1,SOU,Premier League
+Manchester United,0,3,TOT,Premier League
+Manchester United,0,2,WHU,Premier League
+Manchester United,0,1,WOL,Premier League
+Newcastle United,1,0,ARS,Premier League
+Newcastle United,3,0,AVL,Premier League
+Newcastle United,1,4,BOU,Premier League
+Newcastle United,2,1,BRE,Premier League
+Newcastle United,0,1,BHA,Premier League
+Newcastle United,2,0,CHE,Premier League
+Newcastle United,5,0,CRY,Premier League
+Newcastle United,0,1,EVE,Premier League
+Newcastle United,1,2,FUL,Premier League
+Newcastle United,3,0,IPS,Premier League
+Newcastle United,4,0,LEI,Premier League
+Newcastle United,3,3,LIV,Premier League
+Newcastle United,1,1,MCI,Premier League
+Newcastle United,4,1,MUN,Premier League
+Newcastle United,4,3,NFO,Premier League
+Newcastle United,1,0,SOU,Premier League
+Newcastle United,2,1,TOT,Premier League
+Newcastle United,0,2,WHU,Premier League
+Newcastle United,3,0,WOL,Premier League
+Nottingham Forest,0,0,ARS,Premier League
+Nottingham Forest,2,1,AVL,Premier League
+Nottingham Forest,1,1,BOU,Premier League
+Nottingham Forest,0,2,BRE,Premier League
+Nottingham Forest,7,0,BHA,Premier League
+Nottingham Forest,0,1,CHE,Premier League
+Nottingham Forest,1,0,CRY,Premier League
+Nottingham Forest,0,1,EVE,Premier League
+Nottingham Forest,0,1,FUL,Premier League
+Nottingham Forest,1,0,IPS,Premier League
+Nottingham Forest,2,2,LEI,Premier League
+Nottingham Forest,1,1,LIV,Premier League
+Nottingham Forest,1,0,MCI,Premier League
+Nottingham Forest,1,0,MUN,Premier League
+Nottingham Forest,1,3,NEW,Premier League
+Nottingham Forest,3,2,SOU,Premier League
+Nottingham Forest,1,0,TOT,Premier League
+Nottingham Forest,3,0,WHU,Premier League
+Nottingham Forest,1,1,WOL,Premier League
+Southampton,1,2,ARS,Premier League
+Southampton,0,3,AVL,Premier League
+Southampton,1,3,BOU,Premier League
+Southampton,0,5,BRE,Premier League
+Southampton,0,4,BHA,Premier League
+Southampton,1,5,CHE,Premier League
+Southampton,1,1,CRY,Premier League
+Southampton,1,0,EVE,Premier League
+Southampton,1,2,FUL,Premier League
+Southampton,1,1,IPS,Premier League
+Southampton,2,3,LEI,Premier League
+Southampton,2,3,LIV,Premier League
+Southampton,0,0,MCI,Premier League
+Southampton,0,3,MUN,Premier League
+Southampton,1,3,NEW,Premier League
+Southampton,0,1,NFO,Premier League
+Southampton,0,5,TOT,Premier League
+Southampton,0,1,WHU,Premier League
+Southampton,1,2,WOL,Premier League
+Tottenham Hotspur,0,1,ARS,Premier League
+Tottenham Hotspur,4,1,AVL,Premier League
+Tottenham Hotspur,2,2,BOU,Premier League
+Tottenham Hotspur,3,1,BRE,Premier League
+Tottenham Hotspur,1,4,BHA,Premier League
+Tottenham Hotspur,3,4,CHE,Premier League
+Tottenham Hotspur,0,2,CRY,Premier League
+Tottenham Hotspur,4,0,EVE,Premier League
+Tottenham Hotspur,1,1,FUL,Premier League
+Tottenham Hotspur,1,2,IPS,Premier League
+Tottenham Hotspur,1,2,LEI,Premier League
+Tottenham Hotspur,3,6,LIV,Premier League
+Tottenham Hotspur,0,1,MCI,Premier League
+Tottenham Hotspur,1,0,MUN,Premier League
+Tottenham Hotspur,1,2,NEW,Premier League
+Tottenham Hotspur,1,2,NFO,Premier League
+Tottenham Hotspur,3,1,SOU,Premier League
+Tottenham Hotspur,4,1,WHU,Premier League
+Tottenham Hotspur,2,2,WOL,Premier League
+West Ham United,2,5,ARS,Premier League
+West Ham United,1,2,AVL,Premier League
+West Ham United,2,2,BOU,Premier League
+West Ham United,0,1,BRE,Premier League
+West Ham United,1,1,BHA,Premier League
+West Ham United,0,3,CHE,Premier League
+West Ham United,0,2,CRY,Premier League
+West Ham United,0,0,EVE,Premier League
+West Ham United,3,2,FUL,Premier League
+West Ham United,4,1,IPS,Premier League
+West Ham United,2,0,LEI,Premier League
+West Ham United,0,5,LIV,Premier League
+West Ham United,1,3,MCI,Premier League
+West Ham United,2,1,MUN,Premier League
+West Ham United,0,1,NEW,Premier League
+West Ham United,1,2,NFO,Premier League
+West Ham United,1,1,SOU,Premier League
+West Ham United,1,1,TOT,Premier League
+West Ham United,2,1,WOL,Premier League
+Wolverhampton Wanderers,0,1,ARS,Premier League
+Wolverhampton Wanderers,2,0,AVL,Premier League
+Wolverhampton Wanderers,2,4,BOU,Premier League
+Wolverhampton Wanderers,1,1,BRE,Premier League
+Wolverhampton Wanderers,0,2,BHA,Premier League
+Wolverhampton Wanderers,2,6,CHE,Premier League
+Wolverhampton Wanderers,2,2,CRY,Premier League
+Wolverhampton Wanderers,1,1,EVE,Premier League
+Wolverhampton Wanderers,1,2,FUL,Premier League
+Wolverhampton Wanderers,1,2,IPS,Premier League
+Wolverhampton Wanderers,3,0,LEI,Premier League
+Wolverhampton Wanderers,1,2,LIV,Premier League
+Wolverhampton Wanderers,1,2,MCI,Premier League
+Wolverhampton Wanderers,2,0,MUN,Premier League
+Wolverhampton Wanderers,1,2,NEW,Premier League
+Wolverhampton Wanderers,0,3,NFO,Premier League
+Wolverhampton Wanderers,2,0,SOU,Premier League
+Wolverhampton Wanderers,4,2,TOT,Premier League
+Wolverhampton Wanderers,1,0,WHU,Premier League
+Alavés,1,1,ATH,La Liga
+Alavés,0,0,ATM,La Liga
+Alavés,0,3,BAR,La Liga
+Alavés,1,1,CEL,La Liga
+Alavés,0,1,ESP,La Liga
+Alavés,0,1,GET,La Liga
+Alavés,0,1,GIR,La Liga
+Alavés,2,0,LPA,La Liga
+Alavés,1,1,LEG,La Liga
+Alavés,1,0,MLL,La Liga
+Alavés,1,1,OSA,La Liga
+Alavés,0,2,RAY,La Liga
+Alavés,0,0,BET,La Liga
+Alavés,0,1,RMA,La Liga
+Alavés,1,0,RSO,La Liga
+Alavés,2,1,SEV,La Liga
+Alavés,1,0,VAL,La Liga
+Alavés,2,3,VLL,La Liga
+Alavés,1,0,VIL,La Liga
+Athletic Bilbao,1,0,ALA,La Liga
+Athletic Bilbao,0,1,ATM,La Liga
+Athletic Bilbao,0,3,BAR,La Liga
+Athletic Bilbao,3,1,CEL,La Liga
+Athletic Bilbao,4,1,ESP,La Liga
+Athletic Bilbao,1,1,GET,La Liga
+Athletic Bilbao,3,0,GIR,La Liga
+Athletic Bilbao,1,0,LPA,La Liga
+Athletic Bilbao,0,0,LEG,La Liga
+Athletic Bilbao,1,1,MLL,La Liga
+Athletic Bilbao,0,0,OSA,La Liga
+Athletic Bilbao,3,1,RAY,La Liga
+Athletic Bilbao,1,1,BET,La Liga
+Athletic Bilbao,2,1,RMA,La Liga
+Athletic Bilbao,1,0,RSO,La Liga
+Athletic Bilbao,1,1,SEV,La Liga
+Athletic Bilbao,1,0,VAL,La Liga
+Athletic Bilbao,7,1,VLL,La Liga
+Athletic Bilbao,2,0,VIL,La Liga
+Atlético Madrid,2,1,ALA,La Liga
+Atlético Madrid,1,0,ATH,La Liga
+Atlético Madrid,2,4,BAR,La Liga
+Atlético Madrid,1,1,CEL,La Liga
+Atlético Madrid,0,0,ESP,La Liga
+Atlético Madrid,1,0,GET,La Liga
+Atlético Madrid,3,0,GIR,La Liga
+Atlético Madrid,2,0,LPA,La Liga
+Atlético Madrid,3,1,LEG,La Liga
+Atlético Madrid,2,0,MLL,La Liga
+Atlético Madrid,1,0,OSA,La Liga
+Atlético Madrid,3,0,RAY,La Liga
+Atlético Madrid,4,1,BET,La Liga
+Atlético Madrid,1,1,RMA,La Liga
+Atlético Madrid,4,0,RSO,La Liga
+Atlético Madrid,4,3,SEV,La Liga
+Atlético Madrid,3,0,VAL,La Liga
+Atlético Madrid,4,2,VLL,La Liga
+Atlético Madrid,1,1,VIL,La Liga
+Barcelona,1,0,ALA,La Liga
+Barcelona,2,1,ATH,La Liga
+Barcelona,1,2,ATM,La Liga
+Barcelona,4,3,CEL,La Liga
+Barcelona,3,1,ESP,La Liga
+Barcelona,1,0,GET,La Liga
+Barcelona,4,1,GIR,La Liga
+Barcelona,1,2,LPA,La Liga
+Barcelona,0,1,LEG,La Liga
+Barcelona,1,0,MLL,La Liga
+Barcelona,3,0,OSA,La Liga
+Barcelona,1,0,RAY,La Liga
+Barcelona,1,1,BET,La Liga
+Barcelona,4,3,RMA,La Liga
+Barcelona,4,0,RSO,La Liga
+Barcelona,5,1,SEV,La Liga
+Barcelona,7,1,VAL,La Liga
+Barcelona,7,0,VLL,La Liga
+Barcelona,2,3,VIL,La Liga
+Celta Vigo,2,1,ALA,La Liga
+Celta Vigo,1,2,ATH,La Liga
+Celta Vigo,0,1,ATM,La Liga
+Celta Vigo,2,2,BAR,La Liga
+Celta Vigo,0,2,ESP,La Liga
+Celta Vigo,1,0,GET,La Liga
+Celta Vigo,1,1,GIR,La Liga
+Celta Vigo,1,1,LPA,La Liga
+Celta Vigo,2,1,LEG,La Liga
+Celta Vigo,2,0,MLL,La Liga
+Celta Vigo,1,0,OSA,La Liga
+Celta Vigo,1,2,RAY,La Liga
+Celta Vigo,3,2,BET,La Liga
+Celta Vigo,1,2,RMA,La Liga
+Celta Vigo,2,0,RSO,La Liga
+Celta Vigo,3,2,SEV,La Liga
+Celta Vigo,3,1,VAL,La Liga
+Celta Vigo,3,1,VLL,La Liga
+Celta Vigo,3,0,VIL,La Liga
+Espanyol,3,2,ALA,La Liga
+Espanyol,1,1,ATH,La Liga
+Espanyol,1,1,ATM,La Liga
+Espanyol,0,2,BAR,La Liga
+Espanyol,3,1,CEL,La Liga
+Espanyol,1,0,GET,La Liga
+Espanyol,1,1,GIR,La Liga
+Espanyol,2,0,LPA,La Liga
+Espanyol,1,1,LEG,La Liga
+Espanyol,2,1,MLL,La Liga
+Espanyol,0,0,OSA,La Liga
+Espanyol,2,1,RAY,La Liga
+Espanyol,1,2,BET,La Liga
+Espanyol,1,0,RMA,La Liga
+Espanyol,0,1,RSO,La Liga
+Espanyol,0,2,SEV,La Liga
+Espanyol,1,1,VAL,La Liga
+Espanyol,2,1,VLL,La Liga
+Espanyol,1,2,VIL,La Liga
+Getafe,2,0,ALA,La Liga
+Getafe,0,2,ATH,La Liga
+Getafe,2,1,ATM,La Liga
+Getafe,1,1,BAR,La Liga
+Getafe,1,2,CEL,La Liga
+Getafe,1,0,ESP,La Liga
+Getafe,0,1,GIR,La Liga
+Getafe,1,3,LPA,La Liga
+Getafe,1,1,LEG,La Liga
+Getafe,0,1,MLL,La Liga
+Getafe,1,1,OSA,La Liga
+Getafe,0,0,RAY,La Liga
+Getafe,1,2,BET,La Liga
+Getafe,0,1,RMA,La Liga
+Getafe,0,0,RSO,La Liga
+Getafe,0,0,SEV,La Liga
+Getafe,1,1,VAL,La Liga
+Getafe,2,0,VLL,La Liga
+Getafe,1,2,VIL,La Liga
+Girona,0,1,ALA,La Liga
+Girona,2,1,ATH,La Liga
+Girona,0,4,ATM,La Liga
+Girona,1,4,BAR,La Liga
+Girona,2,2,CEL,La Liga
+Girona,4,1,ESP,La Liga
+Girona,1,2,GET,La Liga
+Girona,2,1,LPA,La Liga
+Girona,4,3,LEG,La Liga
+Girona,1,0,MLL,La Liga
+Girona,4,0,OSA,La Liga
+Girona,0,0,RAY,La Liga
+Girona,1,3,BET,La Liga
+Girona,0,3,RMA,La Liga
+Girona,0,1,RSO,La Liga
+Girona,1,2,SEV,La Liga
+Girona,1,1,VAL,La Liga
+Girona,3,0,VLL,La Liga
+Girona,0,1,VIL,La Liga
+Las Palmas,2,2,ALA,La Liga
+Las Palmas,2,3,ATH,La Liga
+Las Palmas,1,0,ATM,La Liga
+Las Palmas,0,2,BAR,La Liga
+Las Palmas,0,1,CEL,La Liga
+Las Palmas,1,0,ESP,La Liga
+Las Palmas,1,2,GET,La Liga
+Las Palmas,1,0,GIR,La Liga
+Las Palmas,0,1,LEG,La Liga
+Las Palmas,2,3,MLL,La Liga
+Las Palmas,1,1,OSA,La Liga
+Las Palmas,0,1,RAY,La Liga
+Las Palmas,1,1,BET,La Liga
+Las Palmas,1,1,RMA,La Liga
+Las Palmas,1,3,RSO,La Liga
+Las Palmas,2,2,SEV,La Liga
+Las Palmas,2,3,VAL,La Liga
+Las Palmas,2,1,VLL,La Liga
+Las Palmas,1,2,VIL,La Liga
+Leganés,3,3,ALA,La Liga
+Leganés,0,2,ATH,La Liga
+Leganés,1,0,ATM,La Liga
+Leganés,0,1,BAR,La Liga
+Leganés,3,0,CEL,La Liga
+Leganés,3,2,ESP,La Liga
+Leganés,1,0,GET,La Liga
+Leganés,1,1,GIR,La Liga
+Leganés,2,1,LPA,La Liga
+Leganés,0,1,MLL,La Liga
+Leganés,1,1,OSA,La Liga
+Leganés,0,1,RAY,La Liga
+Leganés,2,3,BET,La Liga
+Leganés,0,3,RMA,La Liga
+Leganés,0,3,RSO,La Liga
+Leganés,1,0,SEV,La Liga
+Leganés,0,0,VAL,La Liga
+Leganés,3,0,VLL,La Liga
+Leganés,2,5,VIL,La Liga
+Mallorca,1,1,ALA,La Liga
+Mallorca,0,0,ATH,La Liga
+Mallorca,0,1,ATM,La Liga
+Mallorca,1,5,BAR,La Liga
+Mallorca,1,2,CEL,La Liga
+Mallorca,2,1,ESP,La Liga
+Mallorca,1,2,GET,La Liga
+Mallorca,2,1,GIR,La Liga
+Mallorca,3,1,LPA,La Liga
+Mallorca,0,0,LEG,La Liga
+Mallorca,1,1,OSA,La Liga
+Mallorca,1,0,RAY,La Liga
+Mallorca,0,1,BET,La Liga
+Mallorca,1,1,RMA,La Liga
+Mallorca,1,0,RSO,La Liga
+Mallorca,0,0,SEV,La Liga
+Mallorca,2,1,VAL,La Liga
+Mallorca,2,1,VLL,La Liga
+Mallorca,1,2,VIL,La Liga
+Osasuna,2,2,ALA,La Liga
+Osasuna,1,2,ATH,La Liga
+Osasuna,2,0,ATM,La Liga
+Osasuna,4,2,BAR,La Liga
+Osasuna,3,2,CEL,La Liga
+Osasuna,2,0,ESP,La Liga
+Osasuna,1,2,GET,La Liga
+Osasuna,2,1,GIR,La Liga
+Osasuna,2,1,LPA,La Liga
+Osasuna,1,1,LEG,La Liga
+Osasuna,1,0,MLL,La Liga
+Osasuna,1,1,RAY,La Liga
+Osasuna,1,2,BET,La Liga
+Osasuna,1,1,RMA,La Liga
+Osasuna,2,1,RSO,La Liga
+Osasuna,1,0,SEV,La Liga
+Osasuna,3,3,VAL,La Liga
+Osasuna,1,0,VLL,La Liga
+Osasuna,2,2,VIL,La Liga
+Rayo Vallecano,1,0,ALA,La Liga
+Rayo Vallecano,1,2,ATH,La Liga
+Rayo Vallecano,1,1,ATM,La Liga
+Rayo Vallecano,1,2,BAR,La Liga
+Rayo Vallecano,2,1,CEL,La Liga
+Rayo Vallecano,0,4,ESP,La Liga
+Rayo Vallecano,1,0,GET,La Liga
+Rayo Vallecano,2,1,GIR,La Liga
+Rayo Vallecano,1,3,LPA,La Liga
+Rayo Vallecano,1,1,LEG,La Liga
+Rayo Vallecano,0,0,MLL,La Liga
+Rayo Vallecano,3,1,OSA,La Liga
+Rayo Vallecano,2,2,BET,La Liga
+Rayo Vallecano,3,3,RMA,La Liga
+Rayo Vallecano,2,2,RSO,La Liga
+Rayo Vallecano,1,1,SEV,La Liga
+Rayo Vallecano,1,1,VAL,La Liga
+Rayo Vallecano,1,0,VLL,La Liga
+Rayo Vallecano,0,1,VIL,La Liga
+Real Betis,1,3,ALA,La Liga
+Real Betis,2,2,ATH,La Liga
+Real Betis,1,0,ATM,La Liga
+Real Betis,2,2,BAR,La Liga
+Real Betis,2,2,CEL,La Liga
+Real Betis,1,0,ESP,La Liga
+Real Betis,2,1,GET,La Liga
+Real Betis,1,1,GIR,La Liga
+Real Betis,1,0,LPA,La Liga
+Real Betis,2,0,LEG,La Liga
+Real Betis,1,2,MLL,La Liga
+Real Betis,1,1,OSA,La Liga
+Real Betis,1,1,RAY,La Liga
+Real Betis,2,1,RMA,La Liga
+Real Betis,3,0,RSO,La Liga
+Real Betis,2,1,SEV,La Liga
+Real Betis,1,1,VAL,La Liga
+Real Betis,5,1,VLL,La Liga
+Real Betis,1,2,VIL,La Liga
+Real Madrid,3,2,ALA,La Liga
+Real Madrid,1,0,ATH,La Liga
+Real Madrid,1,1,ATM,La Liga
+Real Madrid,0,4,BAR,La Liga
+Real Madrid,3,2,CEL,La Liga
+Real Madrid,4,1,ESP,La Liga
+Real Madrid,2,0,GET,La Liga
+Real Madrid,2,0,GIR,La Liga
+Real Madrid,4,1,LPA,La Liga
+Real Madrid,3,2,LEG,La Liga
+Real Madrid,2,1,MLL,La Liga
+Real Madrid,4,0,OSA,La Liga
+Real Madrid,2,1,RAY,La Liga
+Real Madrid,2,0,BET,La Liga
+Real Madrid,2,0,RSO,La Liga
+Real Madrid,4,2,SEV,La Liga
+Real Madrid,1,2,VAL,La Liga
+Real Madrid,3,0,VLL,La Liga
+Real Madrid,2,0,VIL,La Liga
+Real Sociedad,1,2,ALA,La Liga
+Real Sociedad,0,0,ATH,La Liga
+Real Sociedad,1,1,ATM,La Liga
+Real Sociedad,1,0,BAR,La Liga
+Real Sociedad,0,1,CEL,La Liga
+Real Sociedad,2,1,ESP,La Liga
+Real Sociedad,0,3,GET,La Liga
+Real Sociedad,3,2,GIR,La Liga
+Real Sociedad,0,0,LPA,La Liga
+Real Sociedad,3,0,LEG,La Liga
+Real Sociedad,0,2,MLL,La Liga
+Real Sociedad,0,2,OSA,La Liga
+Real Sociedad,1,2,RAY,La Liga
+Real Sociedad,2,0,BET,La Liga
+Real Sociedad,0,2,RMA,La Liga
+Real Sociedad,0,1,SEV,La Liga
+Real Sociedad,3,0,VAL,La Liga
+Real Sociedad,2,1,VLL,La Liga
+Real Sociedad,1,0,VIL,La Liga
+Sevilla,1,1,ALA,La Liga
+Sevilla,0,1,ATH,La Liga
+Sevilla,1,2,ATM,La Liga
+Sevilla,1,4,BAR,La Liga
+Sevilla,1,0,CEL,La Liga
+Sevilla,1,1,ESP,La Liga
+Sevilla,1,0,GET,La Liga
+Sevilla,0,2,GIR,La Liga
+Sevilla,1,0,LPA,La Liga
+Sevilla,2,2,LEG,La Liga
+Sevilla,1,1,MLL,La Liga
+Sevilla,1,1,OSA,La Liga
+Sevilla,1,0,RAY,La Liga
+Sevilla,1,0,BET,La Liga
+Sevilla,0,2,RMA,La Liga
+Sevilla,0,2,RSO,La Liga
+Sevilla,1,1,VAL,La Liga
+Sevilla,2,1,VLL,La Liga
+Sevilla,1,2,VIL,La Liga
+Valencia,2,2,ALA,La Liga
+Valencia,0,1,ATH,La Liga
+Valencia,0,3,ATM,La Liga
+Valencia,1,2,BAR,La Liga
+Valencia,2,1,CEL,La Liga
+Valencia,1,1,ESP,La Liga
+Valencia,3,0,GET,La Liga
+Valencia,2,0,GIR,La Liga
+Valencia,2,3,LPA,La Liga
+Valencia,2,0,LEG,La Liga
+Valencia,1,0,MLL,La Liga
+Valencia,0,0,OSA,La Liga
+Valencia,0,1,RAY,La Liga
+Valencia,4,2,BET,La Liga
+Valencia,1,2,RMA,La Liga
+Valencia,1,0,RSO,La Liga
+Valencia,1,0,SEV,La Liga
+Valencia,2,1,VLL,La Liga
+Valencia,1,1,VIL,La Liga
+Valladolid,0,1,ALA,La Liga
+Valladolid,1,1,ATH,La Liga
+Valladolid,0,5,ATM,La Liga
+Valladolid,1,2,BAR,La Liga
+Valladolid,0,1,CEL,La Liga
+Valladolid,1,0,ESP,La Liga
+Valladolid,0,4,GET,La Liga
+Valladolid,0,1,GIR,La Liga
+Valladolid,1,1,LPA,La Liga
+Valladolid,0,0,LEG,La Liga
+Valladolid,1,2,MLL,La Liga
+Valladolid,2,3,OSA,La Liga
+Valladolid,1,2,RAY,La Liga
+Valladolid,1,0,BET,La Liga
+Valladolid,0,3,RMA,La Liga
+Valladolid,0,0,RSO,La Liga
+Valladolid,0,4,SEV,La Liga
+Valladolid,1,0,VAL,La Liga
+Valladolid,1,2,VIL,La Liga
+Villarreal,3,0,ALA,La Liga
+Villarreal,0,0,ATH,La Liga
+Villarreal,2,2,ATM,La Liga
+Villarreal,1,5,BAR,La Liga
+Villarreal,4,3,CEL,La Liga
+Villarreal,1,0,ESP,La Liga
+Villarreal,1,1,GET,La Liga
+Villarreal,2,2,GIR,La Liga
+Villarreal,3,1,LPA,La Liga
+Villarreal,3,0,LEG,La Liga
+Villarreal,4,0,MLL,La Liga
+Villarreal,4,2,OSA,La Liga
+Villarreal,1,1,RAY,La Liga
+Villarreal,1,2,BET,La Liga
+Villarreal,1,2,RMA,La Liga
+Villarreal,2,2,RSO,La Liga
+Villarreal,4,2,SEV,La Liga
+Villarreal,1,1,VAL,La Liga
+Villarreal,5,1,VLL,La Liga
+Atalanta,2,0,BOL,Serie A
+Atalanta,0,0,CAG,Serie A
+Atalanta,2,3,COM,Serie A
+Atalanta,3,2,EMP,Serie A
+Atalanta,3,2,FIO,Serie A
+Atalanta,5,1,GEN,Serie A
+Atalanta,6,1,VER,Serie A
+Atalanta,0,2,INT,Serie A
+Atalanta,1,1,JUV,Serie A
+Atalanta,0,1,LAZ,Serie A
+Atalanta,1,1,LEC,Serie A
+Atalanta,2,1,MIL,Serie A
+Atalanta,2,0,MON,Serie A
+Atalanta,2,3,NAP,Serie A
+Atalanta,2,3,PAR,Serie A
+Atalanta,2,1,ROM,Serie A
+Atalanta,1,1,TOR,Serie A
+Atalanta,2,1,UDI,Serie A
+Atalanta,0,0,VEN,Serie A
+Bologna,1,1,ATA,Serie A
+Bologna,2,1,CAG,Serie A
+Bologna,2,0,COM,Serie A
+Bologna,1,1,EMP,Serie A
+Bologna,1,0,FIO,Serie A
+Bologna,1,3,GEN,Serie A
+Bologna,2,3,VER,Serie A
+Bologna,1,0,INT,Serie A
+Bologna,1,1,JUV,Serie A
+Bologna,5,0,LAZ,Serie A
+Bologna,1,0,LEC,Serie A
+Bologna,2,1,MIL,Serie A
+Bologna,3,1,MON,Serie A
+Bologna,1,1,NAP,Serie A
+Bologna,0,0,PAR,Serie A
+Bologna,2,2,ROM,Serie A
+Bologna,3,2,TOR,Serie A
+Bologna,1,1,UDI,Serie A
+Bologna,3,0,VEN,Serie A
+Cagliari,0,1,ATA,Serie A
+Cagliari,0,2,BOL,Serie A
+Cagliari,1,1,COM,Serie A
+Cagliari,0,2,EMP,Serie A
+Cagliari,1,2,FIO,Serie A
+Cagliari,1,1,GEN,Serie A
+Cagliari,1,0,VER,Serie A
+Cagliari,0,3,INT,Serie A
+Cagliari,0,1,JUV,Serie A
+Cagliari,1,2,LAZ,Serie A
+Cagliari,4,1,LEC,Serie A
+Cagliari,3,3,MIL,Serie A
+Cagliari,3,0,MON,Serie A
+Cagliari,0,4,NAP,Serie A
+Cagliari,2,1,PAR,Serie A
+Cagliari,0,0,ROM,Serie A
+Cagliari,3,2,TOR,Serie A
+Cagliari,1,2,UDI,Serie A
+Cagliari,3,0,VEN,Serie A
+Como,1,2,ATA,Serie A
+Como,2,2,BOL,Serie A
+Como,3,1,CAG,Serie A
+Como,1,1,EMP,Serie A
+Como,0,2,FIO,Serie A
+Como,1,0,GEN,Serie A
+Como,3,2,VER,Serie A
+Como,0,2,INT,Serie A
+Como,1,2,JUV,Serie A
+Como,1,5,LAZ,Serie A
+Como,2,0,LEC,Serie A
+Como,1,2,MIL,Serie A
+Como,1,1,MON,Serie A
+Como,2,1,NAP,Serie A
+Como,1,1,PAR,Serie A
+Como,2,0,ROM,Serie A
+Como,1,0,TOR,Serie A
+Como,4,1,UDI,Serie A
+Como,1,1,VEN,Serie A
+Empoli,0,5,ATA,Serie A
+Empoli,1,1,BOL,Serie A
+Empoli,0,0,CAG,Serie A
+Empoli,1,0,COM,Serie A
+Empoli,0,0,FIO,Serie A
+Empoli,1,2,GEN,Serie A
+Empoli,1,2,VER,Serie A
+Empoli,0,3,INT,Serie A
+Empoli,0,0,JUV,Serie A
+Empoli,0,1,LAZ,Serie A
+Empoli,1,3,LEC,Serie A
+Empoli,0,2,MIL,Serie A
+Empoli,0,0,MON,Serie A
+Empoli,0,1,NAP,Serie A
+Empoli,2,1,PAR,Serie A
+Empoli,0,1,ROM,Serie A
+Empoli,0,1,TOR,Serie A
+Empoli,1,1,UDI,Serie A
+Empoli,2,2,VEN,Serie A
+Fiorentina,1,0,ATA,Serie A
+Fiorentina,3,2,BOL,Serie A
+Fiorentina,1,0,CAG,Serie A
+Fiorentina,0,2,COM,Serie A
+Fiorentina,2,1,EMP,Serie A
+Fiorentina,2,1,GEN,Serie A
+Fiorentina,3,1,VER,Serie A
+Fiorentina,3,0,INT,Serie A
+Fiorentina,3,0,JUV,Serie A
+Fiorentina,2,1,LAZ,Serie A
+Fiorentina,1,0,LEC,Serie A
+Fiorentina,2,1,MIL,Serie A
+Fiorentina,2,2,MON,Serie A
+Fiorentina,0,3,NAP,Serie A
+Fiorentina,0,0,PAR,Serie A
+Fiorentina,5,1,ROM,Serie A
+Fiorentina,1,1,TOR,Serie A
+Fiorentina,1,2,UDI,Serie A
+Fiorentina,0,0,VEN,Serie A
+Genoa,2,3,ATA,Serie A
+Genoa,2,2,BOL,Serie A
+Genoa,2,2,CAG,Serie A
+Genoa,1,1,COM,Serie A
+Genoa,1,1,EMP,Serie A
+Genoa,0,1,FIO,Serie A
+Genoa,0,2,VER,Serie A
+Genoa,2,2,INT,Serie A
+Genoa,0,3,JUV,Serie A
+Genoa,0,2,LAZ,Serie A
+Genoa,2,1,LEC,Serie A
+Genoa,1,2,MIL,Serie A
+Genoa,2,0,MON,Serie A
+Genoa,1,2,NAP,Serie A
+Genoa,1,0,PAR,Serie A
+Genoa,1,1,ROM,Serie A
+Genoa,0,0,TOR,Serie A
+Genoa,1,0,UDI,Serie A
+Genoa,2,0,VEN,Serie A
+Hellas Verona,0,5,ATA,Serie A
+Hellas Verona,1,2,BOL,Serie A
+Hellas Verona,0,2,CAG,Serie A
+Hellas Verona,1,1,COM,Serie A
+Hellas Verona,1,4,EMP,Serie A
+Hellas Verona,1,0,FIO,Serie A
+Hellas Verona,0,0,GEN,Serie A
+Hellas Verona,0,5,INT,Serie A
+Hellas Verona,0,3,JUV,Serie A
+Hellas Verona,0,3,LAZ,Serie A
+Hellas Verona,1,1,LEC,Serie A
+Hellas Verona,0,1,MIL,Serie A
+Hellas Verona,0,3,MON,Serie A
+Hellas Verona,3,0,NAP,Serie A
+Hellas Verona,0,0,PAR,Serie A
+Hellas Verona,3,2,ROM,Serie A
+Hellas Verona,2,3,TOR,Serie A
+Hellas Verona,0,0,UDI,Serie A
+Hellas Verona,2,1,VEN,Serie A
+Inter Milan,4,0,ATA,Serie A
+Inter Milan,2,2,BOL,Serie A
+Inter Milan,3,1,CAG,Serie A
+Inter Milan,2,0,COM,Serie A
+Inter Milan,3,1,EMP,Serie A
+Inter Milan,2,1,FIO,Serie A
+Inter Milan,1,0,GEN,Serie A
+Inter Milan,1,0,VER,Serie A
+Inter Milan,4,4,JUV,Serie A
+Inter Milan,2,2,LAZ,Serie A
+Inter Milan,2,0,LEC,Serie A
+Inter Milan,1,2,MIL,Serie A
+Inter Milan,3,2,MON,Serie A
+Inter Milan,1,1,NAP,Serie A
+Inter Milan,3,1,PAR,Serie A
+Inter Milan,0,1,ROM,Serie A
+Inter Milan,3,2,TOR,Serie A
+Inter Milan,2,1,UDI,Serie A
+Inter Milan,1,0,VEN,Serie A
+Juventus,0,4,ATA,Serie A
+Juventus,2,2,BOL,Serie A
+Juventus,1,1,CAG,Serie A
+Juventus,3,0,COM,Serie A
+Juventus,4,1,EMP,Serie A
+Juventus,2,2,FIO,Serie A
+Juventus,1,0,GEN,Serie A
+Juventus,2,0,VER,Serie A
+Juventus,1,0,INT,Serie A
+Juventus,1,0,LAZ,Serie A
+Juventus,2,1,LEC,Serie A
+Juventus,2,0,MIL,Serie A
+Juventus,2,0,MON,Serie A
+Juventus,0,0,NAP,Serie A
+Juventus,2,2,PAR,Serie A
+Juventus,0,0,ROM,Serie A
+Juventus,2,0,TOR,Serie A
+Juventus,2,0,UDI,Serie A
+Juventus,2,2,VEN,Serie A
+Lazio,1,1,ATA,Serie A
+Lazio,3,0,BOL,Serie A
+Lazio,2,1,CAG,Serie A
+Lazio,1,1,COM,Serie A
+Lazio,2,1,EMP,Serie A
+Lazio,1,2,FIO,Serie A
+Lazio,3,0,GEN,Serie A
+Lazio,2,1,VER,Serie A
+Lazio,0,6,INT,Serie A
+Lazio,1,1,JUV,Serie A
+Lazio,0,1,LEC,Serie A
+Lazio,2,2,MIL,Serie A
+Lazio,5,1,MON,Serie A
+Lazio,2,2,NAP,Serie A
+Lazio,2,2,PAR,Serie A
+Lazio,1,1,ROM,Serie A
+Lazio,1,1,TOR,Serie A
+Lazio,1,1,UDI,Serie A
+Lazio,3,1,VEN,Serie A
+Lecce,0,4,ATA,Serie A
+Lecce,0,0,BOL,Serie A
+Lecce,1,0,CAG,Serie A
+Lecce,0,3,COM,Serie A
+Lecce,1,1,EMP,Serie A
+Lecce,0,6,FIO,Serie A
+Lecce,0,0,GEN,Serie A
+Lecce,1,0,VER,Serie A
+Lecce,0,4,INT,Serie A
+Lecce,1,1,JUV,Serie A
+Lecce,1,2,LAZ,Serie A
+Lecce,2,3,MIL,Serie A
+Lecce,2,1,MON,Serie A
+Lecce,0,1,NAP,Serie A
+Lecce,2,2,PAR,Serie A
+Lecce,0,1,ROM,Serie A
+Lecce,1,0,TOR,Serie A
+Lecce,0,1,UDI,Serie A
+Lecce,1,1,VEN,Serie A
+AC Milan,0,1,ATA,Serie A
+AC Milan,3,1,BOL,Serie A
+AC Milan,1,1,CAG,Serie A
+AC Milan,2,1,COM,Serie A
+AC Milan,3,0,EMP,Serie A
+AC Milan,2,2,FIO,Serie A
+AC Milan,0,0,GEN,Serie A
+AC Milan,1,0,VER,Serie A
+AC Milan,1,1,INT,Serie A
+AC Milan,0,0,JUV,Serie A
+AC Milan,1,2,LAZ,Serie A
+AC Milan,3,0,LEC,Serie A
+AC Milan,2,0,MON,Serie A
+AC Milan,0,2,NAP,Serie A
+AC Milan,3,2,PAR,Serie A
+AC Milan,1,1,ROM,Serie A
+AC Milan,2,2,TOR,Serie A
+AC Milan,1,0,UDI,Serie A
+AC Milan,4,0,VEN,Serie A
+Monza,0,4,ATA,Serie A
+Monza,1,2,BOL,Serie A
+Monza,1,2,CAG,Serie A
+Monza,1,3,COM,Serie A
+Monza,1,3,EMP,Serie A
+Monza,2,1,FIO,Serie A
+Monza,0,1,GEN,Serie A
+Monza,0,1,VER,Serie A
+Monza,1,1,INT,Serie A
+Monza,1,2,JUV,Serie A
+Monza,0,1,LAZ,Serie A
+Monza,0,0,LEC,Serie A
+Monza,0,1,MIL,Serie A
+Monza,0,1,NAP,Serie A
+Monza,1,1,PAR,Serie A
+Monza,1,1,ROM,Serie A
+Monza,0,2,TOR,Serie A
+Monza,1,2,UDI,Serie A
+Monza,2,2,VEN,Serie A
+Napoli,0,3,ATA,Serie A
+Napoli,3,0,BOL,Serie A
+Napoli,2,0,CAG,Serie A
+Napoli,3,1,COM,Serie A
+Napoli,3,0,EMP,Serie A
+Napoli,2,1,FIO,Serie A
+Napoli,2,2,GEN,Serie A
+Napoli,2,0,VER,Serie A
+Napoli,1,1,INT,Serie A
+Napoli,2,1,JUV,Serie A
+Napoli,0,1,LAZ,Serie A
+Napoli,1,0,LEC,Serie A
+Napoli,2,1,MIL,Serie A
+Napoli,2,0,MON,Serie A
+Napoli,2,1,PAR,Serie A
+Napoli,1,0,ROM,Serie A
+Napoli,2,0,TOR,Serie A
+Napoli,1,1,UDI,Serie A
+Napoli,1,0,VEN,Serie A
+Parma,1,3,ATA,Serie A
+Parma,2,0,BOL,Serie A
+Parma,2,3,CAG,Serie A
+Parma,0,1,COM,Serie A
+Parma,1,1,EMP,Serie A
+Parma,1,1,FIO,Serie A
+Parma,0,1,GEN,Serie A
+Parma,2,3,VER,Serie A
+Parma,2,2,INT,Serie A
+Parma,1,0,JUV,Serie A
+Parma,3,1,LAZ,Serie A
+Parma,1,3,LEC,Serie A
+Parma,2,1,MIL,Serie A
+Parma,2,1,MON,Serie A
+Parma,0,0,NAP,Serie A
+Parma,0,1,ROM,Serie A
+Parma,2,2,TOR,Serie A
+Parma,2,3,UDI,Serie A
+Parma,1,1,VEN,Serie A
+Roma,0,2,ATA,Serie A
+Roma,2,3,BOL,Serie A
+Roma,1,0,CAG,Serie A
+Roma,2,1,COM,Serie A
+Roma,1,2,EMP,Serie A
+Roma,1,0,FIO,Serie A
+Roma,3,1,GEN,Serie A
+Roma,1,0,VER,Serie A
+Roma,0,1,INT,Serie A
+Roma,1,1,JUV,Serie A
+Roma,2,0,LAZ,Serie A
+Roma,4,1,LEC,Serie A
+Roma,3,1,MIL,Serie A
+Roma,4,0,MON,Serie A
+Roma,1,1,NAP,Serie A
+Roma,5,0,PAR,Serie A
+Roma,1,0,TOR,Serie A
+Roma,3,0,UDI,Serie A
+Roma,2,1,VEN,Serie A
+Torino,2,1,ATA,Serie A
+Torino,0,2,BOL,Serie A
+Torino,2,0,CAG,Serie A
+Torino,1,0,COM,Serie A
+Torino,1,0,EMP,Serie A
+Torino,0,1,FIO,Serie A
+Torino,1,1,GEN,Serie A
+Torino,1,1,VER,Serie A
+Torino,0,2,INT,Serie A
+Torino,1,1,JUV,Serie A
+Torino,2,3,LAZ,Serie A
+Torino,0,0,LEC,Serie A
+Torino,2,1,MIL,Serie A
+Torino,1,1,MON,Serie A
+Torino,0,1,NAP,Serie A
+Torino,0,0,PAR,Serie A
+Torino,0,2,ROM,Serie A
+Torino,2,0,UDI,Serie A
+Torino,1,1,VEN,Serie A
+Udinese,0,0,ATA,Serie A
+Udinese,0,0,BOL,Serie A
+Udinese,2,0,CAG,Serie A
+Udinese,1,0,COM,Serie A
+Udinese,3,0,EMP,Serie A
+Udinese,2,3,FIO,Serie A
+Udinese,0,2,GEN,Serie A
+Udinese,0,1,VER,Serie A
+Udinese,2,3,INT,Serie A
+Udinese,0,2,JUV,Serie A
+Udinese,2,1,LAZ,Serie A
+Udinese,1,0,LEC,Serie A
+Udinese,0,4,MIL,Serie A
+Udinese,1,2,MON,Serie A
+Udinese,1,3,NAP,Serie A
+Udinese,1,0,PAR,Serie A
+Udinese,1,2,ROM,Serie A
+Udinese,2,2,TOR,Serie A
+Udinese,3,2,VEN,Serie A
+Venezia,0,2,ATA,Serie A
+Venezia,0,1,BOL,Serie A
+Venezia,2,1,CAG,Serie A
+Venezia,2,2,COM,Serie A
+Venezia,1,1,EMP,Serie A
+Venezia,2,1,FIO,Serie A
+Venezia,2,0,GEN,Serie A
+Venezia,1,1,VER,Serie A
+Venezia,0,1,INT,Serie A
+Venezia,2,3,JUV,Serie A
+Venezia,0,0,LAZ,Serie A
+Venezia,0,1,LEC,Serie A
+Venezia,0,2,MIL,Serie A
+Venezia,1,0,MON,Serie A
+Venezia,0,0,NAP,Serie A
+Venezia,1,2,PAR,Serie A
+Venezia,0,1,ROM,Serie A
+Venezia,0,1,TOR,Serie A
+Venezia,3,2,UDI,Serie A
+FC Augsburg,1,2,UNB,Bundesliga
+FC Augsburg,1,0,BOC,Bundesliga
+FC Augsburg,2,2,BRE,Bundesliga
+FC Augsburg,2,1,DOR,Bundesliga
+FC Augsburg,0,0,FRA,Bundesliga
+FC Augsburg,0,0,FRE,Bundesliga
+FC Augsburg,2,1,HEI,Bundesliga
+FC Augsburg,0,0,HOF,Bundesliga
+FC Augsburg,1,3,KIE,Bundesliga
+FC Augsburg,0,0,LEI,Bundesliga
+FC Augsburg,0,2,LEV,Bundesliga
+FC Augsburg,2,3,MAI,Bundesliga
+FC Augsburg,2,1,MÖN,Bundesliga
+FC Augsburg,1,3,MUN,Bundesliga
+FC Augsburg,3,1,STP,Bundesliga
+FC Augsburg,0,1,STU,Bundesliga
+FC Augsburg,1,0,WOL,Bundesliga
+Union Berlin,0,2,AUG,Bundesliga
+Union Berlin,0,2,BOC,Bundesliga
+Union Berlin,2,2,BRE,Bundesliga
+Union Berlin,2,1,DOR,Bundesliga
+Union Berlin,1,1,FRA,Bundesliga
+Union Berlin,0,0,FRE,Bundesliga
+Union Berlin,0,3,HEI,Bundesliga
+Union Berlin,2,1,HOF,Bundesliga
+Union Berlin,0,1,KIE,Bundesliga
+Union Berlin,0,0,LEI,Bundesliga
+Union Berlin,1,2,LEV,Bundesliga
+Union Berlin,2,1,MAI,Bundesliga
+Union Berlin,1,2,MÖN,Bundesliga
+Union Berlin,1,1,MUN,Bundesliga
+Union Berlin,1,0,STP,Bundesliga
+Union Berlin,4,4,STU,Bundesliga
+Union Berlin,1,0,WOL,Bundesliga
+VfL Bochum,1,2,AUG,Bundesliga
+VfL Bochum,1,1,UNB,Bundesliga
+VfL Bochum,0,1,BRE,Bundesliga
+VfL Bochum,2,0,DOR,Bundesliga
+VfL Bochum,1,3,FRA,Bundesliga
+VfL Bochum,0,1,FRE,Bundesliga
+VfL Bochum,2,0,HEI,Bundesliga
+VfL Bochum,0,1,HOF,Bundesliga
+VfL Bochum,2,2,KIE,Bundesliga
+VfL Bochum,3,3,LEI,Bundesliga
+VfL Bochum,1,1,LEV,Bundesliga
+VfL Bochum,1,4,MAI,Bundesliga
+VfL Bochum,0,2,MÖN,Bundesliga
+VfL Bochum,0,5,MUN,Bundesliga
+VfL Bochum,1,0,STP,Bundesliga
+VfL Bochum,0,4,STU,Bundesliga
+VfL Bochum,1,3,WOL,Bundesliga
+Werder Bremen,0,2,AUG,Bundesliga
+Werder Bremen,4,1,UNB,Bundesliga
+Werder Bremen,1,0,BOC,Bundesliga
+Werder Bremen,0,0,DOR,Bundesliga
+Werder Bremen,2,0,FRA,Bundesliga
+Werder Bremen,0,1,FRE,Bundesliga
+Werder Bremen,3,3,HEI,Bundesliga
+Werder Bremen,1,3,HOF,Bundesliga
+Werder Bremen,2,1,KIE,Bundesliga
+Werder Bremen,0,0,LEI,Bundesliga
+Werder Bremen,2,2,LEV,Bundesliga
+Werder Bremen,1,0,MAI,Bundesliga
+Werder Bremen,2,4,MÖN,Bundesliga
+Werder Bremen,0,5,MUN,Bundesliga
+Werder Bremen,0,0,STP,Bundesliga
+Werder Bremen,2,2,STU,Bundesliga
+Werder Bremen,1,2,WOL,Bundesliga
+Borussia Dortmund,0,1,AUG,Bundesliga
+Borussia Dortmund,6,0,UNB,Bundesliga
+Borussia Dortmund,4,2,BOC,Bundesliga
+Borussia Dortmund,2,2,BRE,Bundesliga
+Borussia Dortmund,2,0,FRA,Bundesliga
+Borussia Dortmund,4,0,FRE,Bundesliga
+Borussia Dortmund,4,2,HEI,Bundesliga
+Borussia Dortmund,1,1,HOF,Bundesliga
+Borussia Dortmund,3,0,KIE,Bundesliga
+Borussia Dortmund,2,1,LEI,Bundesliga
+Borussia Dortmund,2,3,LEV,Bundesliga
+Borussia Dortmund,3,1,MAI,Bundesliga
+Borussia Dortmund,3,2,MÖN,Bundesliga
+Borussia Dortmund,1,1,MUN,Bundesliga
+Borussia Dortmund,2,1,STP,Bundesliga
+Borussia Dortmund,1,2,STU,Bundesliga
+Borussia Dortmund,4,0,WOL,Bundesliga
+Eintracht Frankfurt,2,2,AUG,Bundesliga
+Eintracht Frankfurt,1,2,UNB,Bundesliga
+Eintracht Frankfurt,7,2,BOC,Bundesliga
+Eintracht Frankfurt,1,0,BRE,Bundesliga
+Eintracht Frankfurt,2,0,DOR,Bundesliga
+Eintracht Frankfurt,4,1,FRE,Bundesliga
+Eintracht Frankfurt,3,0,HEI,Bundesliga
+Eintracht Frankfurt,3,1,HOF,Bundesliga
+Eintracht Frankfurt,3,1,KIE,Bundesliga
+Eintracht Frankfurt,4,0,LEI,Bundesliga
+Eintracht Frankfurt,1,4,LEV,Bundesliga
+Eintracht Frankfurt,1,3,MAI,Bundesliga
+Eintracht Frankfurt,2,0,MÖN,Bundesliga
+Eintracht Frankfurt,3,3,MUN,Bundesliga
+Eintracht Frankfurt,2,2,STP,Bundesliga
+Eintracht Frankfurt,1,0,STU,Bundesliga
+Eintracht Frankfurt,1,1,WOL,Bundesliga
+SC Freiburg,3,1,AUG,Bundesliga
+SC Freiburg,1,2,UNB,Bundesliga
+SC Freiburg,2,1,BOC,Bundesliga
+SC Freiburg,5,0,BRE,Bundesliga
+SC Freiburg,1,4,DOR,Bundesliga
+SC Freiburg,1,3,FRA,Bundesliga
+SC Freiburg,1,0,HEI,Bundesliga
+SC Freiburg,3,2,HOF,Bundesliga
+SC Freiburg,3,2,KIE,Bundesliga
+SC Freiburg,0,0,LEI,Bundesliga
+SC Freiburg,2,2,LEV,Bundesliga
+SC Freiburg,0,0,MAI,Bundesliga
+SC Freiburg,3,1,MÖN,Bundesliga
+SC Freiburg,1,2,MUN,Bundesliga
+SC Freiburg,0,3,STP,Bundesliga
+SC Freiburg,3,1,STU,Bundesliga
+SC Freiburg,3,2,WOL,Bundesliga
+1. FC Heidenheim,4,0,AUG,Bundesliga
+1. FC Heidenheim,2,0,UNB,Bundesliga
+1. FC Heidenheim,0,0,BOC,Bundesliga
+1. FC Heidenheim,1,4,BRE,Bundesliga
+1. FC Heidenheim,1,2,DOR,Bundesliga
+1. FC Heidenheim,0,4,FRA,Bundesliga
+1. FC Heidenheim,0,3,FRE,Bundesliga
+1. FC Heidenheim,0,0,HOF,Bundesliga
+1. FC Heidenheim,3,1,KIE,Bundesliga
+1. FC Heidenheim,0,1,LEI,Bundesliga
+1. FC Heidenheim,0,1,LEV,Bundesliga
+1. FC Heidenheim,0,2,MAI,Bundesliga
+1. FC Heidenheim,0,3,MÖN,Bundesliga
+1. FC Heidenheim,0,4,MUN,Bundesliga
+1. FC Heidenheim,0,2,STP,Bundesliga
+1. FC Heidenheim,1,3,STU,Bundesliga
+1. FC Heidenheim,1,3,WOL,Bundesliga
+TSG Hoffenheim,1,1,AUG,Bundesliga
+TSG Hoffenheim,0,4,UNB,Bundesliga
+TSG Hoffenheim,3,1,BOC,Bundesliga
+TSG Hoffenheim,3,4,BRE,Bundesliga
+TSG Hoffenheim,2,3,DOR,Bundesliga
+TSG Hoffenheim,2,2,FRA,Bundesliga
+TSG Hoffenheim,1,1,FRE,Bundesliga
+TSG Hoffenheim,1,1,HEI,Bundesliga
+TSG Hoffenheim,3,2,KIE,Bundesliga
+TSG Hoffenheim,4,3,LEI,Bundesliga
+TSG Hoffenheim,1,4,LEV,Bundesliga
+TSG Hoffenheim,2,0,MAI,Bundesliga
+TSG Hoffenheim,1,2,MÖN,Bundesliga
+TSG Hoffenheim,0,4,MUN,Bundesliga
+TSG Hoffenheim,0,2,STP,Bundesliga
+TSG Hoffenheim,1,1,STU,Bundesliga
+TSG Hoffenheim,0,1,WOL,Bundesliga
+Holstein Kiel,5,1,AUG,Bundesliga
+Holstein Kiel,0,2,UNB,Bundesliga
+Holstein Kiel,2,2,BOC,Bundesliga
+Holstein Kiel,0,3,BRE,Bundesliga
+Holstein Kiel,4,2,DOR,Bundesliga
+Holstein Kiel,2,4,FRA,Bundesliga
+Holstein Kiel,1,2,FRE,Bundesliga
+Holstein Kiel,1,0,HEI,Bundesliga
+Holstein Kiel,1,3,HOF,Bundesliga
+Holstein Kiel,0,2,LEI,Bundesliga
+Holstein Kiel,0,2,LEV,Bundesliga
+Holstein Kiel,0,3,MAI,Bundesliga
+Holstein Kiel,4,3,MÖN,Bundesliga
+Holstein Kiel,1,6,MUN,Bundesliga
+Holstein Kiel,1,2,STP,Bundesliga
+Holstein Kiel,2,2,STU,Bundesliga
+Holstein Kiel,0,2,WOL,Bundesliga
+RB Leipzig,4,0,AUG,Bundesliga
+RB Leipzig,0,0,UNB,Bundesliga
+RB Leipzig,1,0,BOC,Bundesliga
+RB Leipzig,4,2,BRE,Bundesliga
+RB Leipzig,2,0,DOR,Bundesliga
+RB Leipzig,2,1,FRA,Bundesliga
+RB Leipzig,3,1,FRE,Bundesliga
+RB Leipzig,2,2,HEI,Bundesliga
+RB Leipzig,3,1,HOF,Bundesliga
+RB Leipzig,1,1,KIE,Bundesliga
+RB Leipzig,2,2,LEV,Bundesliga
+RB Leipzig,1,2,MAI,Bundesliga
+RB Leipzig,0,0,MÖN,Bundesliga
+RB Leipzig,3,3,MUN,Bundesliga
+RB Leipzig,2,0,STP,Bundesliga
+RB Leipzig,2,3,STU,Bundesliga
+RB Leipzig,1,5,WOL,Bundesliga
+Bayer Leverkusen,2,0,AUG,Bundesliga
+Bayer Leverkusen,0,0,UNB,Bundesliga
+Bayer Leverkusen,3,1,BOC,Bundesliga
+Bayer Leverkusen,0,2,BRE,Bundesliga
+Bayer Leverkusen,2,4,DOR,Bundesliga
+Bayer Leverkusen,2,1,FRA,Bundesliga
+Bayer Leverkusen,5,1,FRE,Bundesliga
+Bayer Leverkusen,5,2,HEI,Bundesliga
+Bayer Leverkusen,3,1,HOF,Bundesliga
+Bayer Leverkusen,2,2,KIE,Bundesliga
+Bayer Leverkusen,2,3,LEI,Bundesliga
+Bayer Leverkusen,1,0,MAI,Bundesliga
+Bayer Leverkusen,3,1,MÖN,Bundesliga
+Bayer Leverkusen,0,0,MUN,Bundesliga
+Bayer Leverkusen,2,1,STP,Bundesliga
+Bayer Leverkusen,0,0,STU,Bundesliga
+Bayer Leverkusen,4,3,WOL,Bundesliga
+Mainz 05,0,0,AUG,Bundesliga
+Mainz 05,1,1,UNB,Bundesliga
+Mainz 05,2,0,BOC,Bundesliga
+Mainz 05,1,2,BRE,Bundesliga
+Mainz 05,3,1,DOR,Bundesliga
+Mainz 05,1,1,FRA,Bundesliga
+Mainz 05,2,2,FRE,Bundesliga
+Mainz 05,0,2,HEI,Bundesliga
+Mainz 05,2,0,HOF,Bundesliga
+Mainz 05,1,1,KIE,Bundesliga
+Mainz 05,0,2,LEI,Bundesliga
+Mainz 05,2,2,LEV,Bundesliga
+Mainz 05,1,1,MÖN,Bundesliga
+Mainz 05,2,1,MUN,Bundesliga
+Mainz 05,2,0,STP,Bundesliga
+Mainz 05,2,0,STU,Bundesliga
+Mainz 05,2,2,WOL,Bundesliga
+Borussia Mönchengladbach,0,3,AUG,Bundesliga
+Borussia Mönchengladbach,1,0,UNB,Bundesliga
+Borussia Mönchengladbach,3,0,BOC,Bundesliga
+Borussia Mönchengladbach,4,1,BRE,Bundesliga
+Borussia Mönchengladbach,1,1,DOR,Bundesliga
+Borussia Mönchengladbach,1,1,FRA,Bundesliga
+Borussia Mönchengladbach,1,2,FRE,Bundesliga
+Borussia Mönchengladbach,3,2,HEI,Bundesliga
+Borussia Mönchengladbach,4,4,HOF,Bundesliga
+Borussia Mönchengladbach,4,1,KIE,Bundesliga
+Borussia Mönchengladbach,1,0,LEI,Bundesliga
+Borussia Mönchengladbach,2,3,LEV,Bundesliga
+Borussia Mönchengladbach,1,3,MAI,Bundesliga
+Borussia Mönchengladbach,0,1,MUN,Bundesliga
+Borussia Mönchengladbach,2,0,STP,Bundesliga
+Borussia Mönchengladbach,1,3,STU,Bundesliga
+Borussia Mönchengladbach,0,1,WOL,Bundesliga
+Bayern Munich,3,0,AUG,Bundesliga
+Bayern Munich,3,0,UNB,Bundesliga
+Bayern Munich,2,3,BOC,Bundesliga
+Bayern Munich,3,0,BRE,Bundesliga
+Bayern Munich,2,2,DOR,Bundesliga
+Bayern Munich,4,0,FRA,Bundesliga
+Bayern Munich,2,0,FRE,Bundesliga
+Bayern Munich,4,2,HEI,Bundesliga
+Bayern Munich,5,0,HOF,Bundesliga
+Bayern Munich,4,3,KIE,Bundesliga
+Bayern Munich,5,1,LEI,Bundesliga
+Bayern Munich,1,1,LEV,Bundesliga
+Bayern Munich,3,0,MAI,Bundesliga
+Bayern Munich,2,0,MÖN,Bundesliga
+Bayern Munich,3,2,STP,Bundesliga
+Bayern Munich,4,0,STU,Bundesliga
+Bayern Munich,3,2,WOL,Bundesliga
+FC St. Pauli,1,1,AUG,Bundesliga
+FC St. Pauli,3,0,UNB,Bundesliga
+FC St. Pauli,0,2,BOC,Bundesliga
+FC St. Pauli,0,2,BRE,Bundesliga
+FC St. Pauli,0,2,DOR,Bundesliga
+FC St. Pauli,0,1,FRA,Bundesliga
+FC St. Pauli,0,1,FRE,Bundesliga
+FC St. Pauli,0,2,HEI,Bundesliga
+FC St. Pauli,1,0,HOF,Bundesliga
+FC St. Pauli,3,1,KIE,Bundesliga
+FC St. Pauli,0,0,LEI,Bundesliga
+FC St. Pauli,1,1,LEV,Bundesliga
+FC St. Pauli,0,3,MAI,Bundesliga
+FC St. Pauli,1,1,MÖN,Bundesliga
+FC St. Pauli,0,1,MUN,Bundesliga
+FC St. Pauli,0,1,STU,Bundesliga
+FC St. Pauli,0,0,WOL,Bundesliga
+VfB Stuttgart,4,0,AUG,Bundesliga
+VfB Stuttgart,3,2,UNB,Bundesliga
+VfB Stuttgart,2,0,BOC,Bundesliga
+VfB Stuttgart,1,2,BRE,Bundesliga
+VfB Stuttgart,5,1,DOR,Bundesliga
+VfB Stuttgart,2,3,FRA,Bundesliga
+VfB Stuttgart,4,0,FRE,Bundesliga
+VfB Stuttgart,0,1,HEI,Bundesliga
+VfB Stuttgart,1,1,HOF,Bundesliga
+VfB Stuttgart,2,1,KIE,Bundesliga
+VfB Stuttgart,2,1,LEI,Bundesliga
+VfB Stuttgart,3,4,LEV,Bundesliga
+VfB Stuttgart,3,3,MAI,Bundesliga
+VfB Stuttgart,1,2,MÖN,Bundesliga
+VfB Stuttgart,1,3,MUN,Bundesliga
+VfB Stuttgart,0,1,STP,Bundesliga
+VfB Stuttgart,1,2,WOL,Bundesliga
+VfL Wolfsburg,1,1,AUG,Bundesliga
+VfL Wolfsburg,1,0,UNB,Bundesliga
+VfL Wolfsburg,1,1,BOC,Bundesliga
+VfL Wolfsburg,2,4,BRE,Bundesliga
+VfL Wolfsburg,1,3,DOR,Bundesliga
+VfL Wolfsburg,1,2,FRA,Bundesliga
+VfL Wolfsburg,0,1,FRE,Bundesliga
+VfL Wolfsburg,0,1,HEI,Bundesliga
+VfL Wolfsburg,2,2,HOF,Bundesliga
+VfL Wolfsburg,2,2,KIE,Bundesliga
+VfL Wolfsburg,2,3,LEI,Bundesliga
+VfL Wolfsburg,0,0,LEV,Bundesliga
+VfL Wolfsburg,4,3,MAI,Bundesliga
+VfL Wolfsburg,5,1,MÖN,Bundesliga
+VfL Wolfsburg,2,3,MUN,Bundesliga
+VfL Wolfsburg,1,1,STP,Bundesliga
+VfL Wolfsburg,2,2,STU,Bundesliga
+Angers,2,0,AUX,Ligue 1
+Angers,2,0,BRE,Ligue 1
+Angers,1,1,HAC,Ligue 1
+Angers,0,1,LEN,Ligue 1
+Angers,0,2,LIL,Ligue 1
+Angers,0,3,OL,Ligue 1
+Angers,0,2,OM,Ligue 1
+Angers,0,2,ASM,Ligue 1
+Angers,2,0,MON,Ligue 1
+Angers,1,1,FCN,Ligue 1
+Angers,1,4,NIC,Ligue 1
+Angers,2,4,PSG,Ligue 1
+Angers,1,3,REI,Ligue 1
+Angers,0,3,REN,Ligue 1
+Angers,4,2,STE,Ligue 1
+Angers,2,1,STR,Ligue 1
+Angers,0,4,TFC,Ligue 1
+Auxerre,1,0,ANG,Ligue 1
+Auxerre,3,0,BRE,Ligue 1
+Auxerre,1,2,HAC,Ligue 1
+Auxerre,2,2,LEN,Ligue 1
+Auxerre,0,0,LIL,Ligue 1
+Auxerre,1,3,OL,Ligue 1
+Auxerre,3,0,OM,Ligue 1
+Auxerre,0,3,ASM,Ligue 1
+Auxerre,1,0,MON,Ligue 1
+Auxerre,1,1,FCN,Ligue 1
+Auxerre,2,1,NIC,Ligue 1
+Auxerre,0,0,PSG,Ligue 1
+Auxerre,2,1,REI,Ligue 1
+Auxerre,4,0,REN,Ligue 1
+Auxerre,1,1,STE,Ligue 1
+Auxerre,0,1,STR,Ligue 1
+Auxerre,2,2,TFC,Ligue 1
+Brest,2,0,ANG,Ligue 1
+Brest,2,2,AUX,Ligue 1
+Brest,2,0,HAC,Ligue 1
+Brest,1,3,LEN,Ligue 1
+Brest,2,0,LIL,Ligue 1
+Brest,2,1,OL,Ligue 1
+Brest,1,5,OM,Ligue 1
+Brest,2,1,ASM,Ligue 1
+Brest,1,0,MON,Ligue 1
+Brest,4,1,FCN,Ligue 1
+Brest,0,1,NIC,Ligue 1
+Brest,2,5,PSG,Ligue 1
+Brest,0,0,REI,Ligue 1
+Brest,1,1,REN,Ligue 1
+Brest,4,0,STE,Ligue 1
+Brest,3,1,STR,Ligue 1
+Brest,2,0,TFC,Ligue 1
+Le Havre,0,1,ANG,Ligue 1
+Le Havre,3,1,AUX,Ligue 1
+Le Havre,0,1,BRE,Ligue 1
+Le Havre,1,2,LEN,Ligue 1
+Le Havre,0,3,LIL,Ligue 1
+Le Havre,0,4,OL,Ligue 1
+Le Havre,1,3,OM,Ligue 1
+Le Havre,1,1,ASM,Ligue 1
+Le Havre,1,0,MON,Ligue 1
+Le Havre,3,2,FCN,Ligue 1
+Le Havre,1,3,NIC,Ligue 1
+Le Havre,1,4,PSG,Ligue 1
+Le Havre,0,3,REI,Ligue 1
+Le Havre,1,5,REN,Ligue 1
+Le Havre,1,1,STE,Ligue 1
+Le Havre,0,3,STR,Ligue 1
+Le Havre,1,4,TFC,Ligue 1
+Lens,1,0,ANG,Ligue 1
+Lens,0,4,AUX,Ligue 1
+Lens,2,0,BRE,Ligue 1
+Lens,3,4,HAC,Ligue 1
+Lens,0,2,LIL,Ligue 1
+Lens,0,0,OL,Ligue 1
+Lens,1,3,OM,Ligue 1
+Lens,4,0,ASM,Ligue 1
+Lens,2,0,MON,Ligue 1
+Lens,3,2,FCN,Ligue 1
+Lens,0,0,NIC,Ligue 1
+Lens,1,2,PSG,Ligue 1
+Lens,0,2,REI,Ligue 1
+Lens,1,0,REN,Ligue 1
+Lens,1,0,STE,Ligue 1
+Lens,0,2,STR,Ligue 1
+Lens,0,1,TFC,Ligue 1
+Lille,2,0,ANG,Ligue 1
+Lille,3,1,AUX,Ligue 1
+Lille,3,1,BRE,Ligue 1
+Lille,1,2,HAC,Ligue 1
+Lille,1,0,LEN,Ligue 1
+Lille,1,1,OL,Ligue 1
+Lille,1,1,OM,Ligue 1
+Lille,2,1,ASM,Ligue 1
+Lille,1,0,MON,Ligue 1
+Lille,1,1,FCN,Ligue 1
+Lille,2,1,NIC,Ligue 1
+Lille,1,3,PSG,Ligue 1
+Lille,2,1,REI,Ligue 1
+Lille,1,0,REN,Ligue 1
+Lille,4,1,STE,Ligue 1
+Lille,3,3,STR,Ligue 1
+Lille,2,1,TFC,Ligue 1
+Lyon,2,0,ANG,Ligue 1
+Lyon,2,2,AUX,Ligue 1
+Lyon,2,1,BRE,Ligue 1
+Lyon,4,2,HAC,Ligue 1
+Lyon,1,2,LEN,Ligue 1
+Lyon,2,1,LIL,Ligue 1
+Lyon,2,3,OM,Ligue 1
+Lyon,0,2,ASM,Ligue 1
+Lyon,1,0,MON,Ligue 1
+Lyon,2,0,FCN,Ligue 1
+Lyon,4,1,NIC,Ligue 1
+Lyon,2,3,PSG,Ligue 1
+Lyon,4,0,REI,Ligue 1
+Lyon,4,1,REN,Ligue 1
+Lyon,1,0,STE,Ligue 1
+Lyon,4,3,STR,Ligue 1
+Lyon,0,0,TFC,Ligue 1
+Marseille,1,1,ANG,Ligue 1
+Marseille,1,3,AUX,Ligue 1
+Marseille,4,1,BRE,Ligue 1
+Marseille,5,1,HAC,Ligue 1
+Marseille,0,1,LEN,Ligue 1
+Marseille,1,1,LIL,Ligue 1
+Marseille,3,2,OL,Ligue 1
+Marseille,2,1,ASM,Ligue 1
+Marseille,5,1,MON,Ligue 1
+Marseille,2,0,FCN,Ligue 1
+Marseille,2,0,NIC,Ligue 1
+Marseille,0,3,PSG,Ligue 1
+Marseille,2,2,REI,Ligue 1
+Marseille,4,2,REN,Ligue 1
+Marseille,5,1,STE,Ligue 1
+Marseille,1,1,STR,Ligue 1
+Marseille,3,2,TFC,Ligue 1
+Monaco,0,1,ANG,Ligue 1
+Monaco,4,2,AUX,Ligue 1
+Monaco,3,2,BRE,Ligue 1
+Monaco,3,1,HAC,Ligue 1
+Monaco,1,1,LEN,Ligue 1
+Monaco,0,0,LIL,Ligue 1
+Monaco,2,0,OL,Ligue 1
+Monaco,3,0,OM,Ligue 1
+Monaco,2,1,MON,Ligue 1
+Monaco,7,1,FCN,Ligue 1
+Monaco,2,1,NIC,Ligue 1
+Monaco,2,4,PSG,Ligue 1
+Monaco,3,0,REI,Ligue 1
+Monaco,3,2,REN,Ligue 1
+Monaco,1,0,STE,Ligue 1
+Monaco,0,0,STR,Ligue 1
+Monaco,2,0,TFC,Ligue 1
+Montpellier,1,3,ANG,Ligue 1
+Montpellier,3,2,AUX,Ligue 1
+Montpellier,3,1,BRE,Ligue 1
+Montpellier,0,2,HAC,Ligue 1
+Montpellier,0,2,LEN,Ligue 1
+Montpellier,2,2,LIL,Ligue 1
+Montpellier,1,4,OL,Ligue 1
+Montpellier,0,5,OM,Ligue 1
+Montpellier,2,1,ASM,Ligue 1
+Montpellier,1,3,FCN,Ligue 1
+Montpellier,2,2,NIC,Ligue 1
+Montpellier,1,4,PSG,Ligue 1
+Montpellier,0,0,REI,Ligue 1
+Montpellier,0,4,REN,Ligue 1
+Montpellier,0,2,STE,Ligue 1
+Montpellier,1,1,STR,Ligue 1
+Montpellier,0,3,TFC,Ligue 1
+Nantes,0,1,ANG,Ligue 1
+Nantes,2,0,AUX,Ligue 1
+Nantes,0,2,BRE,Ligue 1
+Nantes,0,2,HAC,Ligue 1
+Nantes,3,1,LEN,Ligue 1
+Nantes,1,0,LIL,Ligue 1
+Nantes,1,1,OL,Ligue 1
+Nantes,1,2,OM,Ligue 1
+Nantes,2,2,ASM,Ligue 1
+Nantes,3,0,MON,Ligue 1
+Nantes,1,1,NIC,Ligue 1
+Nantes,1,1,PSG,Ligue 1
+Nantes,1,2,REI,Ligue 1
+Nantes,1,0,REN,Ligue 1
+Nantes,2,2,STE,Ligue 1
+Nantes,0,1,STR,Ligue 1
+Nantes,0,0,TFC,Ligue 1
+Nice,2,1,ANG,Ligue 1
+Nice,1,1,AUX,Ligue 1
+Nice,6,0,BRE,Ligue 1
+Nice,2,1,HAC,Ligue 1
+Nice,2,0,LEN,Ligue 1
+Nice,2,2,LIL,Ligue 1
+Nice,0,2,OL,Ligue 1
+Nice,2,0,OM,Ligue 1
+Nice,2,1,ASM,Ligue 1
+Nice,2,0,MON,Ligue 1
+Nice,1,2,FCN,Ligue 1
+Nice,1,1,PSG,Ligue 1
+Nice,1,0,REI,Ligue 1
+Nice,3,2,REN,Ligue 1
+Nice,8,0,STE,Ligue 1
+Nice,2,1,STR,Ligue 1
+Nice,1,1,TFC,Ligue 1
+Paris SG,1,0,ANG,Ligue 1
+Paris SG,3,1,AUX,Ligue 1
+Paris SG,3,1,BRE,Ligue 1
+Paris SG,2,1,HAC,Ligue 1
+Paris SG,1,0,LEN,Ligue 1
+Paris SG,4,1,LIL,Ligue 1
+Paris SG,3,1,OL,Ligue 1
+Paris SG,3,1,OM,Ligue 1
+Paris SG,4,1,ASM,Ligue 1
+Paris SG,6,0,MON,Ligue 1
+Paris SG,1,1,FCN,Ligue 1
+Paris SG,1,3,NIC,Ligue 1
+Paris SG,1,1,REI,Ligue 1
+Paris SG,3,1,REN,Ligue 1
+Paris SG,2,1,STE,Ligue 1
+Paris SG,4,2,STR,Ligue 1
+Paris SG,3,0,TFC,Ligue 1
+Reims,0,1,ANG,Ligue 1
+Reims,0,2,AUX,Ligue 1
+Reims,1,2,BRE,Ligue 1
+Reims,1,1,HAC,Ligue 1
+Reims,0,3,LEN,Ligue 1
+Reims,0,2,LIL,Ligue 1
+Reims,1,1,OL,Ligue 1
+Reims,3,1,OM,Ligue 1
+Reims,0,0,ASM,Ligue 1
+Reims,4,2,MON,Ligue 1
+Reims,1,2,FCN,Ligue 1
+Reims,2,4,NIC,Ligue 1
+Reims,1,1,PSG,Ligue 1
+Reims,2,1,REN,Ligue 1
+Reims,0,2,STE,Ligue 1
+Reims,0,1,STR,Ligue 1
+Reims,1,0,TFC,Ligue 1
+Rennes,2,0,ANG,Ligue 1
+Rennes,0,1,AUX,Ligue 1
+Rennes,1,2,BRE,Ligue 1
+Rennes,1,0,HAC,Ligue 1
+Rennes,1,1,LEN,Ligue 1
+Rennes,0,2,LIL,Ligue 1
+Rennes,3,0,OL,Ligue 1
+Rennes,1,2,OM,Ligue 1
+Rennes,1,2,ASM,Ligue 1
+Rennes,3,0,MON,Ligue 1
+Rennes,2,1,FCN,Ligue 1
+Rennes,2,0,NIC,Ligue 1
+Rennes,1,4,PSG,Ligue 1
+Rennes,1,0,REI,Ligue 1
+Rennes,5,0,STE,Ligue 1
+Rennes,1,0,STR,Ligue 1
+Rennes,0,2,TFC,Ligue 1
+Saint-Étienne,3,3,ANG,Ligue 1
+Saint-Étienne,3,1,AUX,Ligue 1
+Saint-Étienne,3,3,BRE,Ligue 1
+Saint-Étienne,0,2,HAC,Ligue 1
+Saint-Étienne,0,2,LEN,Ligue 1
+Saint-Étienne,1,0,LIL,Ligue 1
+Saint-Étienne,2,1,OL,Ligue 1
+Saint-Étienne,0,2,OM,Ligue 1
+Saint-Étienne,1,3,ASM,Ligue 1
+Saint-Étienne,1,0,MON,Ligue 1
+Saint-Étienne,1,1,FCN,Ligue 1
+Saint-Étienne,1,3,NIC,Ligue 1
+Saint-Étienne,1,6,PSG,Ligue 1
+Saint-Étienne,3,1,REI,Ligue 1
+Saint-Étienne,0,2,REN,Ligue 1
+Saint-Étienne,2,0,STR,Ligue 1
+Saint-Étienne,2,3,TFC,Ligue 1
+Strasbourg,1,1,ANG,Ligue 1
+Strasbourg,3,1,AUX,Ligue 1
+Strasbourg,0,0,BRE,Ligue 1
+Strasbourg,2,3,HAC,Ligue 1
+Strasbourg,2,2,LEN,Ligue 1
+Strasbourg,2,1,LIL,Ligue 1
+Strasbourg,4,2,OL,Ligue 1
+Strasbourg,1,0,OM,Ligue 1
+Strasbourg,1,3,ASM,Ligue 1
+Strasbourg,2,0,MON,Ligue 1
+Strasbourg,3,1,FCN,Ligue 1
+Strasbourg,2,2,NIC,Ligue 1
+Strasbourg,2,1,PSG,Ligue 1
+Strasbourg,0,0,REI,Ligue 1
+Strasbourg,3,1,REN,Ligue 1
+Strasbourg,3,1,STE,Ligue 1
+Strasbourg,2,1,TFC,Ligue 1
+Toulouse,1,1,ANG,Ligue 1
+Toulouse,2,0,AUX,Ligue 1
+Toulouse,2,4,BRE,Ligue 1
+Toulouse,2,0,HAC,Ligue 1
+Toulouse,1,1,LEN,Ligue 1
+Toulouse,1,2,LIL,Ligue 1
+Toulouse,1,2,OL,Ligue 1
+Toulouse,1,3,OM,Ligue 1
+Toulouse,1,1,ASM,Ligue 1
+Toulouse,1,2,MON,Ligue 1
+Toulouse,0,0,FCN,Ligue 1
+Toulouse,1,1,NIC,Ligue 1
+Toulouse,0,1,PSG,Ligue 1
+Toulouse,1,0,REI,Ligue 1
+Toulouse,2,1,REN,Ligue 1
+Toulouse,2,1,STE,Ligue 1
+Toulouse,1,2,STR,Ligue 1
+Ajax,3,0,ALM,Eredivisie
+Ajax,2,2,AZ,Eredivisie
+Ajax,2,1,FEY,Eredivisie
+Ajax,5,0,FOR,Eredivisie
+Ajax,2,0,GAE,Eredivisie
+Ajax,3,1,GRO,Eredivisie
+Ajax,1,0,HEE,Eredivisie
+Ajax,4,0,HER,Eredivisie
+Ajax,3,1,NAC,Eredivisie
+Ajax,0,3,NEC,Eredivisie
+Ajax,2,0,PEC,Eredivisie
+Ajax,3,2,PSV,Eredivisie
+Ajax,2,1,RKC,Eredivisie
+Ajax,1,1,SPA,Eredivisie
+Ajax,2,0,TWE,Eredivisie
+Ajax,2,2,UTR,Eredivisie
+Ajax,1,0,WIL,Eredivisie
+Almere City,0,1,AJA,Eredivisie
+Almere City,0,1,AZ,Eredivisie
+Almere City,1,4,FEY,Eredivisie
+Almere City,1,1,FOR,Eredivisie
+Almere City,0,0,GAE,Eredivisie
+Almere City,1,1,GRO,Eredivisie
+Almere City,3,0,HEE,Eredivisie
+Almere City,0,2,HER,Eredivisie
+Almere City,1,1,NAC,Eredivisie
+Almere City,1,0,NEC,Eredivisie
+Almere City,2,2,PEC,Eredivisie
+Almere City,1,7,PSV,Eredivisie
+Almere City,1,4,RKC,Eredivisie
+Almere City,0,3,SPA,Eredivisie
+Almere City,0,5,TWE,Eredivisie
+Almere City,1,3,UTR,Eredivisie
+Almere City,0,1,WIL,Eredivisie
+AZ,2,1,AJA,Eredivisie
+AZ,1,1,ALM,Eredivisie
+AZ,0,1,FEY,Eredivisie
+AZ,1,0,FOR,Eredivisie
+AZ,2,2,GAE,Eredivisie
+AZ,3,0,GRO,Eredivisie
+AZ,9,1,HEE,Eredivisie
+AZ,1,0,HER,Eredivisie
+AZ,1,1,NAC,Eredivisie
+AZ,1,0,NEC,Eredivisie
+AZ,2,0,PEC,Eredivisie
+AZ,1,2,PSV,Eredivisie
+AZ,2,2,RKC,Eredivisie
+AZ,1,2,SPA,Eredivisie
+AZ,1,0,TWE,Eredivisie
+AZ,1,2,UTR,Eredivisie
+AZ,1,2,WIL,Eredivisie
+Feyenoord,0,2,AJA,Eredivisie
+Feyenoord,2,1,ALM,Eredivisie
+Feyenoord,3,2,AZ,Eredivisie
+Feyenoord,1,1,FOR,Eredivisie
+Feyenoord,3,2,GAE,Eredivisie
+Feyenoord,4,1,GRO,Eredivisie
+Feyenoord,3,0,HEE,Eredivisie
+Feyenoord,5,2,HER,Eredivisie
+Feyenoord,2,0,NAC,Eredivisie
+Feyenoord,0,0,NEC,Eredivisie
+Feyenoord,4,0,PEC,Eredivisie
+Feyenoord,2,3,PSV,Eredivisie
+Feyenoord,2,0,RKC,Eredivisie
+Feyenoord,3,0,SPA,Eredivisie
+Feyenoord,2,1,TWE,Eredivisie
+Feyenoord,1,2,UTR,Eredivisie
+Feyenoord,1,1,WIL,Eredivisie
+Fortuna Sittard,0,2,AJA,Eredivisie
+Fortuna Sittard,3,0,ALM,Eredivisie
+Fortuna Sittard,1,0,AZ,Eredivisie
+Fortuna Sittard,0,2,FEY,Eredivisie
+Fortuna Sittard,0,3,GAE,Eredivisie
+Fortuna Sittard,1,0,GRO,Eredivisie
+Fortuna Sittard,3,0,HEE,Eredivisie
+Fortuna Sittard,1,0,HER,Eredivisie
+Fortuna Sittard,1,0,NAC,Eredivisie
+Fortuna Sittard,0,3,NEC,Eredivisie
+Fortuna Sittard,1,4,PEC,Eredivisie
+Fortuna Sittard,1,3,PSV,Eredivisie
+Fortuna Sittard,3,2,RKC,Eredivisie
+Fortuna Sittard,0,3,SPA,Eredivisie
+Fortuna Sittard,1,2,TWE,Eredivisie
+Fortuna Sittard,0,0,UTR,Eredivisie
+Fortuna Sittard,1,0,WIL,Eredivisie
+Go Ahead Eagles,1,1,AJA,Eredivisie
+Go Ahead Eagles,3,0,ALM,Eredivisie
+Go Ahead Eagles,0,3,AZ,Eredivisie
+Go Ahead Eagles,1,5,FEY,Eredivisie
+Go Ahead Eagles,0,2,FOR,Eredivisie
+Go Ahead Eagles,2,1,GRO,Eredivisie
+Go Ahead Eagles,1,0,HEE,Eredivisie
+Go Ahead Eagles,4,1,HER,Eredivisie
+Go Ahead Eagles,2,1,NAC,Eredivisie
+Go Ahead Eagles,5,0,NEC,Eredivisie
+Go Ahead Eagles,2,2,PEC,Eredivisie
+Go Ahead Eagles,3,2,PSV,Eredivisie
+Go Ahead Eagles,2,0,RKC,Eredivisie
+Go Ahead Eagles,1,0,SPA,Eredivisie
+Go Ahead Eagles,2,2,TWE,Eredivisie
+Go Ahead Eagles,2,2,UTR,Eredivisie
+Go Ahead Eagles,1,0,WIL,Eredivisie
+Groningen,2,2,AJA,Eredivisie
+Groningen,0,0,ALM,Eredivisie
+Groningen,0,0,AZ,Eredivisie
+Groningen,2,2,FEY,Eredivisie
+Groningen,1,0,FOR,Eredivisie
+Groningen,0,1,GAE,Eredivisie
+Groningen,1,0,HEE,Eredivisie
+Groningen,4,1,HER,Eredivisie
+Groningen,4,1,NAC,Eredivisie
+Groningen,2,1,NEC,Eredivisie
+Groningen,0,0,PEC,Eredivisie
+Groningen,1,3,PSV,Eredivisie
+Groningen,6,1,RKC,Eredivisie
+Groningen,1,0,SPA,Eredivisie
+Groningen,1,1,TWE,Eredivisie
+Groningen,0,1,UTR,Eredivisie
+Groningen,2,0,WIL,Eredivisie
+Heerenveen,0,2,AJA,Eredivisie
+Heerenveen,2,1,ALM,Eredivisie
+Heerenveen,3,1,AZ,Eredivisie
+Heerenveen,2,0,FEY,Eredivisie
+Heerenveen,2,2,FOR,Eredivisie
+Heerenveen,1,0,GAE,Eredivisie
+Heerenveen,2,1,GRO,Eredivisie
+Heerenveen,1,1,HER,Eredivisie
+Heerenveen,4,0,NAC,Eredivisie
+Heerenveen,1,0,NEC,Eredivisie
+Heerenveen,1,1,PEC,Eredivisie
+Heerenveen,1,0,PSV,Eredivisie
+Heerenveen,1,1,RKC,Eredivisie
+Heerenveen,2,0,SPA,Eredivisie
+Heerenveen,3,3,TWE,Eredivisie
+Heerenveen,1,1,UTR,Eredivisie
+Heerenveen,3,1,WIL,Eredivisie
+Heracles Almelo,3,4,AJA,Eredivisie
+Heracles Almelo,0,0,ALM,Eredivisie
+Heracles Almelo,1,0,AZ,Eredivisie
+Heracles Almelo,1,4,FEY,Eredivisie
+Heracles Almelo,2,2,FOR,Eredivisie
+Heracles Almelo,4,2,GAE,Eredivisie
+Heracles Almelo,1,1,GRO,Eredivisie
+Heracles Almelo,2,1,HEE,Eredivisie
+Heracles Almelo,2,0,NAC,Eredivisie
+Heracles Almelo,1,2,NEC,Eredivisie
+Heracles Almelo,4,2,PEC,Eredivisie
+Heracles Almelo,1,3,PSV,Eredivisie
+Heracles Almelo,2,2,RKC,Eredivisie
+Heracles Almelo,1,1,SPA,Eredivisie
+Heracles Almelo,2,1,TWE,Eredivisie
+Heracles Almelo,1,1,UTR,Eredivisie
+Heracles Almelo,1,1,WIL,Eredivisie
+NAC Breda,2,1,AJA,Eredivisie
+NAC Breda,1,0,ALM,Eredivisie
+NAC Breda,1,2,AZ,Eredivisie
+NAC Breda,0,0,FEY,Eredivisie
+NAC Breda,1,0,FOR,Eredivisie
+NAC Breda,1,1,GAE,Eredivisie
+NAC Breda,1,1,GRO,Eredivisie
+NAC Breda,2,4,HEE,Eredivisie
+NAC Breda,1,1,HER,Eredivisie
+NAC Breda,1,0,NEC,Eredivisie
+NAC Breda,1,3,PEC,Eredivisie
+NAC Breda,0,3,PSV,Eredivisie
+NAC Breda,4,1,RKC,Eredivisie
+NAC Breda,1,1,SPA,Eredivisie
+NAC Breda,2,1,TWE,Eredivisie
+NAC Breda,1,2,UTR,Eredivisie
+NAC Breda,1,1,WIL,Eredivisie
+NEC,1,2,AJA,Eredivisie
+NEC,2,2,ALM,Eredivisie
+NEC,3,3,AZ,Eredivisie
+NEC,1,1,FEY,Eredivisie
+NEC,4,1,FOR,Eredivisie
+NEC,2,3,GAE,Eredivisie
+NEC,6,0,GRO,Eredivisie
+NEC,3,0,HEE,Eredivisie
+NEC,1,2,HER,Eredivisie
+NEC,3,0,NAC,Eredivisie
+NEC,1,0,PEC,Eredivisie
+NEC,3,3,PSV,Eredivisie
+NEC,2,1,RKC,Eredivisie
+NEC,1,1,SPA,Eredivisie
+NEC,1,2,TWE,Eredivisie
+NEC,1,2,UTR,Eredivisie
+NEC,1,1,WIL,Eredivisie
+PEC Zwolle,0,1,AJA,Eredivisie
+PEC Zwolle,1,0,ALM,Eredivisie
+PEC Zwolle,1,2,AZ,Eredivisie
+PEC Zwolle,1,5,FEY,Eredivisie
+PEC Zwolle,3,1,FOR,Eredivisie
+PEC Zwolle,1,1,GAE,Eredivisie
+PEC Zwolle,2,0,GRO,Eredivisie
+PEC Zwolle,1,1,HEE,Eredivisie
+PEC Zwolle,3,0,HER,Eredivisie
+PEC Zwolle,1,2,NAC,Eredivisie
+PEC Zwolle,0,1,NEC,Eredivisie
+PEC Zwolle,3,1,PSV,Eredivisie
+PEC Zwolle,2,0,RKC,Eredivisie
+PEC Zwolle,1,0,SPA,Eredivisie
+PEC Zwolle,1,1,TWE,Eredivisie
+PEC Zwolle,3,3,UTR,Eredivisie
+PEC Zwolle,0,1,WIL,Eredivisie
+PSV,0,2,AJA,Eredivisie
+PSV,5,0,ALM,Eredivisie
+PSV,2,2,AZ,Eredivisie
+PSV,3,0,FEY,Eredivisie
+PSV,4,1,FOR,Eredivisie
+PSV,3,0,GAE,Eredivisie
+PSV,5,0,GRO,Eredivisie
+PSV,2,1,HEE,Eredivisie
+PSV,4,1,HER,Eredivisie
+PSV,3,2,NAC,Eredivisie
+PSV,2,0,NEC,Eredivisie
+PSV,6,0,PEC,Eredivisie
+PSV,5,1,RKC,Eredivisie
+PSV,2,1,SPA,Eredivisie
+PSV,6,1,TWE,Eredivisie
+PSV,2,2,UTR,Eredivisie
+PSV,1,1,WIL,Eredivisie
+RKC Waalwijk,0,2,AJA,Eredivisie
+RKC Waalwijk,2,0,ALM,Eredivisie
+RKC Waalwijk,0,3,AZ,Eredivisie
+RKC Waalwijk,2,3,FEY,Eredivisie
+RKC Waalwijk,1,2,FOR,Eredivisie
+RKC Waalwijk,5,3,GAE,Eredivisie
+RKC Waalwijk,1,2,GRO,Eredivisie
+RKC Waalwijk,3,1,HEE,Eredivisie
+RKC Waalwijk,0,0,HER,Eredivisie
+RKC Waalwijk,5,0,NAC,Eredivisie
+RKC Waalwijk,0,3,NEC,Eredivisie
+RKC Waalwijk,1,1,PEC,Eredivisie
+RKC Waalwijk,0,3,PSV,Eredivisie
+RKC Waalwijk,1,2,SPA,Eredivisie
+RKC Waalwijk,2,2,TWE,Eredivisie
+RKC Waalwijk,0,4,UTR,Eredivisie
+RKC Waalwijk,2,0,WIL,Eredivisie
+Sparta Rotterdam,0,2,AJA,Eredivisie
+Sparta Rotterdam,2,2,ALM,Eredivisie
+Sparta Rotterdam,1,2,AZ,Eredivisie
+Sparta Rotterdam,1,1,FEY,Eredivisie
+Sparta Rotterdam,1,1,FOR,Eredivisie
+Sparta Rotterdam,1,2,GAE,Eredivisie
+Sparta Rotterdam,1,0,GRO,Eredivisie
+Sparta Rotterdam,3,1,HEE,Eredivisie
+Sparta Rotterdam,0,0,HER,Eredivisie
+Sparta Rotterdam,0,2,NAC,Eredivisie
+Sparta Rotterdam,2,0,NEC,Eredivisie
+Sparta Rotterdam,1,1,PEC,Eredivisie
+Sparta Rotterdam,1,3,PSV,Eredivisie
+Sparta Rotterdam,1,1,RKC,Eredivisie
+Sparta Rotterdam,0,2,TWE,Eredivisie
+Sparta Rotterdam,1,4,UTR,Eredivisie
+Sparta Rotterdam,4,0,WIL,Eredivisie
+Twente,2,2,AJA,Eredivisie
+Twente,1,0,ALM,Eredivisie
+Twente,2,3,AZ,Eredivisie
+Twente,2,6,FEY,Eredivisie
+Twente,1,1,FOR,Eredivisie
+Twente,3,2,GAE,Eredivisie
+Twente,2,0,GRO,Eredivisie
+Twente,2,0,HEE,Eredivisie
+Twente,5,0,HER,Eredivisie
+Twente,1,0,NAC,Eredivisie
+Twente,2,0,NEC,Eredivisie
+Twente,1,1,PEC,Eredivisie
+Twente,1,3,PSV,Eredivisie
+Twente,2,0,RKC,Eredivisie
+Twente,1,1,SPA,Eredivisie
+Twente,2,0,UTR,Eredivisie
+Twente,6,2,WIL,Eredivisie
+Utrecht,4,0,AJA,Eredivisie
+Utrecht,0,1,ALM,Eredivisie
+Utrecht,0,0,AZ,Eredivisie
+Utrecht,0,2,FEY,Eredivisie
+Utrecht,2,5,FOR,Eredivisie
+Utrecht,3,3,GAE,Eredivisie
+Utrecht,3,1,GRO,Eredivisie
+Utrecht,2,0,HEE,Eredivisie
+Utrecht,1,0,HER,Eredivisie
+Utrecht,1,0,NAC,Eredivisie
+Utrecht,0,1,NEC,Eredivisie
+Utrecht,1,0,PEC,Eredivisie
+Utrecht,2,5,PSV,Eredivisie
+Utrecht,3,2,RKC,Eredivisie
+Utrecht,1,1,SPA,Eredivisie
+Utrecht,2,1,TWE,Eredivisie
+Utrecht,3,2,WIL,Eredivisie
+Willem II,1,2,AJA,Eredivisie
+Willem II,0,2,ALM,Eredivisie
+Willem II,0,2,AZ,Eredivisie
+Willem II,1,1,FEY,Eredivisie
+Willem II,0,0,FOR,Eredivisie
+Willem II,2,0,GAE,Eredivisie
+Willem II,1,3,GRO,Eredivisie
+Willem II,1,2,HEE,Eredivisie
+Willem II,1,2,HER,Eredivisie
+Willem II,2,2,NAC,Eredivisie
+Willem II,4,1,NEC,Eredivisie
+Willem II,1,2,PEC,Eredivisie
+Willem II,0,2,PSV,Eredivisie
+Willem II,3,0,RKC,Eredivisie
+Willem II,1,2,SPA,Eredivisie
+Willem II,0,1,TWE,Eredivisie
+Willem II,2,3,UTR,Eredivisie
+Arouca,1,1,AVS,Primeira Liga
+Arouca,0,2,BEN,Primeira Liga
+Arouca,4,1,BOA,Primeira Liga
+Arouca,1,2,BRA,Primeira Liga
+Arouca,0,0,CAS,Primeira Liga
+Arouca,1,1,EST,Primeira Liga
+Arouca,1,0,AMA,Primeira Liga
+Arouca,1,2,FAM,Primeira Liga
+Arouca,2,2,FAR,Primeira Liga
+Arouca,1,1,GIL,Primeira Liga
+Arouca,1,0,MOR,Primeira Liga
+Arouca,1,0,NAC,Primeira Liga
+Arouca,0,2,POR,Primeira Liga
+Arouca,1,1,RAV,Primeira Liga
+Arouca,1,0,STA,Primeira Liga
+Arouca,0,3,SPO,Primeira Liga
+Arouca,0,1,VSC,Primeira Liga
+AVS,0,1,ARO,Primeira Liga
+AVS,1,1,BEN,Primeira Liga
+AVS,1,2,BOA,Primeira Liga
+AVS,0,1,BRA,Primeira Liga
+AVS,1,1,CAS,Primeira Liga
+AVS,0,3,EST,Primeira Liga
+AVS,1,1,AMA,Primeira Liga
+AVS,2,3,FAM,Primeira Liga
+AVS,0,0,FAR,Primeira Liga
+AVS,1,0,GIL,Primeira Liga
+AVS,0,3,MOR,Primeira Liga
+AVS,1,1,NAC,Primeira Liga
+AVS,0,5,POR,Primeira Liga
+AVS,1,0,RAV,Primeira Liga
+AVS,1,2,STA,Primeira Liga
+AVS,2,2,SPO,Primeira Liga
+AVS,1,0,VSC,Primeira Liga
+Benfica,2,2,ARO,Primeira Liga
+Benfica,6,0,AVS,Primeira Liga
+Benfica,3,0,BOA,Primeira Liga
+Benfica,1,2,BRA,Primeira Liga
+Benfica,3,0,CAS,Primeira Liga
+Benfica,3,0,EST,Primeira Liga
+Benfica,1,0,AMA,Primeira Liga
+Benfica,4,0,FAM,Primeira Liga
+Benfica,3,2,FAR,Primeira Liga
+Benfica,5,1,GIL,Primeira Liga
+Benfica,3,2,MOR,Primeira Liga
+Benfica,3,0,NAC,Primeira Liga
+Benfica,4,1,POR,Primeira Liga
+Benfica,5,0,RAV,Primeira Liga
+Benfica,4,1,STA,Primeira Liga
+Benfica,1,1,SPO,Primeira Liga
+Benfica,1,0,VSC,Primeira Liga
+Boavista,1,3,ARO,Primeira Liga
+Boavista,0,0,AVS,Primeira Liga
+Boavista,0,3,BEN,Primeira Liga
+Boavista,0,1,BRA,Primeira Liga
+Boavista,2,3,CAS,Primeira Liga
+Boavista,0,0,EST,Primeira Liga
+Boavista,0,1,AMA,Primeira Liga
+Boavista,0,2,FAM,Primeira Liga
+Boavista,1,1,FAR,Primeira Liga
+Boavista,1,3,GIL,Primeira Liga
+Boavista,0,2,MOR,Primeira Liga
+Boavista,0,1,NAC,Primeira Liga
+Boavista,1,2,POR,Primeira Liga
+Boavista,0,2,RAV,Primeira Liga
+Boavista,1,0,STA,Primeira Liga
+Boavista,0,5,SPO,Primeira Liga
+Boavista,1,2,VSC,Primeira Liga
+Braga,2,1,ARO,Primeira Liga
+Braga,4,1,AVS,Primeira Liga
+Braga,1,1,BEN,Primeira Liga
+Braga,3,0,BOA,Primeira Liga
+Braga,1,2,CAS,Primeira Liga
+Braga,2,2,EST,Primeira Liga
+Braga,1,1,AMA,Primeira Liga
+Braga,3,3,FAM,Primeira Liga
+Braga,2,0,FAR,Primeira Liga
+Braga,2,0,GIL,Primeira Liga
+Braga,3,1,MOR,Primeira Liga
+Braga,1,0,NAC,Primeira Liga
+Braga,1,0,POR,Primeira Liga
+Braga,4,0,RAV,Primeira Liga
+Braga,1,1,STA,Primeira Liga
+Braga,2,4,SPO,Primeira Liga
+Braga,0,2,VSC,Primeira Liga
+Casa Pia,3,1,ARO,Primeira Liga
+Casa Pia,1,1,AVS,Primeira Liga
+Casa Pia,3,1,BEN,Primeira Liga
+Casa Pia,0,1,BOA,Primeira Liga
+Casa Pia,2,1,BRA,Primeira Liga
+Casa Pia,1,3,EST,Primeira Liga
+Casa Pia,1,0,AMA,Primeira Liga
+Casa Pia,1,1,FAM,Primeira Liga
+Casa Pia,1,1,FAR,Primeira Liga
+Casa Pia,1,0,GIL,Primeira Liga
+Casa Pia,3,1,MOR,Primeira Liga
+Casa Pia,1,0,NAC,Primeira Liga
+Casa Pia,0,1,POR,Primeira Liga
+Casa Pia,2,1,RAV,Primeira Liga
+Casa Pia,0,2,STA,Primeira Liga
+Casa Pia,1,3,SPO,Primeira Liga
+Casa Pia,1,1,VSC,Primeira Liga
+Estoril,4,1,ARO,Primeira Liga
+Estoril,0,0,AVS,Primeira Liga
+Estoril,1,2,BEN,Primeira Liga
+Estoril,2,1,BOA,Primeira Liga
+Estoril,0,2,BRA,Primeira Liga
+Estoril,0,2,CAS,Primeira Liga
+Estoril,4,0,AMA,Primeira Liga
+Estoril,2,1,FAM,Primeira Liga
+Estoril,2,2,FAR,Primeira Liga
+Estoril,0,0,GIL,Primeira Liga
+Estoril,2,2,MOR,Primeira Liga
+Estoril,1,0,NAC,Primeira Liga
+Estoril,1,2,POR,Primeira Liga
+Estoril,2,1,RAV,Primeira Liga
+Estoril,1,4,STA,Primeira Liga
+Estoril,0,3,SPO,Primeira Liga
+Estoril,1,0,VSC,Primeira Liga
+Estrela da Amadora,2,1,ARO,Primeira Liga
+Estrela da Amadora,0,1,AVS,Primeira Liga
+Estrela da Amadora,2,3,BEN,Primeira Liga
+Estrela da Amadora,2,2,BOA,Primeira Liga
+Estrela da Amadora,0,1,BRA,Primeira Liga
+Estrela da Amadora,0,1,CAS,Primeira Liga
+Estrela da Amadora,2,4,EST,Primeira Liga
+Estrela da Amadora,0,3,FAM,Primeira Liga
+Estrela da Amadora,0,1,FAR,Primeira Liga
+Estrela da Amadora,1,1,GIL,Primeira Liga
+Estrela da Amadora,2,1,MOR,Primeira Liga
+Estrela da Amadora,2,0,NAC,Primeira Liga
+Estrela da Amadora,2,0,POR,Primeira Liga
+Estrela da Amadora,1,0,RAV,Primeira Liga
+Estrela da Amadora,0,0,STA,Primeira Liga
+Estrela da Amadora,0,3,SPO,Primeira Liga
+Estrela da Amadora,2,2,VSC,Primeira Liga
+Famalicão,0,0,ARO,Primeira Liga
+Famalicão,4,1,AVS,Primeira Liga
+Famalicão,2,0,BEN,Primeira Liga
+Famalicão,1,0,BOA,Primeira Liga
+Famalicão,1,1,BRA,Primeira Liga
+Famalicão,2,1,CAS,Primeira Liga
+Famalicão,3,0,EST,Primeira Liga
+Famalicão,0,0,AMA,Primeira Liga
+Famalicão,1,2,FAR,Primeira Liga
+Famalicão,1,1,GIL,Primeira Liga
+Famalicão,2,0,MOR,Primeira Liga
+Famalicão,0,0,NAC,Primeira Liga
+Famalicão,1,1,POR,Primeira Liga
+Famalicão,1,0,RAV,Primeira Liga
+Famalicão,1,2,STA,Primeira Liga
+Famalicão,0,3,SPO,Primeira Liga
+Famalicão,0,0,VSC,Primeira Liga
+Farense,0,1,ARO,Primeira Liga
+Farense,0,1,AVS,Primeira Liga
+Farense,1,2,BEN,Primeira Liga
+Farense,0,1,BOA,Primeira Liga
+Farense,0,1,BRA,Primeira Liga
+Farense,0,0,CAS,Primeira Liga
+Farense,1,0,EST,Primeira Liga
+Farense,1,0,AMA,Primeira Liga
+Farense,2,1,FAM,Primeira Liga
+Farense,0,1,GIL,Primeira Liga
+Farense,1,2,MOR,Primeira Liga
+Farense,0,2,NAC,Primeira Liga
+Farense,0,1,POR,Primeira Liga
+Farense,1,2,RAV,Primeira Liga
+Farense,1,2,STA,Primeira Liga
+Farense,0,5,SPO,Primeira Liga
+Farense,2,2,VSC,Primeira Liga
+Gil Vicente,1,1,ARO,Primeira Liga
+Gil Vicente,4,2,AVS,Primeira Liga
+Gil Vicente,0,3,BEN,Primeira Liga
+Gil Vicente,1,2,BOA,Primeira Liga
+Gil Vicente,0,0,BRA,Primeira Liga
+Gil Vicente,1,1,CAS,Primeira Liga
+Gil Vicente,1,2,EST,Primeira Liga
+Gil Vicente,3,0,AMA,Primeira Liga
+Gil Vicente,0,2,FAM,Primeira Liga
+Gil Vicente,1,0,FAR,Primeira Liga
+Gil Vicente,0,1,MOR,Primeira Liga
+Gil Vicente,2,1,NAC,Primeira Liga
+Gil Vicente,3,1,POR,Primeira Liga
+Gil Vicente,1,1,RAV,Primeira Liga
+Gil Vicente,0,1,STA,Primeira Liga
+Gil Vicente,0,0,SPO,Primeira Liga
+Gil Vicente,0,1,VSC,Primeira Liga
+Moreirense,3,1,ARO,Primeira Liga
+Moreirense,1,1,AVS,Primeira Liga
+Moreirense,1,1,BEN,Primeira Liga
+Moreirense,1,0,BOA,Primeira Liga
+Moreirense,1,2,BRA,Primeira Liga
+Moreirense,3,2,CAS,Primeira Liga
+Moreirense,2,2,EST,Primeira Liga
+Moreirense,1,1,AMA,Primeira Liga
+Moreirense,0,0,FAM,Primeira Liga
+Moreirense,0,0,FAR,Primeira Liga
+Moreirense,3,2,GIL,Primeira Liga
+Moreirense,1,1,NAC,Primeira Liga
+Moreirense,0,3,POR,Primeira Liga
+Moreirense,0,2,RAV,Primeira Liga
+Moreirense,1,0,STA,Primeira Liga
+Moreirense,2,1,SPO,Primeira Liga
+Moreirense,2,2,VSC,Primeira Liga
+Nacional,1,2,ARO,Primeira Liga
+Nacional,3,1,AVS,Primeira Liga
+Nacional,0,2,BEN,Primeira Liga
+Nacional,0,0,BOA,Primeira Liga
+Nacional,0,3,BRA,Primeira Liga
+Nacional,3,1,CAS,Primeira Liga
+Nacional,2,2,EST,Primeira Liga
+Nacional,0,1,AMA,Primeira Liga
+Nacional,2,1,FAM,Primeira Liga
+Nacional,2,0,FAR,Primeira Liga
+Nacional,0,3,GIL,Primeira Liga
+Nacional,1,0,MOR,Primeira Liga
+Nacional,2,0,POR,Primeira Liga
+Nacional,3,3,RAV,Primeira Liga
+Nacional,2,0,STA,Primeira Liga
+Nacional,1,6,SPO,Primeira Liga
+Nacional,1,2,VSC,Primeira Liga
+Porto,4,0,ARO,Primeira Liga
+Porto,2,0,AVS,Primeira Liga
+Porto,1,4,BEN,Primeira Liga
+Porto,4,0,BOA,Primeira Liga
+Porto,2,1,BRA,Primeira Liga
+Porto,2,0,CAS,Primeira Liga
+Porto,4,0,EST,Primeira Liga
+Porto,2,0,AMA,Primeira Liga
+Porto,2,1,FAM,Primeira Liga
+Porto,2,1,FAR,Primeira Liga
+Porto,3,0,GIL,Primeira Liga
+Porto,3,1,MOR,Primeira Liga
+Porto,3,0,NAC,Primeira Liga
+Porto,2,0,RAV,Primeira Liga
+Porto,1,1,STA,Primeira Liga
+Porto,1,1,SPO,Primeira Liga
+Porto,1,1,VSC,Primeira Liga
+Rio Ave,1,0,ARO,Primeira Liga
+Rio Ave,1,1,AVS,Primeira Liga
+Rio Ave,2,3,BEN,Primeira Liga
+Rio Ave,0,2,BOA,Primeira Liga
+Rio Ave,2,1,BRA,Primeira Liga
+Rio Ave,2,2,CAS,Primeira Liga
+Rio Ave,2,2,EST,Primeira Liga
+Rio Ave,2,0,AMA,Primeira Liga
+Rio Ave,1,1,FAM,Primeira Liga
+Rio Ave,1,0,FAR,Primeira Liga
+Rio Ave,1,1,GIL,Primeira Liga
+Rio Ave,3,2,MOR,Primeira Liga
+Rio Ave,2,1,NAC,Primeira Liga
+Rio Ave,2,2,POR,Primeira Liga
+Rio Ave,1,1,STA,Primeira Liga
+Rio Ave,0,3,SPO,Primeira Liga
+Rio Ave,2,2,VSC,Primeira Liga
+Santa Clara,2,0,ARO,Primeira Liga
+Santa Clara,2,1,AVS,Primeira Liga
+Santa Clara,0,1,BEN,Primeira Liga
+Santa Clara,1,0,BOA,Primeira Liga
+Santa Clara,0,2,BRA,Primeira Liga
+Santa Clara,2,1,CAS,Primeira Liga
+Santa Clara,2,3,EST,Primeira Liga
+Santa Clara,1,0,AMA,Primeira Liga
+Santa Clara,2,1,FAM,Primeira Liga
+Santa Clara,0,0,FAR,Primeira Liga
+Santa Clara,2,1,GIL,Primeira Liga
+Santa Clara,1,1,MOR,Primeira Liga
+Santa Clara,1,0,NAC,Primeira Liga
+Santa Clara,0,2,POR,Primeira Liga
+Santa Clara,1,0,RAV,Primeira Liga
+Santa Clara,0,1,SPO,Primeira Liga
+Santa Clara,1,0,VSC,Primeira Liga
+Sporting CP,2,2,ARO,Primeira Liga
+Sporting CP,3,0,AVS,Primeira Liga
+Sporting CP,1,0,BEN,Primeira Liga
+Sporting CP,3,2,BOA,Primeira Liga
+Sporting CP,1,1,BRA,Primeira Liga
+Sporting CP,2,0,CAS,Primeira Liga
+Sporting CP,3,1,EST,Primeira Liga
+Sporting CP,5,1,AMA,Primeira Liga
+Sporting CP,3,1,FAM,Primeira Liga
+Sporting CP,3,1,FAR,Primeira Liga
+Sporting CP,2,1,GIL,Primeira Liga
+Sporting CP,3,1,MOR,Primeira Liga
+Sporting CP,2,0,NAC,Primeira Liga
+Sporting CP,2,0,POR,Primeira Liga
+Sporting CP,3,1,RAV,Primeira Liga
+Sporting CP,0,1,STA,Primeira Liga
+Sporting CP,2,0,VSC,Primeira Liga
+Vitória de Guimarães,2,2,ARO,Primeira Liga
+Vitória de Guimarães,2,0,AVS,Primeira Liga
+Vitória de Guimarães,0,3,BEN,Primeira Liga
+Vitória de Guimarães,2,2,BOA,Primeira Liga
+Vitória de Guimarães,0,0,BRA,Primeira Liga
+Vitória de Guimarães,1,0,CAS,Primeira Liga
+Vitória de Guimarães,1,0,EST,Primeira Liga
+Vitória de Guimarães,2,0,AMA,Primeira Liga
+Vitória de Guimarães,2,1,FAM,Primeira Liga
+Vitória de Guimarães,1,2,FAR,Primeira Liga
+Vitória de Guimarães,4,0,GIL,Primeira Liga
+Vitória de Guimarães,1,0,MOR,Primeira Liga
+Vitória de Guimarães,2,2,NAC,Primeira Liga
+Vitória de Guimarães,0,3,POR,Primeira Liga
+Vitória de Guimarães,3,0,RAV,Primeira Liga
+Vitória de Guimarães,2,0,STA,Primeira Liga
+Vitória de Guimarães,4,4,SPO,Primeira Liga
+Adana Demirspor,0,2,ALA,Super Lig
+Adana Demirspor,1,1,ANT,Super Lig
+Adana Demirspor,0,1,BAŞ,Super Lig
+Adana Demirspor,2,1,BEŞ,Super Lig
+Adana Demirspor,0,0,BOD,Super Lig
+Adana Demirspor,0,1,EYÜ,Super Lig
+Adana Demirspor,0,4,FEN,Super Lig
+Adana Demirspor,1,5,GAL,Super Lig
+Adana Demirspor,2,2,GAZ,Super Lig
+Adana Demirspor,1,2,GÖZ,Super Lig
+Adana Demirspor,0,5,HAT,Super Lig
+Adana Demirspor,3,5,KAS,Super Lig
+Adana Demirspor,0,2,KAY,Super Lig
+Adana Demirspor,0,1,KON,Super Lig
+Adana Demirspor,1,2,RİZ,Super Lig
+Adana Demirspor,1,3,SAM,Super Lig
+Adana Demirspor,2,4,SİV,Super Lig
+Adana Demirspor,0,1,TRA,Super Lig
+Alanyaspor,3,2,ADE,Super Lig
+Alanyaspor,1,2,ANT,Super Lig
+Alanyaspor,5,4,BAŞ,Super Lig
+Alanyaspor,1,1,BEŞ,Super Lig
+Alanyaspor,0,1,BOD,Super Lig
+Alanyaspor,1,1,EYÜ,Super Lig
+Alanyaspor,0,2,FEN,Super Lig
+Alanyaspor,1,2,GAL,Super Lig
+Alanyaspor,3,0,GAZ,Super Lig
+Alanyaspor,1,1,GÖZ,Super Lig
+Alanyaspor,0,0,HAT,Super Lig
+Alanyaspor,1,2,KAS,Super Lig
+Alanyaspor,1,1,KAY,Super Lig
+Alanyaspor,2,1,KON,Super Lig
+Alanyaspor,1,0,RİZ,Super Lig
+Alanyaspor,1,0,SAM,Super Lig
+Alanyaspor,2,0,SİV,Super Lig
+Alanyaspor,2,1,TRA,Super Lig
+Antalyaspor,2,1,ADE,Super Lig
+Antalyaspor,2,1,ALA,Super Lig
+Antalyaspor,0,0,BAŞ,Super Lig
+Antalyaspor,1,1,BEŞ,Super Lig
+Antalyaspor,3,2,BOD,Super Lig
+Antalyaspor,1,4,EYÜ,Super Lig
+Antalyaspor,0,2,FEN,Super Lig
+Antalyaspor,0,3,GAL,Super Lig
+Antalyaspor,0,0,GAZ,Super Lig
+Antalyaspor,0,0,GÖZ,Super Lig
+Antalyaspor,3,2,HAT,Super Lig
+Antalyaspor,2,1,KAS,Super Lig
+Antalyaspor,2,0,KAY,Super Lig
+Antalyaspor,1,0,KON,Super Lig
+Antalyaspor,2,1,RİZ,Super Lig
+Antalyaspor,2,1,SAM,Super Lig
+Antalyaspor,2,1,SİV,Super Lig
+Antalyaspor,0,2,TRA,Super Lig
+Başakşehir,2,3,ADE,Super Lig
+Başakşehir,4,2,ALA,Super Lig
+Başakşehir,5,2,ANT,Super Lig
+Başakşehir,0,0,BEŞ,Super Lig
+Başakşehir,0,1,BOD,Super Lig
+Başakşehir,1,1,EYÜ,Super Lig
+Başakşehir,1,4,FEN,Super Lig
+Başakşehir,1,2,GAL,Super Lig
+Başakşehir,2,1,GAZ,Super Lig
+Başakşehir,4,1,GÖZ,Super Lig
+Başakşehir,3,0,HAT,Super Lig
+Başakşehir,2,2,KAS,Super Lig
+Başakşehir,1,1,KAY,Super Lig
+Başakşehir,1,0,KON,Super Lig
+Başakşehir,2,0,RİZ,Super Lig
+Başakşehir,4,0,SAM,Super Lig
+Başakşehir,1,0,SİV,Super Lig
+Başakşehir,0,3,TRA,Super Lig
+Beşiktaş,4,1,ADE,Super Lig
+Beşiktaş,1,1,ALA,Super Lig
+Beşiktaş,4,2,ANT,Super Lig
+Beşiktaş,0,2,BAŞ,Super Lig
+Beşiktaş,2,1,BOD,Super Lig
+Beşiktaş,2,1,EYÜ,Super Lig
+Beşiktaş,1,0,FEN,Super Lig
+Beşiktaş,2,1,GAL,Super Lig
+Beşiktaş,1,2,GAZ,Super Lig
+Beşiktaş,2,4,GÖZ,Super Lig
+Beşiktaş,5,1,HAT,Super Lig
+Beşiktaş,1,3,KAS,Super Lig
+Beşiktaş,2,0,KAY,Super Lig
+Beşiktaş,2,0,KON,Super Lig
+Beşiktaş,1,2,RİZ,Super Lig
+Beşiktaş,0,0,SAM,Super Lig
+Beşiktaş,2,0,SİV,Super Lig
+Beşiktaş,2,1,TRA,Super Lig
+Bodrum,3,1,ADE,Super Lig
+Bodrum,0,0,ALA,Super Lig
+Bodrum,0,0,ANT,Super Lig
+Bodrum,0,1,BAŞ,Super Lig
+Bodrum,0,4,BEŞ,Super Lig
+Bodrum,0,1,EYÜ,Super Lig
+Bodrum,2,4,FEN,Super Lig
+Bodrum,0,1,GAL,Super Lig
+Bodrum,0,1,GAZ,Super Lig
+Bodrum,0,0,GÖZ,Super Lig
+Bodrum,1,0,HAT,Super Lig
+Bodrum,1,0,KAS,Super Lig
+Bodrum,1,1,KAY,Super Lig
+Bodrum,3,1,KON,Super Lig
+Bodrum,0,1,RİZ,Super Lig
+Bodrum,1,2,SAM,Super Lig
+Bodrum,2,0,SİV,Super Lig
+Bodrum,1,1,TRA,Super Lig
+Eyüpspor,6,0,ADE,Super Lig
+Eyüpspor,3,0,ALA,Super Lig
+Eyüpspor,2,1,ANT,Super Lig
+Eyüpspor,1,3,BAŞ,Super Lig
+Eyüpspor,1,3,BEŞ,Super Lig
+Eyüpspor,4,1,BOD,Super Lig
+Eyüpspor,1,1,FEN,Super Lig
+Eyüpspor,1,5,GAL,Super Lig
+Eyüpspor,3,2,GAZ,Super Lig
+Eyüpspor,1,0,GÖZ,Super Lig
+Eyüpspor,2,0,HAT,Super Lig
+Eyüpspor,0,3,KAS,Super Lig
+Eyüpspor,1,1,KAY,Super Lig
+Eyüpspor,2,1,KON,Super Lig
+Eyüpspor,1,2,RİZ,Super Lig
+Eyüpspor,3,0,SAM,Super Lig
+Eyüpspor,1,0,SİV,Super Lig
+Eyüpspor,0,0,TRA,Super Lig
+Fenerbahçe,1,0,ADE,Super Lig
+Fenerbahçe,3,0,ALA,Super Lig
+Fenerbahçe,3,0,ANT,Super Lig
+Fenerbahçe,3,1,BAŞ,Super Lig
+Fenerbahçe,0,1,BEŞ,Super Lig
+Fenerbahçe,2,0,BOD,Super Lig
+Fenerbahçe,2,1,EYÜ,Super Lig
+Fenerbahçe,1,3,GAL,Super Lig
+Fenerbahçe,3,1,GAZ,Super Lig
+Fenerbahçe,3,2,GÖZ,Super Lig
+Fenerbahçe,2,1,HAT,Super Lig
+Fenerbahçe,3,1,KAS,Super Lig
+Fenerbahçe,3,3,KAY,Super Lig
+Fenerbahçe,2,1,KON,Super Lig
+Fenerbahçe,3,2,RİZ,Super Lig
+Fenerbahçe,0,0,SAM,Super Lig
+Fenerbahçe,4,0,SİV,Super Lig
+Fenerbahçe,4,1,TRA,Super Lig
+Galatasaray,3,0,ADE,Super Lig
+Galatasaray,1,0,ALA,Super Lig
+Galatasaray,4,0,ANT,Super Lig
+Galatasaray,2,0,BAŞ,Super Lig
+Galatasaray,2,1,BEŞ,Super Lig
+Galatasaray,2,0,BOD,Super Lig
+Galatasaray,2,2,EYÜ,Super Lig
+Galatasaray,0,0,FEN,Super Lig
+Galatasaray,3,1,GAZ,Super Lig
+Galatasaray,2,1,GÖZ,Super Lig
+Galatasaray,2,1,HAT,Super Lig
+Galatasaray,3,3,KAS,Super Lig
+Galatasaray,3,0,KAY,Super Lig
+Galatasaray,1,0,KON,Super Lig
+Galatasaray,5,0,RİZ,Super Lig
+Galatasaray,3,2,SAM,Super Lig
+Galatasaray,4,1,SİV,Super Lig
+Galatasaray,4,3,TRA,Super Lig
+Gaziantep,1,0,ADE,Super Lig
+Gaziantep,0,1,ALA,Super Lig
+Gaziantep,2,0,ANT,Super Lig
+Gaziantep,3,0,BAŞ,Super Lig
+Gaziantep,1,1,BEŞ,Super Lig
+Gaziantep,0,0,BOD,Super Lig
+Gaziantep,3,1,EYÜ,Super Lig
+Gaziantep,1,3,FEN,Super Lig
+Gaziantep,0,1,GAL,Super Lig
+Gaziantep,2,1,GÖZ,Super Lig
+Gaziantep,2,1,HAT,Super Lig
+Gaziantep,2,2,KAS,Super Lig
+Gaziantep,1,0,KAY,Super Lig
+Gaziantep,3,1,KON,Super Lig
+Gaziantep,1,0,RİZ,Super Lig
+Gaziantep,0,1,SAM,Super Lig
+Gaziantep,2,1,SİV,Super Lig
+Gaziantep,0,0,TRA,Super Lig
+Göztepe,3,0,ADE,Super Lig
+Göztepe,0,1,ALA,Super Lig
+Göztepe,1,0,ANT,Super Lig
+Göztepe,4,1,BAŞ,Super Lig
+Göztepe,1,1,BEŞ,Super Lig
+Göztepe,2,0,BOD,Super Lig
+Göztepe,1,1,EYÜ,Super Lig
+Göztepe,2,2,FEN,Super Lig
+Göztepe,0,2,GAL,Super Lig
+Göztepe,1,1,GAZ,Super Lig
+Göztepe,1,1,HAT,Super Lig
+Göztepe,5,0,KAS,Super Lig
+Göztepe,3,0,KAY,Super Lig
+Göztepe,2,0,KON,Super Lig
+Göztepe,3,0,RİZ,Super Lig
+Göztepe,2,2,SAM,Super Lig
+Göztepe,3,2,SİV,Super Lig
+Göztepe,2,1,TRA,Super Lig
+Hatayspor,1,3,ADE,Super Lig
+Hatayspor,1,0,ALA,Super Lig
+Hatayspor,2,3,ANT,Super Lig
+Hatayspor,2,4,BAŞ,Super Lig
+Hatayspor,1,1,BEŞ,Super Lig
+Hatayspor,0,1,BOD,Super Lig
+Hatayspor,0,1,EYÜ,Super Lig
+Hatayspor,4,2,FEN,Super Lig
+Hatayspor,1,1,GAL,Super Lig
+Hatayspor,3,1,GAZ,Super Lig
+Hatayspor,1,1,GÖZ,Super Lig
+Hatayspor,1,1,KAS,Super Lig
+Hatayspor,0,1,KAY,Super Lig
+Hatayspor,2,3,KON,Super Lig
+Hatayspor,1,2,RİZ,Super Lig
+Hatayspor,0,3,SAM,Super Lig
+Hatayspor,3,2,SİV,Super Lig
+Hatayspor,1,1,TRA,Super Lig
+Kasımpaşa,2,2,ADE,Super Lig
+Kasımpaşa,2,1,ALA,Super Lig
+Kasımpaşa,0,0,ANT,Super Lig
+Kasımpaşa,2,3,BAŞ,Super Lig
+Kasımpaşa,1,1,BEŞ,Super Lig
+Kasımpaşa,0,0,BOD,Super Lig
+Kasımpaşa,2,0,EYÜ,Super Lig
+Kasımpaşa,0,2,FEN,Super Lig
+Kasımpaşa,3,3,GAL,Super Lig
+Kasımpaşa,2,2,GAZ,Super Lig
+Kasımpaşa,1,2,GÖZ,Super Lig
+Kasımpaşa,5,4,HAT,Super Lig
+Kasımpaşa,1,2,KAY,Super Lig
+Kasımpaşa,2,3,KON,Super Lig
+Kasımpaşa,3,2,RİZ,Super Lig
+Kasımpaşa,1,4,SAM,Super Lig
+Kasımpaşa,3,1,SİV,Super Lig
+Kasımpaşa,1,1,TRA,Super Lig
+Kayserispor,0,0,ADE,Super Lig
+Kayserispor,2,0,ALA,Super Lig
+Kayserispor,3,1,ANT,Super Lig
+Kayserispor,3,1,BAŞ,Super Lig
+Kayserispor,0,3,BEŞ,Super Lig
+Kayserispor,1,1,BOD,Super Lig
+Kayserispor,2,2,EYÜ,Super Lig
+Kayserispor,2,6,FEN,Super Lig
+Kayserispor,1,5,GAL,Super Lig
+Kayserispor,2,2,GAZ,Super Lig
+Kayserispor,1,0,GÖZ,Super Lig
+Kayserispor,5,0,HAT,Super Lig
+Kayserispor,1,0,KAS,Super Lig
+Kayserispor,3,2,KON,Super Lig
+Kayserispor,1,0,RİZ,Super Lig
+Kayserispor,0,1,SAM,Super Lig
+Kayserispor,1,2,SİV,Super Lig
+Kayserispor,0,0,TRA,Super Lig
+Konyaspor,3,1,ADE,Super Lig
+Konyaspor,1,2,ALA,Super Lig
+Konyaspor,1,1,ANT,Super Lig
+Konyaspor,3,2,BAŞ,Super Lig
+Konyaspor,1,0,BEŞ,Super Lig
+Konyaspor,3,1,BOD,Super Lig
+Konyaspor,2,1,EYÜ,Super Lig
+Konyaspor,2,3,FEN,Super Lig
+Konyaspor,1,2,GAL,Super Lig
+Konyaspor,1,0,GAZ,Super Lig
+Konyaspor,1,0,GÖZ,Super Lig
+Konyaspor,1,1,HAT,Super Lig
+Konyaspor,3,3,KAS,Super Lig
+Konyaspor,0,0,KAY,Super Lig
+Konyaspor,2,1,RİZ,Super Lig
+Konyaspor,0,1,SAM,Super Lig
+Konyaspor,0,0,SİV,Super Lig
+Konyaspor,1,0,TRA,Super Lig
+Rizespor,3,2,ADE,Super Lig
+Rizespor,3,1,ALA,Super Lig
+Rizespor,2,1,ANT,Super Lig
+Rizespor,1,1,BAŞ,Super Lig
+Rizespor,1,1,BEŞ,Super Lig
+Rizespor,0,2,BOD,Super Lig
+Rizespor,1,0,EYÜ,Super Lig
+Rizespor,0,5,FEN,Super Lig
+Rizespor,1,2,GAL,Super Lig
+Rizespor,2,0,GAZ,Super Lig
+Rizespor,6,3,GÖZ,Super Lig
+Rizespor,5,2,HAT,Super Lig
+Rizespor,0,1,KAS,Super Lig
+Rizespor,3,0,KAY,Super Lig
+Rizespor,1,1,KON,Super Lig
+Rizespor,0,1,SAM,Super Lig
+Rizespor,1,1,SİV,Super Lig
+Rizespor,3,1,TRA,Super Lig
+Samsunspor,3,2,ADE,Super Lig
+Samsunspor,1,1,ALA,Super Lig
+Samsunspor,2,0,ANT,Super Lig
+Samsunspor,2,0,BAŞ,Super Lig
+Samsunspor,0,2,BEŞ,Super Lig
+Samsunspor,4,0,BOD,Super Lig
+Samsunspor,3,0,EYÜ,Super Lig
+Samsunspor,2,2,FEN,Super Lig
+Samsunspor,0,2,GAL,Super Lig
+Samsunspor,2,1,GAZ,Super Lig
+Samsunspor,4,3,GÖZ,Super Lig
+Samsunspor,2,0,HAT,Super Lig
+Samsunspor,0,2,KAS,Super Lig
+Samsunspor,2,1,KAY,Super Lig
+Samsunspor,0,1,KON,Super Lig
+Samsunspor,2,3,RİZ,Super Lig
+Samsunspor,1,0,SİV,Super Lig
+Samsunspor,2,1,TRA,Super Lig
+Sivasspor,5,1,ADE,Super Lig
+Sivasspor,1,1,ALA,Super Lig
+Sivasspor,2,0,ANT,Super Lig
+Sivasspor,1,2,BAŞ,Super Lig
+Sivasspor,0,2,BEŞ,Super Lig
+Sivasspor,0,0,BOD,Super Lig
+Sivasspor,0,1,EYÜ,Super Lig
+Sivasspor,1,3,FEN,Super Lig
+Sivasspor,2,3,GAL,Super Lig
+Sivasspor,3,2,GAZ,Super Lig
+Sivasspor,3,1,GÖZ,Super Lig
+Sivasspor,3,2,HAT,Super Lig
+Sivasspor,0,0,KAS,Super Lig
+Sivasspor,5,2,KAY,Super Lig
+Sivasspor,1,1,KON,Super Lig
+Sivasspor,2,1,RİZ,Super Lig
+Sivasspor,0,0,SAM,Super Lig
+Sivasspor,0,0,TRA,Super Lig
+Trabzonspor,5,0,ADE,Super Lig
+Trabzonspor,4,3,ALA,Super Lig
+Trabzonspor,5,0,ANT,Super Lig
+Trabzonspor,1,0,BAŞ,Super Lig
+Trabzonspor,1,1,BEŞ,Super Lig
+Trabzonspor,1,0,BOD,Super Lig
+Trabzonspor,1,0,EYÜ,Super Lig
+Trabzonspor,2,3,FEN,Super Lig
+Trabzonspor,0,2,GAL,Super Lig
+Trabzonspor,3,2,GAZ,Super Lig
+Trabzonspor,1,1,GÖZ,Super Lig
+Trabzonspor,1,2,HAT,Super Lig
+Trabzonspor,2,2,KAS,Super Lig
+Trabzonspor,2,2,KAY,Super Lig
+Trabzonspor,3,2,KON,Super Lig
+Trabzonspor,2,0,RİZ,Super Lig
+Trabzonspor,2,2,SAM,Super Lig
+Trabzonspor,4,0,SİV,Super Lig
+Atlético Mineiro,3,0,BAH,Brasileirao
+Atlético Mineiro,1,0,BOT,Brasileirao
+Atlético Mineiro,1,0,CEA,Brasileirao
+Atlético Mineiro,0,0,COR,Brasileirao
+Atlético Mineiro,1,1,CRU,Brasileirao
+Atlético Mineiro,1,1,FLA,Brasileirao
+Atlético Mineiro,3,2,FLU,Brasileirao
+Atlético Mineiro,3,3,FOR,Brasileirao
+Atlético Mineiro,1,3,GRE,Brasileirao
+Atlético Mineiro,2,0,INT,Brasileirao
+Atlético Mineiro,0,0,JUV,Brasileirao
+Atlético Mineiro,1,0,MIR,Brasileirao
+Atlético Mineiro,0,3,PAL,Brasileirao
+Atlético Mineiro,2,1,RBB,Brasileirao
+Atlético Mineiro,1,1,SAN,Brasileirao
+Atlético Mineiro,0,0,SPA,Brasileirao
+Atlético Mineiro,3,1,SPO,Brasileirao
+Atlético Mineiro,5,0,VAS,Brasileirao
+Atlético Mineiro,2,2,VIT,Brasileirao
+Bahia,2,1,CAM,Brasileirao
+Bahia,1,0,BOT,Brasileirao
+Bahia,1,0,CEA,Brasileirao
+Bahia,1,1,COR,Brasileirao
+Bahia,1,2,CRU,Brasileirao
+Bahia,1,0,FLA,Brasileirao
+Bahia,3,3,FLU,Brasileirao
+Bahia,2,3,FOR,Brasileirao
+Bahia,4,0,GRE,Brasileirao
+Bahia,1,0,INT,Brasileirao
+Bahia,3,0,JUV,Brasileirao
+Bahia,1,1,MIR,Brasileirao
+Bahia,1,0,PAL,Brasileirao
+Bahia,2,1,RBB,Brasileirao
+Bahia,2,0,SAN,Brasileirao
+Bahia,2,1,SPA,Brasileirao
+Bahia,2,0,SPO,Brasileirao
+Bahia,1,0,VAS,Brasileirao
+Bahia,2,1,VIT,Brasileirao
+Botafogo,1,0,CAM,Brasileirao
+Botafogo,2,1,BAH,Brasileirao
+Botafogo,3,2,CEA,Brasileirao
+Botafogo,1,1,COR,Brasileirao
+Botafogo,0,2,CRU,Brasileirao
+Botafogo,0,3,FLA,Brasileirao
+Botafogo,2,0,FLU,Brasileirao
+Botafogo,4,2,FOR,Brasileirao
+Botafogo,3,2,GRE,Brasileirao
+Botafogo,4,0,INT,Brasileirao
+Botafogo,2,0,JUV,Brasileirao
+Botafogo,3,3,MIR,Brasileirao
+Botafogo,0,1,PAL,Brasileirao
+Botafogo,4,1,RBB,Brasileirao
+Botafogo,2,2,SAN,Brasileirao
+Botafogo,2,2,SPA,Brasileirao
+Botafogo,3,2,SPO,Brasileirao
+Botafogo,3,0,VAS,Brasileirao
+Botafogo,0,0,VIT,Brasileirao
+Ceará,0,1,CAM,Brasileirao
+Ceará,1,1,BAH,Brasileirao
+Ceará,0,2,BOT,Brasileirao
+Ceará,0,1,COR,Brasileirao
+Ceará,1,1,CRU,Brasileirao
+Ceará,1,1,FLA,Brasileirao
+Ceará,2,0,FLU,Brasileirao
+Ceará,1,1,FOR,Brasileirao
+Ceará,2,0,GRE,Brasileirao
+Ceará,1,2,INT,Brasileirao
+Ceará,0,1,JUV,Brasileirao
+Ceará,0,2,MIR,Brasileirao
+Ceará,1,3,PAL,Brasileirao
+Ceará,1,0,RBB,Brasileirao
+Ceará,3,0,SAN,Brasileirao
+Ceará,1,1,SPA,Brasileirao
+Ceará,2,0,SPO,Brasileirao
+Ceará,2,1,VAS,Brasileirao
+Ceará,1,0,VIT,Brasileirao
+Corinthians,1,0,CAM,Brasileirao
+Corinthians,1,2,BAH,Brasileirao
+Corinthians,2,2,BOT,Brasileirao
+Corinthians,0,1,CEA,Brasileirao
+Corinthians,0,0,CRU,Brasileirao
+Corinthians,1,2,FLA,Brasileirao
+Corinthians,0,2,FLU,Brasileirao
+Corinthians,1,1,FOR,Brasileirao
+Corinthians,2,0,GRE,Brasileirao
+Corinthians,4,2,INT,Brasileirao
+Corinthians,1,1,JUV,Brasileirao
+Corinthians,3,0,MIR,Brasileirao
+Corinthians,1,1,PAL,Brasileirao
+Corinthians,1,2,RBB,Brasileirao
+Corinthians,1,0,SAN,Brasileirao
+Corinthians,3,1,SPA,Brasileirao
+Corinthians,2,1,SPO,Brasileirao
+Corinthians,3,0,VAS,Brasileirao
+Corinthians,0,0,VIT,Brasileirao
+Cruzeiro,0,0,CAM,Brasileirao
+Cruzeiro,3,0,BAH,Brasileirao
+Cruzeiro,2,2,BOT,Brasileirao
+Cruzeiro,1,2,CEA,Brasileirao
+Cruzeiro,3,0,COR,Brasileirao
+Cruzeiro,2,1,FLA,Brasileirao
+Cruzeiro,0,0,FLU,Brasileirao
+Cruzeiro,1,0,FOR,Brasileirao
+Cruzeiro,4,1,GRE,Brasileirao
+Cruzeiro,2,1,INT,Brasileirao
+Cruzeiro,4,0,JUV,Brasileirao
+Cruzeiro,2,1,MIR,Brasileirao
+Cruzeiro,2,1,PAL,Brasileirao
+Cruzeiro,2,1,RBB,Brasileirao
+Cruzeiro,1,2,SAN,Brasileirao
+Cruzeiro,1,0,SPA,Brasileirao
+Cruzeiro,1,1,SPO,Brasileirao
+Cruzeiro,1,0,VAS,Brasileirao
+Cruzeiro,3,1,VIT,Brasileirao
+Flamengo,1,0,CAM,Brasileirao
+Flamengo,1,0,BAH,Brasileirao
+Flamengo,0,0,BOT,Brasileirao
+Flamengo,1,0,CEA,Brasileirao
+Flamengo,4,0,COR,Brasileirao
+Flamengo,0,0,CRU,Brasileirao
+Flamengo,1,0,FLU,Brasileirao
+Flamengo,5,0,FOR,Brasileirao
+Flamengo,1,1,GRE,Brasileirao
+Flamengo,1,1,INT,Brasileirao
+Flamengo,6,0,JUV,Brasileirao
+Flamengo,2,1,MIR,Brasileirao
+Flamengo,3,2,PAL,Brasileirao
+Flamengo,3,0,RBB,Brasileirao
+Flamengo,3,2,SAN,Brasileirao
+Flamengo,2,0,SPA,Brasileirao
+Flamengo,3,0,SPO,Brasileirao
+Flamengo,1,1,VAS,Brasileirao
+Flamengo,8,0,VIT,Brasileirao
+Fluminense,3,0,CAM,Brasileirao
+Fluminense,2,0,BAH,Brasileirao
+Fluminense,2,0,BOT,Brasileirao
+Fluminense,1,0,CEA,Brasileirao
+Fluminense,0,1,COR,Brasileirao
+Fluminense,0,2,CRU,Brasileirao
+Fluminense,2,1,FLA,Brasileirao
+Fluminense,2,1,FOR,Brasileirao
+Fluminense,1,0,GRE,Brasileirao
+Fluminense,1,0,INT,Brasileirao
+Fluminense,1,0,JUV,Brasileirao
+Fluminense,1,0,MIR,Brasileirao
+Fluminense,1,2,PAL,Brasileirao
+Fluminense,2,1,RBB,Brasileirao
+Fluminense,1,0,SAN,Brasileirao
+Fluminense,6,0,SPA,Brasileirao
+Fluminense,2,1,SPO,Brasileirao
+Fluminense,2,1,VAS,Brasileirao
+Fluminense,1,1,VIT,Brasileirao
+Fortaleza,1,0,CAM,Brasileirao
+Fortaleza,1,1,BAH,Brasileirao
+Fortaleza,0,5,BOT,Brasileirao
+Fortaleza,0,1,CEA,Brasileirao
+Fortaleza,2,1,COR,Brasileirao
+Fortaleza,0,2,CRU,Brasileirao
+Fortaleza,1,0,FLA,Brasileirao
+Fortaleza,2,0,FLU,Brasileirao
+Fortaleza,2,2,GRE,Brasileirao
+Fortaleza,0,0,INT,Brasileirao
+Fortaleza,5,0,JUV,Brasileirao
+Fortaleza,0,1,MIR,Brasileirao
+Fortaleza,1,2,PAL,Brasileirao
+Fortaleza,3,1,RBB,Brasileirao
+Fortaleza,2,3,SAN,Brasileirao
+Fortaleza,0,2,SPA,Brasileirao
+Fortaleza,1,0,SPO,Brasileirao
+Fortaleza,0,2,VAS,Brasileirao
+Fortaleza,2,0,VIT,Brasileirao
+Grêmio,2,1,CAM,Brasileirao
+Grêmio,1,0,BAH,Brasileirao
+Grêmio,1,1,BOT,Brasileirao
+Grêmio,0,0,CEA,Brasileirao
+Grêmio,1,1,COR,Brasileirao
+Grêmio,0,1,CRU,Brasileirao
+Grêmio,0,2,FLA,Brasileirao
+Grêmio,1,2,FLU,Brasileirao
+Grêmio,2,1,FOR,Brasileirao
+Grêmio,1,1,INT,Brasileirao
+Grêmio,3,1,JUV,Brasileirao
+Grêmio,0,1,MIR,Brasileirao
+Grêmio,3,2,PAL,Brasileirao
+Grêmio,1,1,RBB,Brasileirao
+Grêmio,1,0,SAN,Brasileirao
+Grêmio,2,0,SPA,Brasileirao
+Grêmio,0,1,SPO,Brasileirao
+Grêmio,2,0,VAS,Brasileirao
+Grêmio,3,1,VIT,Brasileirao
+Internacional,0,0,CAM,Brasileirao
+Internacional,2,2,BAH,Brasileirao
+Internacional,2,0,BOT,Brasileirao
+Internacional,1,0,CEA,Brasileirao
+Internacional,1,1,COR,Brasileirao
+Internacional,3,0,CRU,Brasileirao
+Internacional,1,3,FLA,Brasileirao
+Internacional,0,2,FLU,Brasileirao
+Internacional,2,1,FOR,Brasileirao
+Internacional,2,3,GRE,Brasileirao
+Internacional,3,1,JUV,Brasileirao
+Internacional,1,1,MIR,Brasileirao
+Internacional,0,1,PAL,Brasileirao
+Internacional,3,1,RBB,Brasileirao
+Internacional,1,1,SAN,Brasileirao
+Internacional,1,2,SPA,Brasileirao
+Internacional,2,0,SPO,Brasileirao
+Internacional,1,1,VAS,Brasileirao
+Internacional,1,0,VIT,Brasileirao
+Juventude,0,1,CAM,Brasileirao
+Juventude,1,1,BAH,Brasileirao
+Juventude,1,3,BOT,Brasileirao
+Juventude,2,1,CEA,Brasileirao
+Juventude,2,1,COR,Brasileirao
+Juventude,3,3,CRU,Brasileirao
+Juventude,0,2,FLA,Brasileirao
+Juventude,1,1,FLU,Brasileirao
+Juventude,1,2,FOR,Brasileirao
+Juventude,0,2,GRE,Brasileirao
+Juventude,1,1,INT,Brasileirao
+Juventude,2,2,MIR,Brasileirao
+Juventude,0,2,PAL,Brasileirao
+Juventude,1,0,RBB,Brasileirao
+Juventude,0,3,SAN,Brasileirao
+Juventude,0,1,SPA,Brasileirao
+Juventude,2,0,SPO,Brasileirao
+Juventude,2,0,VAS,Brasileirao
+Juventude,2,0,VIT,Brasileirao
+Mirassol,2,2,CAM,Brasileirao
+Mirassol,5,1,BAH,Brasileirao
+Mirassol,0,0,BOT,Brasileirao
+Mirassol,3,0,CEA,Brasileirao
+Mirassol,2,1,COR,Brasileirao
+Mirassol,1,1,CRU,Brasileirao
+Mirassol,3,3,FLA,Brasileirao
+Mirassol,2,1,FLU,Brasileirao
+Mirassol,1,1,FOR,Brasileirao
+Mirassol,4,1,GRE,Brasileirao
+Mirassol,3,1,INT,Brasileirao
+Mirassol,2,0,JUV,Brasileirao
+Mirassol,2,1,PAL,Brasileirao
+Mirassol,1,1,RBB,Brasileirao
+Mirassol,3,0,SAN,Brasileirao
+Mirassol,3,0,SPA,Brasileirao
+Mirassol,1,0,SPO,Brasileirao
+Mirassol,3,2,VAS,Brasileirao
+Mirassol,1,1,VIT,Brasileirao
+Palmeiras,3,2,CAM,Brasileirao
+Palmeiras,0,1,BAH,Brasileirao
+Palmeiras,0,0,BOT,Brasileirao
+Palmeiras,2,1,CEA,Brasileirao
+Palmeiras,2,0,COR,Brasileirao
+Palmeiras,0,0,CRU,Brasileirao
+Palmeiras,0,2,FLA,Brasileirao
+Palmeiras,0,0,FLU,Brasileirao
+Palmeiras,4,1,FOR,Brasileirao
+Palmeiras,1,0,GRE,Brasileirao
+Palmeiras,4,1,INT,Brasileirao
+Palmeiras,4,1,JUV,Brasileirao
+Palmeiras,1,1,MIR,Brasileirao
+Palmeiras,5,1,RBB,Brasileirao
+Palmeiras,2,0,SAN,Brasileirao
+Palmeiras,1,0,SPA,Brasileirao
+Palmeiras,3,0,SPO,Brasileirao
+Palmeiras,3,0,VAS,Brasileirao
+Palmeiras,0,0,VIT,Brasileirao
+Red Bull Bragantino,2,0,CAM,Brasileirao
+Red Bull Bragantino,0,3,BAH,Brasileirao
+Red Bull Bragantino,1,0,BOT,Brasileirao
+Red Bull Bragantino,2,2,CEA,Brasileirao
+Red Bull Bragantino,2,1,COR,Brasileirao
+Red Bull Bragantino,1,0,CRU,Brasileirao
+Red Bull Bragantino,1,2,FLA,Brasileirao
+Red Bull Bragantino,4,2,FLU,Brasileirao
+Red Bull Bragantino,0,1,FOR,Brasileirao
+Red Bull Bragantino,1,0,GRE,Brasileirao
+Red Bull Bragantino,1,3,INT,Brasileirao
+Red Bull Bragantino,1,0,JUV,Brasileirao
+Red Bull Bragantino,1,0,MIR,Brasileirao
+Red Bull Bragantino,1,2,PAL,Brasileirao
+Red Bull Bragantino,2,2,SAN,Brasileirao
+Red Bull Bragantino,2,2,SPA,Brasileirao
+Red Bull Bragantino,1,1,SPO,Brasileirao
+Red Bull Bragantino,0,3,VAS,Brasileirao
+Red Bull Bragantino,4,0,VIT,Brasileirao
+Santos,2,0,CAM,Brasileirao
+Santos,2,2,BAH,Brasileirao
+Santos,0,1,BOT,Brasileirao
+Santos,0,0,CEA,Brasileirao
+Santos,3,1,COR,Brasileirao
+Santos,3,0,CRU,Brasileirao
+Santos,1,0,FLA,Brasileirao
+Santos,0,0,FLU,Brasileirao
+Santos,1,1,FOR,Brasileirao
+Santos,1,1,GRE,Brasileirao
+Santos,1,2,INT,Brasileirao
+Santos,3,1,JUV,Brasileirao
+Santos,1,1,MIR,Brasileirao
+Santos,1,0,PAL,Brasileirao
+Santos,1,2,RBB,Brasileirao
+Santos,1,0,SPA,Brasileirao
+Santos,3,0,SPO,Brasileirao
+Santos,0,6,VAS,Brasileirao
+Santos,0,1,VIT,Brasileirao
+São Paulo,2,0,CAM,Brasileirao
+São Paulo,2,0,BAH,Brasileirao
+São Paulo,1,0,BOT,Brasileirao
+São Paulo,0,1,CEA,Brasileirao
+São Paulo,2,0,COR,Brasileirao
+São Paulo,1,1,CRU,Brasileirao
+São Paulo,2,2,FLA,Brasileirao
+São Paulo,3,1,FLU,Brasileirao
+São Paulo,0,0,FOR,Brasileirao
+São Paulo,2,1,GRE,Brasileirao
+São Paulo,3,0,INT,Brasileirao
+São Paulo,2,1,JUV,Brasileirao
+São Paulo,0,2,MIR,Brasileirao
+São Paulo,2,3,PAL,Brasileirao
+São Paulo,0,1,RBB,Brasileirao
+São Paulo,2,1,SAN,Brasileirao
+São Paulo,0,0,SPO,Brasileirao
+São Paulo,1,3,VAS,Brasileirao
+São Paulo,2,0,VIT,Brasileirao
+Sport,2,4,CAM,Brasileirao
+Sport,0,0,BAH,Brasileirao
+Sport,0,1,BOT,Brasileirao
+Sport,1,1,CEA,Brasileirao
+Sport,1,0,COR,Brasileirao
+Sport,0,4,CRU,Brasileirao
+Sport,1,5,FLA,Brasileirao
+Sport,2,2,FLU,Brasileirao
+Sport,0,0,FOR,Brasileirao
+Sport,0,4,GRE,Brasileirao
+Sport,1,1,INT,Brasileirao
+Sport,0,2,JUV,Brasileirao
+Sport,1,2,MIR,Brasileirao
+Sport,1,2,PAL,Brasileirao
+Sport,0,1,RBB,Brasileirao
+Sport,2,2,SAN,Brasileirao
+Sport,2,2,SPA,Brasileirao
+Sport,2,3,VAS,Brasileirao
+Sport,1,3,VIT,Brasileirao
+Vasco da Gama,1,1,CAM,Brasileirao
+Vasco da Gama,3,1,BAH,Brasileirao
+Vasco da Gama,0,2,BOT,Brasileirao
+Vasco da Gama,2,2,CEA,Brasileirao
+Vasco da Gama,2,3,COR,Brasileirao
+Vasco da Gama,2,0,CRU,Brasileirao
+Vasco da Gama,0,0,FLA,Brasileirao
+Vasco da Gama,2,0,FLU,Brasileirao
+Vasco da Gama,3,0,FOR,Brasileirao
+Vasco da Gama,1,1,GRE,Brasileirao
+Vasco da Gama,5,1,INT,Brasileirao
+Vasco da Gama,1,3,JUV,Brasileirao
+Vasco da Gama,0,2,MIR,Brasileirao
+Vasco da Gama,0,1,PAL,Brasileirao
+Vasco da Gama,0,2,RBB,Brasileirao
+Vasco da Gama,2,1,SAN,Brasileirao
+Vasco da Gama,0,2,SPA,Brasileirao
+Vasco da Gama,3,1,SPO,Brasileirao
+Vasco da Gama,4,3,VIT,Brasileirao
+Vitória,1,0,CAM,Brasileirao
+Vitória,2,1,BAH,Brasileirao
+Vitória,0,0,BOT,Brasileirao
+Vitória,1,0,CEA,Brasileirao
+Vitória,0,1,COR,Brasileirao
+Vitória,0,0,CRU,Brasileirao
+Vitória,1,2,FLA,Brasileirao
+Vitória,0,1,FLU,Brasileirao
+Vitória,2,1,FOR,Brasileirao
+Vitória,1,1,GRE,Brasileirao
+Vitória,1,0,INT,Brasileirao
+Vitória,2,2,JUV,Brasileirao
+Vitória,2,0,MIR,Brasileirao
+Vitória,2,2,PAL,Brasileirao
+Vitória,1,0,RBB,Brasileirao
+Vitória,0,1,SAN,Brasileirao
+Vitória,1,0,SPA,Brasileirao
+Vitória,2,2,SPO,Brasileirao
+Vitória,2,1,VAS,Brasileirao
+Aldosivi,2,1,BAN,Argentine Primera
+Aldosivi,1,3,BAR,Argentine Primera
+Aldosivi,0,5,DYJ,Argentine Primera
+Aldosivi,2,2,EST,Argentine Primera
+Aldosivi,0,2,RAC,Argentine Primera
+Aldosivi,0,2,TIG,Argentine Primera
+Aldosivi,2,1,UNI,Argentine Primera
+Argentinos Juniors,0,2,ALD,Argentine Primera
+Argentinos Juniors,3,0,BAR,Argentine Primera
+Argentinos Juniors,4,1,DYJ,Argentine Primera
+Argentinos Juniors,4,0,EST,Argentine Primera
+Argentinos Juniors,1,1,HUR,Argentine Primera
+Argentinos Juniors,0,0,IRI,Argentine Primera
+Argentinos Juniors,1,0,TIG,Argentine Primera
+Banfield,1,2,ARG,Argentine Primera
+Banfield,1,1,BEL,Argentine Primera
+Banfield,0,1,BOC,Argentine Primera
+Banfield,3,1,CCO,Argentine Primera
+Banfield,0,0,HUR,Argentine Primera
+Banfield,1,1,IRI,Argentine Primera
+Banfield,3,0,NOB,Argentine Primera
+Barracas Central,1,0,BAN,Argentine Primera
+Barracas Central,3,3,CCO,Argentine Primera
+Barracas Central,2,1,EST,Argentine Primera
+Barracas Central,2,0,NOB,Argentine Primera
+Barracas Central,1,3,RAC,Argentine Primera
+Barracas Central,1,0,TIG,Argentine Primera
+Barracas Central,2,1,UNI,Argentine Primera
+Belgrano,2,0,ALD,Argentine Primera
+Belgrano,1,1,ARG,Argentine Primera
+Belgrano,1,1,BAR,Argentine Primera
+Belgrano,1,3,BOC,Argentine Primera
+Belgrano,2,0,DYJ,Argentine Primera
+Belgrano,1,1,HUR,Argentine Primera
+Belgrano,0,3,IRI,Argentine Primera
+Boca Juniors,2,1,ALD,Argentine Primera
+Boca Juniors,0,0,ARG,Argentine Primera
+Boca Juniors,1,0,BAR,Argentine Primera
+Boca Juniors,4,0,DYJ,Argentine Primera
+Boca Juniors,2,0,EST,Argentine Primera
+Boca Juniors,2,1,HUR,Argentine Primera
+Boca Juniors,2,0,IRI,Argentine Primera
+Central Córdoba (SdE),1,0,ALD,Argentine Primera
+Central Córdoba (SdE),1,1,ARG,Argentine Primera
+Central Córdoba (SdE),4,0,BEL,Argentine Primera
+Central Córdoba (SdE),0,3,BOC,Argentine Primera
+Central Córdoba (SdE),1,2,HUR,Argentine Primera
+Central Córdoba (SdE),1,2,IRI,Argentine Primera
+Central Córdoba (SdE),2,0,NOB,Argentine Primera
+Defensa y Justicia,0,1,BAN,Argentine Primera
+Defensa y Justicia,1,1,BAR,Argentine Primera
+Defensa y Justicia,2,1,CCO,Argentine Primera
+Defensa y Justicia,1,0,EST,Argentine Primera
+Defensa y Justicia,1,2,RAC,Argentine Primera
+Defensa y Justicia,1,2,TIG,Argentine Primera
+Defensa y Justicia,0,0,UNI,Argentine Primera
+Estudiantes (LP),1,0,BAN,Argentine Primera
+Estudiantes (LP),0,1,BEL,Argentine Primera
+Estudiantes (LP),3,2,CCO,Argentine Primera
+Estudiantes (LP),1,1,NOB,Argentine Primera
+Estudiantes (LP),2,0,RAC,Argentine Primera
+Estudiantes (LP),0,0,TIG,Argentine Primera
+Estudiantes (LP),3,1,UNI,Argentine Primera
+Huracán,3,3,ALD,Argentine Primera
+Huracán,0,1,BAR,Argentine Primera
+Huracán,1,1,DYJ,Argentine Primera
+Huracán,0,0,EST,Argentine Primera
+Huracán,2,0,IRI,Argentine Primera
+Huracán,2,0,TIG,Argentine Primera
+Huracán,1,0,UNI,Argentine Primera
+Independiente Rivadavia,1,0,ALD,Argentine Primera
+Independiente Rivadavia,0,0,BAR,Argentine Primera
+Independiente Rivadavia,3,2,DYJ,Argentine Primera
+Independiente Rivadavia,2,2,EST,Argentine Primera
+Independiente Rivadavia,2,1,RAC,Argentine Primera
+Independiente Rivadavia,1,4,TIG,Argentine Primera
+Independiente Rivadavia,2,0,UNI,Argentine Primera
+Newell's Old Boys,1,0,ALD,Argentine Primera
+Newell's Old Boys,0,0,ARG,Argentine Primera
+Newell's Old Boys,0,0,BEL,Argentine Primera
+Newell's Old Boys,2,0,BOC,Argentine Primera
+Newell's Old Boys,0,1,DYJ,Argentine Primera
+Newell's Old Boys,2,0,HUR,Argentine Primera
+Newell's Old Boys,0,1,IRI,Argentine Primera
+Racing,2,3,ARG,Argentine Primera
+Racing,4,1,BAN,Argentine Primera
+Racing,4,0,BEL,Argentine Primera
+Racing,2,0,BOC,Argentine Primera
+Racing,1,0,CCO,Argentine Primera
+Racing,0,1,HUR,Argentine Primera
+Racing,1,0,NOB,Argentine Primera
+Tigre,1,0,BAN,Argentine Primera
+Tigre,0,0,BEL,Argentine Primera
+Tigre,1,1,BOC,Argentine Primera
+Tigre,1,2,CCO,Argentine Primera
+Tigre,0,2,NOB,Argentine Primera
+Tigre,1,0,RAC,Argentine Primera
+Tigre,1,0,UNI,Argentine Primera
+Unión,0,1,ARG,Argentine Primera
+Unión,3,1,BAN,Argentine Primera
+Unión,1,1,BEL,Argentine Primera
+Unión,1,1,BOC,Argentine Primera
+Unión,1,0,CCO,Argentine Primera
+Unión,1,1,NOB,Argentine Primera
+Unión,0,1,RAC,Argentine Primera
+Atlanta United FC,2,2,CHI,MLS
+Atlanta United FC,4,2,CIN,MLS
+Atlanta United FC,4,5,CLB,MLS
+Atlanta United FC,2,3,CLT,MLS
+Atlanta United FC,1,1,DAL,MLS
+Atlanta United FC,1,1,DCU,MLS
+Atlanta United FC,1,2,MIA,MLS
+Atlanta United FC,3,2,MTL,MLS
+Atlanta United FC,0,1,NEW,MLS
+Atlanta United FC,1,1,NSH,MLS
+Atlanta United FC,4,3,NYC,MLS
+Atlanta United FC,0,0,NYR,MLS
+Atlanta United FC,3,2,ORL,MLS
+Atlanta United FC,0,1,PHI,MLS
+Atlanta United FC,2,2,SEA,MLS
+Atlanta United FC,1,1,SDC,MLS
+Atlanta United FC,0,0,TOR,MLS
+Austin FC,1,1,ATL,MLS
+Austin FC,0,1,COL,MLS
+Austin FC,1,1,DAL,MLS
+Austin FC,2,2,HOU,MLS
+Austin FC,1,0,LAX,MLS
+Austin FC,1,0,LFC,MLS
+Austin FC,0,3,MIN,MLS
+Austin FC,0,0,NEW,MLS
+Austin FC,2,1,NYR,MLS
+Austin FC,0,0,POR,MLS
+Austin FC,1,1,RSL,MLS
+Austin FC,2,1,SEA,MLS
+Austin FC,2,1,SDC,MLS
+Austin FC,3,1,SJO,MLS
+Austin FC,1,0,SKC,MLS
+Austin FC,1,3,STL,MLS
+Austin FC,0,0,VAN,MLS
+Chicago Fire FC,2,1,ATL,MLS
+Chicago Fire FC,2,3,CIN,MLS
+Chicago Fire FC,2,0,CLB,MLS
+Chicago Fire FC,3,2,CLT,MLS
+Chicago Fire FC,2,2,DCU,MLS
+Chicago Fire FC,2,2,LFC,MLS
+Chicago Fire FC,0,0,MIA,MLS
+Chicago Fire FC,1,1,MTL,MLS
+Chicago Fire FC,3,2,NEW,MLS
+Chicago Fire FC,0,2,NSH,MLS
+Chicago Fire FC,1,3,NYC,MLS
+Chicago Fire FC,1,0,NYR,MLS
+Chicago Fire FC,0,0,ORL,MLS
+Chicago Fire FC,0,1,PHI,MLS
+Chicago Fire FC,1,2,SDC,MLS
+Chicago Fire FC,3,2,STL,MLS
+FC Cincinnati,2,2,ATL,MLS
+FC Cincinnati,2,1,AUS,MLS
+FC Cincinnati,2,1,CHI,MLS
+FC Cincinnati,2,4,CLB,MLS
+FC Cincinnati,0,1,CLT,MLS
+FC Cincinnati,3,3,DAL,MLS
+FC Cincinnati,1,2,DCU,MLS
+FC Cincinnati,3,0,MIA,MLS
+FC Cincinnati,3,0,MTL,MLS
+FC Cincinnati,1,0,NEW,MLS
+FC Cincinnati,2,1,NSH,MLS
+FC Cincinnati,0,1,NYC,MLS
+FC Cincinnati,1,0,NYR,MLS
+FC Cincinnati,1,1,ORL,MLS
+FC Cincinnati,0,1,PHI,MLS
+FC Cincinnati,2,1,SKC,MLS
+FC Cincinnati,2,0,TOR,MLS
+Columbus Crew,3,1,ATL,MLS
+Columbus Crew,4,2,CHI,MLS
+Columbus Crew,1,1,CIN,MLS
+Columbus Crew,4,2,CLT,MLS
+Columbus Crew,2,1,DCU,MLS
+Columbus Crew,0,0,HOU,MLS
+Columbus Crew,0,1,MIA,MLS
+Columbus Crew,2,1,MTL,MLS
+Columbus Crew,1,2,NEW,MLS
+Columbus Crew,2,2,NSH,MLS
+Columbus Crew,0,0,NYC,MLS
+Columbus Crew,3,1,NYR,MLS
+Columbus Crew,1,3,ORL,MLS
+Columbus Crew,1,0,PHI,MLS
+Columbus Crew,2,1,SJO,MLS
+Columbus Crew,1,1,TOR,MLS
+Columbus Crew,2,1,VAN,MLS
+Charlotte FC,2,0,ATL,MLS
+Charlotte FC,1,4,CHI,MLS
+Charlotte FC,2,0,CIN,MLS
+Charlotte FC,3,2,CLB,MLS
+Charlotte FC,2,1,DCU,MLS
+Charlotte FC,3,0,MIA,MLS
+Charlotte FC,1,4,MTL,MLS
+Charlotte FC,0,1,NEW,MLS
+Charlotte FC,2,1,NSH,MLS
+Charlotte FC,2,0,NYC,MLS
+Charlotte FC,1,0,NYR,MLS
+Charlotte FC,2,2,ORL,MLS
+Charlotte FC,2,0,PHI,MLS
+Charlotte FC,1,0,RSL,MLS
+Charlotte FC,3,0,SDC,MLS
+Charlotte FC,4,1,SJO,MLS
+Charlotte FC,2,0,TOR,MLS
+Colorado Rapids,3,1,ATL,MLS
+Colorado Rapids,0,2,AUS,MLS
+Colorado Rapids,2,0,CLT,MLS
+Colorado Rapids,3,3,DAL,MLS
+Colorado Rapids,2,1,HOU,MLS
+Colorado Rapids,2,0,LAX,MLS
+Colorado Rapids,2,2,LFC,MLS
+Colorado Rapids,1,1,MIN,MLS
+Colorado Rapids,0,1,ORL,MLS
+Colorado Rapids,0,3,POR,MLS
+Colorado Rapids,1,0,RSL,MLS
+Colorado Rapids,1,1,SEA,MLS
+Colorado Rapids,3,2,SDC,MLS
+Colorado Rapids,0,2,SJO,MLS
+Colorado Rapids,1,2,SKC,MLS
+Colorado Rapids,1,0,STL,MLS
+Colorado Rapids,3,0,VAN,MLS
+FC Dallas,2,0,AUS,MLS
+FC Dallas,1,3,CHI,MLS
+FC Dallas,3,1,COL,MLS
+FC Dallas,0,2,HOU,MLS
+FC Dallas,2,1,LAX,MLS
+FC Dallas,1,1,LFC,MLS
+FC Dallas,1,2,MIN,MLS
+FC Dallas,3,4,NYC,MLS
+FC Dallas,0,0,PHI,MLS
+FC Dallas,2,0,POR,MLS
+FC Dallas,1,1,RSL,MLS
+FC Dallas,0,1,SEA,MLS
+FC Dallas,2,3,SDC,MLS
+FC Dallas,2,4,SJO,MLS
+FC Dallas,2,1,SKC,MLS
+FC Dallas,3,0,STL,MLS
+FC Dallas,0,1,VAN,MLS
+D.C. United,0,0,ATL,MLS
+D.C. United,2,4,AUS,MLS
+D.C. United,1,7,CHI,MLS
+D.C. United,0,1,CIN,MLS
+D.C. United,1,2,CLB,MLS
+D.C. United,0,1,CLT,MLS
+D.C. United,2,1,COL,MLS
+D.C. United,1,1,MIA,MLS
+D.C. United,0,0,MTL,MLS
+D.C. United,1,1,NEW,MLS
+D.C. United,0,1,NSH,MLS
+D.C. United,0,0,NYC,MLS
+D.C. United,0,2,NYR,MLS
+D.C. United,1,1,ORL,MLS
+D.C. United,0,6,PHI,MLS
+D.C. United,2,1,SKC,MLS
+D.C. United,2,2,TOR,MLS
+Houston Dynamo FC,2,0,AUS,MLS
+Houston Dynamo FC,2,2,COL,MLS
+Houston Dynamo FC,1,2,DAL,MLS
+Houston Dynamo FC,1,1,LAX,MLS
+Houston Dynamo FC,1,0,LFC,MLS
+Houston Dynamo FC,1,4,MIA,MLS
+Houston Dynamo FC,2,0,MIN,MLS
+Houston Dynamo FC,1,3,MTL,MLS
+Houston Dynamo FC,1,1,PHI,MLS
+Houston Dynamo FC,1,0,POR,MLS
+Houston Dynamo FC,1,2,RSL,MLS
+Houston Dynamo FC,1,3,SEA,MLS
+Houston Dynamo FC,2,4,SDC,MLS
+Houston Dynamo FC,1,2,SJO,MLS
+Houston Dynamo FC,1,3,SKC,MLS
+Houston Dynamo FC,1,0,STL,MLS
+Houston Dynamo FC,0,3,VAN,MLS
+LA Galaxy,1,2,AUS,MLS
+LA Galaxy,2,3,CIN,MLS
+LA Galaxy,3,0,COL,MLS
+LA Galaxy,2,1,DAL,MLS
+LA Galaxy,2,1,DCU,MLS
+LA Galaxy,1,1,HOU,MLS
+LA Galaxy,2,2,LFC,MLS
+LA Galaxy,2,1,MIN,MLS
+LA Galaxy,1,2,ORL,MLS
+LA Galaxy,2,4,POR,MLS
+LA Galaxy,2,0,RSL,MLS
+LA Galaxy,0,4,SEA,MLS
+LA Galaxy,0,2,SDC,MLS
+LA Galaxy,0,1,SJO,MLS
+LA Galaxy,4,1,SKC,MLS
+LA Galaxy,0,3,STL,MLS
+LA Galaxy,3,0,VAN,MLS
+Los Angeles FC,1,0,ATL,MLS
+Los Angeles FC,0,1,AUS,MLS
+Los Angeles FC,3,0,COL,MLS
+Los Angeles FC,2,0,DAL,MLS
+Los Angeles FC,2,0,HOU,MLS
+Los Angeles FC,3,3,LAX,MLS
+Los Angeles FC,1,0,MIN,MLS
+Los Angeles FC,1,0,NYC,MLS
+Los Angeles FC,0,1,POR,MLS
+Los Angeles FC,4,1,RSL,MLS
+Los Angeles FC,4,0,SEA,MLS
+Los Angeles FC,1,2,SDC,MLS
+Los Angeles FC,2,1,SJO,MLS
+Los Angeles FC,3,1,SKC,MLS
+Los Angeles FC,2,2,STL,MLS
+Los Angeles FC,2,0,TOR,MLS
+Los Angeles FC,0,1,VAN,MLS
+Inter Miami CF,4,0,ATL,MLS
+Inter Miami CF,3,5,CHI,MLS
+Inter Miami CF,0,0,CIN,MLS
+Inter Miami CF,5,1,CLB,MLS
+Inter Miami CF,1,0,CLT,MLS
+Inter Miami CF,3,4,DAL,MLS
+Inter Miami CF,3,2,DCU,MLS
+Inter Miami CF,3,1,LAX,MLS
+Inter Miami CF,4,2,MTL,MLS
+Inter Miami CF,4,1,NEW,MLS
+Inter Miami CF,2,1,NSH,MLS
+Inter Miami CF,2,2,NYC,MLS
+Inter Miami CF,4,1,NYR,MLS
+Inter Miami CF,0,3,ORL,MLS
+Inter Miami CF,2,1,PHI,MLS
+Inter Miami CF,3,1,SEA,MLS
+Inter Miami CF,1,1,TOR,MLS
+Minnesota United FC,1,1,AUS,MLS
+Minnesota United FC,0,3,CHI,MLS
+Minnesota United FC,1,2,COL,MLS
+Minnesota United FC,0,0,DAL,MLS
+Minnesota United FC,3,1,HOU,MLS
+Minnesota United FC,2,2,LAX,MLS
+Minnesota United FC,0,1,LFC,MLS
+Minnesota United FC,4,1,MIA,MLS
+Minnesota United FC,1,0,MTL,MLS
+Minnesota United FC,1,1,POR,MLS
+Minnesota United FC,2,0,RSL,MLS
+Minnesota United FC,1,0,SEA,MLS
+Minnesota United FC,2,4,SDC,MLS
+Minnesota United FC,4,1,SJO,MLS
+Minnesota United FC,3,0,SKC,MLS
+Minnesota United FC,3,0,STL,MLS
+Minnesota United FC,1,3,VAN,MLS
+CF Montréal,1,1,ATL,MLS
+CF Montréal,3,2,AUS,MLS
+CF Montréal,0,2,CHI,MLS
+CF Montréal,1,3,CIN,MLS
+CF Montréal,1,1,CLB,MLS
+CF Montréal,0,1,CLT,MLS
+CF Montréal,1,1,DCU,MLS
+CF Montréal,2,2,LFC,MLS
+CF Montréal,1,4,MIA,MLS
+CF Montréal,0,3,NEW,MLS
+CF Montréal,1,1,NSH,MLS
+CF Montréal,1,0,NYC,MLS
+CF Montréal,0,2,NYR,MLS
+CF Montréal,0,0,ORL,MLS
+CF Montréal,1,2,PHI,MLS
+CF Montréal,0,2,STL,MLS
+CF Montréal,1,6,TOR,MLS
+New England Revolution,2,0,ATL,MLS
+New England Revolution,2,2,CHI,MLS
+New England Revolution,0,1,CIN,MLS
+New England Revolution,0,1,CLB,MLS
+New England Revolution,1,2,CLT,MLS
+New England Revolution,3,3,COL,MLS
+New England Revolution,2,0,DCU,MLS
+New England Revolution,0,2,LFC,MLS
+New England Revolution,1,2,MIA,MLS
+New England Revolution,1,3,MTL,MLS
+New England Revolution,2,3,NSH,MLS
+New England Revolution,2,0,NYC,MLS
+New England Revolution,2,1,NYR,MLS
+New England Revolution,2,1,ORL,MLS
+New England Revolution,0,2,PHI,MLS
+New England Revolution,0,0,SJO,MLS
+New England Revolution,1,1,TOR,MLS
+Nashville SC,0,1,ATL,MLS
+Nashville SC,7,2,CHI,MLS
+Nashville SC,1,2,CIN,MLS
+Nashville SC,3,0,CLB,MLS
+Nashville SC,2,1,CLT,MLS
+Nashville SC,0,0,DCU,MLS
+Nashville SC,3,1,HOU,MLS
+Nashville SC,2,5,MIA,MLS
+Nashville SC,3,0,MTL,MLS
+Nashville SC,0,0,NEW,MLS
+Nashville SC,2,2,NYC,MLS
+Nashville SC,2,1,NYR,MLS
+Nashville SC,5,1,ORL,MLS
+Nashville SC,1,0,PHI,MLS
+Nashville SC,2,0,POR,MLS
+Nashville SC,2,1,RSL,MLS
+Nashville SC,1,0,TOR,MLS
+New York City FC,4,0,ATL,MLS
+New York City FC,3,1,CHI,MLS
+New York City FC,1,0,CIN,MLS
+New York City FC,3,2,CLB,MLS
+New York City FC,2,0,CLT,MLS
+New York City FC,1,2,DCU,MLS
+New York City FC,0,3,HOU,MLS
+New York City FC,0,4,MIA,MLS
+New York City FC,1,2,MIN,MLS
+New York City FC,0,1,MTL,MLS
+New York City FC,2,1,NEW,MLS
+New York City FC,2,1,NSH,MLS
+New York City FC,2,0,NYR,MLS
+New York City FC,2,1,ORL,MLS
+New York City FC,1,0,PHI,MLS
+New York City FC,1,2,SEA,MLS
+New York City FC,3,1,TOR,MLS
+New York Red Bulls,2,0,ATL,MLS
+New York Red Bulls,2,1,CHI,MLS
+New York Red Bulls,0,1,CIN,MLS
+New York Red Bulls,0,0,CLB,MLS
+New York Red Bulls,4,2,CLT,MLS
+New York Red Bulls,1,2,DCU,MLS
+New York Red Bulls,7,0,LAX,MLS
+New York Red Bulls,1,5,MIA,MLS
+New York Red Bulls,2,2,MIN,MLS
+New York Red Bulls,1,0,MTL,MLS
+New York Red Bulls,5,3,NEW,MLS
+New York Red Bulls,2,0,NSH,MLS
+New York Red Bulls,2,3,NYC,MLS
+New York Red Bulls,2,2,ORL,MLS
+New York Red Bulls,1,0,PHI,MLS
+New York Red Bulls,2,1,RSL,MLS
+New York Red Bulls,2,1,TOR,MLS
+Orlando City SC,3,0,ATL,MLS
+Orlando City SC,1,3,CHI,MLS
+Orlando City SC,1,2,CIN,MLS
+Orlando City SC,1,1,CLB,MLS
+Orlando City SC,3,1,CLT,MLS
+Orlando City SC,4,1,DCU,MLS
+Orlando City SC,4,1,MIA,MLS
+Orlando City SC,1,1,MTL,MLS
+Orlando City SC,3,3,NEW,MLS
+Orlando City SC,3,2,NSH,MLS
+Orlando City SC,1,2,NYC,MLS
+Orlando City SC,0,0,NYR,MLS
+Orlando City SC,2,4,PHI,MLS
+Orlando City SC,1,0,POR,MLS
+Orlando City SC,3,1,SKC,MLS
+Orlando City SC,4,2,TOR,MLS
+Orlando City SC,1,2,VAN,MLS
+Philadelphia Union,3,0,ATL,MLS
+Philadelphia Union,4,0,CHI,MLS
+Philadelphia Union,4,1,CIN,MLS
+Philadelphia Union,2,2,CLB,MLS
+Philadelphia Union,2,1,CLT,MLS
+Philadelphia Union,3,1,COL,MLS
+Philadelphia Union,3,0,DCU,MLS
+Philadelphia Union,3,2,LAX,MLS
+Philadelphia Union,3,3,MIA,MLS
+Philadelphia Union,2,1,MTL,MLS
+Philadelphia Union,1,0,NEW,MLS
+Philadelphia Union,1,3,NSH,MLS
+Philadelphia Union,1,0,NYC,MLS
+Philadelphia Union,2,0,NYR,MLS
+Philadelphia Union,0,0,ORL,MLS
+Philadelphia Union,1,0,STL,MLS
+Philadelphia Union,1,1,TOR,MLS
+Portland Timbers,1,0,AUS,MLS
+Portland Timbers,2,3,CIN,MLS
+Portland Timbers,2,1,COL,MLS
+Portland Timbers,2,2,DAL,MLS
+Portland Timbers,3,1,HOU,MLS
+Portland Timbers,1,1,LAX,MLS
+Portland Timbers,3,3,LFC,MLS
+Portland Timbers,1,1,MIN,MLS
+Portland Timbers,2,1,NEW,MLS
+Portland Timbers,2,1,NYR,MLS
+Portland Timbers,0,1,RSL,MLS
+Portland Timbers,1,1,SEA,MLS
+Portland Timbers,0,4,SDC,MLS
+Portland Timbers,1,1,SJO,MLS
+Portland Timbers,1,0,SKC,MLS
+Portland Timbers,2,1,STL,MLS
+Portland Timbers,1,4,VAN,MLS
+Real Salt Lake,3,1,AUS,MLS
+Real Salt Lake,0,1,CIN,MLS
+Real Salt Lake,1,0,COL,MLS
+Real Salt Lake,0,1,DAL,MLS
+Real Salt Lake,2,0,DCU,MLS
+Real Salt Lake,1,0,HOU,MLS
+Real Salt Lake,2,0,LAX,MLS
+Real Salt Lake,1,4,LFC,MLS
+Real Salt Lake,1,3,MIN,MLS
+Real Salt Lake,0,0,POR,MLS
+Real Salt Lake,2,0,SEA,MLS
+Real Salt Lake,1,3,SDC,MLS
+Real Salt Lake,2,1,SJO,MLS
+Real Salt Lake,2,1,SKC,MLS
+Real Salt Lake,3,2,STL,MLS
+Real Salt Lake,0,1,TOR,MLS
+Real Salt Lake,2,3,VAN,MLS
+Seattle Sounders FC,2,0,AUS,MLS
+Seattle Sounders FC,1,1,CLB,MLS
+Seattle Sounders FC,2,2,CLT,MLS
+Seattle Sounders FC,3,3,COL,MLS
+Seattle Sounders FC,1,0,DAL,MLS
+Seattle Sounders FC,0,0,HOU,MLS
+Seattle Sounders FC,2,2,LAX,MLS
+Seattle Sounders FC,5,2,LFC,MLS
+Seattle Sounders FC,2,3,MIN,MLS
+Seattle Sounders FC,3,0,NSH,MLS
+Seattle Sounders FC,1,0,POR,MLS
+Seattle Sounders FC,1,0,RSL,MLS
+Seattle Sounders FC,1,0,SDC,MLS
+Seattle Sounders FC,3,2,SJO,MLS
+Seattle Sounders FC,5,2,SKC,MLS
+Seattle Sounders FC,4,1,STL,MLS
+Seattle Sounders FC,2,2,VAN,MLS
+San Diego FC,2,0,AUS,MLS
+San Diego FC,1,1,CLB,MLS
+San Diego FC,2,0,COL,MLS
+San Diego FC,5,0,DAL,MLS
+San Diego FC,3,4,HOU,MLS
+San Diego FC,2,1,LAX,MLS
+San Diego FC,3,2,LFC,MLS
+San Diego FC,1,3,MIN,MLS
+San Diego FC,1,0,NSH,MLS
+San Diego FC,0,0,POR,MLS
+San Diego FC,1,3,RSL,MLS
+San Diego FC,3,0,SEA,MLS
+San Diego FC,0,1,SJO,MLS
+San Diego FC,0,0,SKC,MLS
+San Diego FC,0,0,STL,MLS
+San Diego FC,0,1,TOR,MLS
+San Diego FC,1,1,VAN,MLS
+San Jose Earthquakes,2,1,AUS,MLS
+San Jose Earthquakes,1,2,COL,MLS
+San Jose Earthquakes,2,2,DAL,MLS
+San Jose Earthquakes,6,1,DCU,MLS
+San Jose Earthquakes,3,3,HOU,MLS
+San Jose Earthquakes,1,1,LAX,MLS
+San Jose Earthquakes,2,4,LFC,MLS
+San Jose Earthquakes,3,3,MIA,MLS
+San Jose Earthquakes,0,1,MIN,MLS
+San Jose Earthquakes,1,1,NYR,MLS
+San Jose Earthquakes,4,1,POR,MLS
+San Jose Earthquakes,4,0,RSL,MLS
+San Jose Earthquakes,1,1,SEA,MLS
+San Jose Earthquakes,1,2,SDC,MLS
+San Jose Earthquakes,3,5,SKC,MLS
+San Jose Earthquakes,1,3,STL,MLS
+San Jose Earthquakes,2,1,VAN,MLS
+Sporting Kansas City,1,2,AUS,MLS
+Sporting Kansas City,2,1,CLT,MLS
+Sporting Kansas City,4,2,COL,MLS
+Sporting Kansas City,2,4,DAL,MLS
+Sporting Kansas City,0,0,HOU,MLS
+Sporting Kansas City,1,0,LAX,MLS
+Sporting Kansas City,0,2,LFC,MLS
+Sporting Kansas City,3,3,MIN,MLS
+Sporting Kansas City,3,3,NEW,MLS
+Sporting Kansas City,1,1,NYC,MLS
+Sporting Kansas City,2,4,POR,MLS
+Sporting Kansas City,1,1,RSL,MLS
+Sporting Kansas City,2,3,SEA,MLS
+Sporting Kansas City,0,2,SDC,MLS
+Sporting Kansas City,1,2,SJO,MLS
+Sporting Kansas City,2,0,STL,MLS
+Sporting Kansas City,0,2,VAN,MLS
+St. Louis City SC,0,1,AUS,MLS
+St. Louis City SC,1,2,CLB,MLS
+St. Louis City SC,0,0,COL,MLS
+St. Louis City SC,1,1,DAL,MLS
+St. Louis City SC,2,3,HOU,MLS
+St. Louis City SC,3,3,LAX,MLS
+St. Louis City SC,0,3,LFC,MLS
+St. Louis City SC,1,2,MIN,MLS
+St. Louis City SC,3,1,NSH,MLS
+St. Louis City SC,2,4,ORL,MLS
+St. Louis City SC,2,1,POR,MLS
+St. Louis City SC,2,2,RSL,MLS
+St. Louis City SC,1,0,SEA,MLS
+St. Louis City SC,1,2,SDC,MLS
+St. Louis City SC,2,1,SJO,MLS
+St. Louis City SC,2,2,SKC,MLS
+St. Louis City SC,0,0,VAN,MLS
+Toronto FC,1,1,ATL,MLS
+Toronto FC,1,2,CHI,MLS
+Toronto FC,0,1,CIN,MLS
+Toronto FC,1,1,CLB,MLS
+Toronto FC,0,2,CLT,MLS
+Toronto FC,2,0,DCU,MLS
+Toronto FC,1,1,MIA,MLS
+Toronto FC,0,0,MIN,MLS
+Toronto FC,1,1,MTL,MLS
+Toronto FC,0,2,NEW,MLS
+Toronto FC,1,2,NSH,MLS
+Toronto FC,0,1,NYC,MLS
+Toronto FC,1,1,NYR,MLS
+Toronto FC,4,2,ORL,MLS
+Toronto FC,1,2,PHI,MLS
+Toronto FC,3,0,POR,MLS
+Toronto FC,0,0,VAN,MLS
+Vancouver Whitecaps FC,5,1,AUS,MLS
+Vancouver Whitecaps FC,1,3,CHI,MLS
+Vancouver Whitecaps FC,2,0,COL,MLS
+Vancouver Whitecaps FC,1,2,DAL,MLS
+Vancouver Whitecaps FC,1,1,HOU,MLS
+Vancouver Whitecaps FC,2,1,LAX,MLS
+Vancouver Whitecaps FC,2,2,LFC,MLS
+Vancouver Whitecaps FC,0,0,MIN,MLS
+Vancouver Whitecaps FC,2,0,MTL,MLS
+Vancouver Whitecaps FC,7,0,PHI,MLS
+Vancouver Whitecaps FC,1,1,POR,MLS
+Vancouver Whitecaps FC,2,1,RSL,MLS
+Vancouver Whitecaps FC,3,0,SEA,MLS
+Vancouver Whitecaps FC,3,5,SDC,MLS
+Vancouver Whitecaps FC,4,1,SJO,MLS
+Vancouver Whitecaps FC,3,0,SKC,MLS
+Vancouver Whitecaps FC,3,2,STL,MLS
+Al-Ahli,1,3,ETT,Saudi Pro League
+Al-Ahli,2,0,FAT,Saudi Pro League
+Al-Ahli,5,0,FAY,Saudi Pro League
+Al-Ahli,1,2,HIL,Saudi Pro League
+Al-Ahli,2,2,ITT,Saudi Pro League
+Al-Ahli,2,2,KHJ,Saudi Pro League
+Al-Ahli,4,1,KHO,Saudi Pro League
+Al-Ahli,2,3,NSR,Saudi Pro League
+Al-Ahli,1,1,OKH,Saudi Pro League
+Al-Ahli,2,0,ORO,Saudi Pro League
+Al-Ahli,4,1,QAD,Saudi Pro League
+Al-Ahli,2,0,RAE,Saudi Pro League
+Al-Ahli,5,0,RIY,Saudi Pro League
+Al-Ahli,3,2,SHB,Saudi Pro League
+Al-Ahli,2,0,TWN,Saudi Pro League
+Al-Ahli,1,0,WHD,Saudi Pro League
+Al-Ahli,4,2,DAM,Saudi Pro League
+Al-Ettifaq,1,2,AHL,Saudi Pro League
+Al-Ettifaq,1,2,FAT,Saudi Pro League
+Al-Ettifaq,0,2,FAY,Saudi Pro League
+Al-Ettifaq,1,1,HIL,Saudi Pro League
+Al-Ettifaq,0,4,ITT,Saudi Pro League
+Al-Ettifaq,2,1,KHJ,Saudi Pro League
+Al-Ettifaq,2,3,KHO,Saudi Pro League
+Al-Ettifaq,0,3,NSR,Saudi Pro League
+Al-Ettifaq,1,0,OKH,Saudi Pro League
+Al-Ettifaq,2,3,ORO,Saudi Pro League
+Al-Ettifaq,0,2,QAD,Saudi Pro League
+Al-Ettifaq,0,1,RAE,Saudi Pro League
+Al-Ettifaq,1,0,RIY,Saudi Pro League
+Al-Ettifaq,3,1,SHB,Saudi Pro League
+Al-Ettifaq,1,0,TWN,Saudi Pro League
+Al-Ettifaq,2,1,WHD,Saudi Pro League
+Al-Ettifaq,0,0,DAM,Saudi Pro League
+Al-Fateh,1,0,AHL,Saudi Pro League
+Al-Fateh,1,2,ETT,Saudi Pro League
+Al-Fateh,1,1,FAY,Saudi Pro League
+Al-Fateh,3,4,HIL,Saudi Pro League
+Al-Fateh,2,0,ITT,Saudi Pro League
+Al-Fateh,1,2,KHJ,Saudi Pro League
+Al-Fateh,1,1,KHO,Saudi Pro League
+Al-Fateh,3,2,NSR,Saudi Pro League
+Al-Fateh,2,4,OKH,Saudi Pro League
+Al-Fateh,1,0,ORO,Saudi Pro League
+Al-Fateh,1,1,QAD,Saudi Pro League
+Al-Fateh,3,1,RAE,Saudi Pro League
+Al-Fateh,1,2,RIY,Saudi Pro League
+Al-Fateh,3,1,SHB,Saudi Pro League
+Al-Fateh,1,2,TWN,Saudi Pro League
+Al-Fateh,1,2,WHD,Saudi Pro League
+Al-Fateh,2,1,DAM,Saudi Pro League
+Al-Fayha,0,1,AHL,Saudi Pro League
+Al-Fayha,1,1,ETT,Saudi Pro League
+Al-Fayha,1,1,FAT,Saudi Pro League
+Al-Fayha,0,2,HIL,Saudi Pro League
+Al-Fayha,1,1,ITT,Saudi Pro League
+Al-Fayha,0,0,KHJ,Saudi Pro League
+Al-Fayha,1,0,KHO,Saudi Pro League
+Al-Fayha,1,4,NSR,Saudi Pro League
+Al-Fayha,2,0,OKH,Saudi Pro League
+Al-Fayha,0,1,ORO,Saudi Pro League
+Al-Fayha,2,1,QAD,Saudi Pro League
+Al-Fayha,0,5,RAE,Saudi Pro League
+Al-Fayha,2,0,RIY,Saudi Pro League
+Al-Fayha,0,2,SHB,Saudi Pro League
+Al-Fayha,0,0,TWN,Saudi Pro League
+Al-Fayha,0,0,WHD,Saudi Pro League
+Al-Fayha,2,1,DAM,Saudi Pro League
+Al-Hilal,2,3,AHL,Saudi Pro League
+Al-Hilal,3,1,ETT,Saudi Pro League
+Al-Hilal,9,0,FAT,Saudi Pro League
+Al-Hilal,3,0,FAY,Saudi Pro League
+Al-Hilal,3,1,ITT,Saudi Pro League
+Al-Hilal,3,0,KHJ,Saudi Pro League
+Al-Hilal,5,1,KHO,Saudi Pro League
+Al-Hilal,1,3,NSR,Saudi Pro League
+Al-Hilal,4,0,OKH,Saudi Pro League
+Al-Hilal,4,0,ORO,Saudi Pro League
+Al-Hilal,2,0,QAD,Saudi Pro League
+Al-Hilal,3,2,RAE,Saudi Pro League
+Al-Hilal,1,1,RIY,Saudi Pro League
+Al-Hilal,2,2,SHB,Saudi Pro League
+Al-Hilal,2,0,TWN,Saudi Pro League
+Al-Hilal,4,1,WHD,Saudi Pro League
+Al-Hilal,3,2,DAM,Saudi Pro League
+Al-Ittihad,1,0,AHL,Saudi Pro League
+Al-Ittihad,3,2,ETT,Saudi Pro League
+Al-Ittihad,2,0,FAT,Saudi Pro League
+Al-Ittihad,3,0,FAY,Saudi Pro League
+Al-Ittihad,4,1,HIL,Saudi Pro League
+Al-Ittihad,4,1,KHJ,Saudi Pro League
+Al-Ittihad,4,3,KHO,Saudi Pro League
+Al-Ittihad,2,1,NSR,Saudi Pro League
+Al-Ittihad,1,1,OKH,Saudi Pro League
+Al-Ittihad,2,0,ORO,Saudi Pro League
+Al-Ittihad,3,1,QAD,Saudi Pro League
+Al-Ittihad,4,1,RAE,Saudi Pro League
+Al-Ittihad,2,1,RIY,Saudi Pro League
+Al-Ittihad,2,1,SHB,Saudi Pro League
+Al-Ittihad,2,1,TWN,Saudi Pro League
+Al-Ittihad,7,1,WHD,Saudi Pro League
+Al-Ittihad,1,0,DAM,Saudi Pro League
+Al-Khaleej,0,3,AHL,Saudi Pro League
+Al-Khaleej,1,2,ETT,Saudi Pro League
+Al-Khaleej,1,5,FAT,Saudi Pro League
+Al-Khaleej,0,0,FAY,Saudi Pro League
+Al-Khaleej,3,2,HIL,Saudi Pro League
+Al-Khaleej,1,1,ITT,Saudi Pro League
+Al-Khaleej,1,0,KHO,Saudi Pro League
+Al-Khaleej,1,3,NSR,Saudi Pro League
+Al-Khaleej,2,3,OKH,Saudi Pro League
+Al-Khaleej,3,0,ORO,Saudi Pro League
+Al-Khaleej,1,1,QAD,Saudi Pro League
+Al-Khaleej,4,0,RAE,Saudi Pro League
+Al-Khaleej,1,2,RIY,Saudi Pro League
+Al-Khaleej,0,1,SHB,Saudi Pro League
+Al-Khaleej,0,1,TWN,Saudi Pro League
+Al-Khaleej,0,2,WHD,Saudi Pro League
+Al-Khaleej,1,1,DAM,Saudi Pro League
+Al-Kholood,1,0,AHL,Saudi Pro League
+Al-Kholood,1,0,ETT,Saudi Pro League
+Al-Kholood,2,1,FAT,Saudi Pro League
+Al-Kholood,2,0,FAY,Saudi Pro League
+Al-Kholood,2,4,HIL,Saudi Pro League
+Al-Kholood,0,1,ITT,Saudi Pro League
+Al-Kholood,2,1,KHJ,Saudi Pro League
+Al-Kholood,3,3,NSR,Saudi Pro League
+Al-Kholood,0,1,OKH,Saudi Pro League
+Al-Kholood,3,3,ORO,Saudi Pro League
+Al-Kholood,0,3,QAD,Saudi Pro League
+Al-Kholood,2,1,RAE,Saudi Pro League
+Al-Kholood,3,2,RIY,Saudi Pro League
+Al-Kholood,0,2,SHB,Saudi Pro League
+Al-Kholood,0,2,TWN,Saudi Pro League
+Al-Kholood,1,0,WHD,Saudi Pro League
+Al-Kholood,1,3,DAM,Saudi Pro League
+Al-Nassr,1,1,AHL,Saudi Pro League
+Al-Nassr,2,3,ETT,Saudi Pro League
+Al-Nassr,3,1,FAT,Saudi Pro League
+Al-Nassr,3,0,FAY,Saudi Pro League
+Al-Nassr,1,1,HIL,Saudi Pro League
+Al-Nassr,2,3,ITT,Saudi Pro League
+Al-Nassr,2,0,KHJ,Saudi Pro League
+Al-Nassr,3,1,KHO,Saudi Pro League
+Al-Nassr,3,1,OKH,Saudi Pro League
+Al-Nassr,3,0,ORO,Saudi Pro League
+Al-Nassr,1,2,QAD,Saudi Pro League
+Al-Nassr,1,1,RAE,Saudi Pro League
+Al-Nassr,2,1,RIY,Saudi Pro League
+Al-Nassr,2,2,SHB,Saudi Pro League
+Al-Nassr,1,1,TWN,Saudi Pro League
+Al-Nassr,2,0,WHD,Saudi Pro League
+Al-Nassr,2,0,DAM,Saudi Pro League
+Al-Okhdood,2,1,AHL,Saudi Pro League
+Al-Okhdood,0,2,ETT,Saudi Pro League
+Al-Okhdood,1,3,FAT,Saudi Pro League
+Al-Okhdood,1,2,FAY,Saudi Pro League
+Al-Okhdood,0,3,HIL,Saudi Pro League
+Al-Okhdood,1,2,ITT,Saudi Pro League
+Al-Okhdood,1,2,KHJ,Saudi Pro League
+Al-Okhdood,1,2,KHO,Saudi Pro League
+Al-Okhdood,0,9,NSR,Saudi Pro League
+Al-Okhdood,4,0,ORO,Saudi Pro League
+Al-Okhdood,0,0,QAD,Saudi Pro League
+Al-Okhdood,1,0,RAE,Saudi Pro League
+Al-Okhdood,0,1,RIY,Saudi Pro League
+Al-Okhdood,1,1,SHB,Saudi Pro League
+Al-Okhdood,1,1,TWN,Saudi Pro League
+Al-Okhdood,1,2,WHD,Saudi Pro League
+Al-Okhdood,0,0,DAM,Saudi Pro League
+Al-Orobah,0,2,AHL,Saudi Pro League
+Al-Orobah,1,2,ETT,Saudi Pro League
+Al-Orobah,1,0,FAT,Saudi Pro League
+Al-Orobah,2,2,FAY,Saudi Pro League
+Al-Orobah,0,5,HIL,Saudi Pro League
+Al-Orobah,0,2,ITT,Saudi Pro League
+Al-Orobah,1,2,KHJ,Saudi Pro League
+Al-Orobah,2,0,KHO,Saudi Pro League
+Al-Orobah,0,3,NSR,Saudi Pro League
+Al-Orobah,0,1,OKH,Saudi Pro League
+Al-Orobah,0,2,QAD,Saudi Pro League
+Al-Orobah,0,4,RAE,Saudi Pro League
+Al-Orobah,0,1,RIY,Saudi Pro League
+Al-Orobah,0,3,SHB,Saudi Pro League
+Al-Orobah,3,2,TWN,Saudi Pro League
+Al-Orobah,4,2,WHD,Saudi Pro League
+Al-Orobah,1,0,DAM,Saudi Pro League
+Al-Qadsiah,1,0,AHL,Saudi Pro League
+Al-Qadsiah,1,1,ETT,Saudi Pro League
+Al-Qadsiah,3,0,FAT,Saudi Pro League
+Al-Qadsiah,2,0,FAY,Saudi Pro League
+Al-Qadsiah,2,1,HIL,Saudi Pro League
+Al-Qadsiah,1,1,ITT,Saudi Pro League
+Al-Qadsiah,1,0,KHJ,Saudi Pro League
+Al-Qadsiah,4,1,KHO,Saudi Pro League
+Al-Qadsiah,2,1,NSR,Saudi Pro League
+Al-Qadsiah,2,0,OKH,Saudi Pro League
+Al-Qadsiah,3,1,ORO,Saudi Pro League
+Al-Qadsiah,2,0,RAE,Saudi Pro League
+Al-Qadsiah,1,0,RIY,Saudi Pro League
+Al-Qadsiah,0,1,SHB,Saudi Pro League
+Al-Qadsiah,0,3,TWN,Saudi Pro League
+Al-Qadsiah,3,1,WHD,Saudi Pro League
+Al-Qadsiah,2,1,DAM,Saudi Pro League
+Al-Raed,0,2,AHL,Saudi Pro League
+Al-Raed,1,1,ETT,Saudi Pro League
+Al-Raed,2,1,FAT,Saudi Pro League
+Al-Raed,0,2,FAY,Saudi Pro League
+Al-Raed,3,5,HIL,Saudi Pro League
+Al-Raed,1,3,ITT,Saudi Pro League
+Al-Raed,1,2,KHJ,Saudi Pro League
+Al-Raed,1,2,KHO,Saudi Pro League
+Al-Raed,1,2,NSR,Saudi Pro League
+Al-Raed,0,2,OKH,Saudi Pro League
+Al-Raed,3,1,ORO,Saudi Pro League
+Al-Raed,0,1,QAD,Saudi Pro League
+Al-Raed,1,2,RIY,Saudi Pro League
+Al-Raed,1,2,SHB,Saudi Pro League
+Al-Raed,0,1,TWN,Saudi Pro League
+Al-Raed,2,2,WHD,Saudi Pro League
+Al-Raed,0,2,DAM,Saudi Pro League
+Al-Riyadh,0,1,AHL,Saudi Pro League
+Al-Riyadh,0,0,ETT,Saudi Pro League
+Al-Riyadh,2,2,FAT,Saudi Pro League
+Al-Riyadh,0,0,FAY,Saudi Pro League
+Al-Riyadh,0,3,HIL,Saudi Pro League
+Al-Riyadh,0,1,ITT,Saudi Pro League
+Al-Riyadh,2,2,KHJ,Saudi Pro League
+Al-Riyadh,3,1,KHO,Saudi Pro League
+Al-Riyadh,0,1,NSR,Saudi Pro League
+Al-Riyadh,1,0,OKH,Saudi Pro League
+Al-Riyadh,2,4,ORO,Saudi Pro League
+Al-Riyadh,2,1,QAD,Saudi Pro League
+Al-Riyadh,1,3,RAE,Saudi Pro League
+Al-Riyadh,1,3,SHB,Saudi Pro League
+Al-Riyadh,1,0,TWN,Saudi Pro League
+Al-Riyadh,1,0,WHD,Saudi Pro League
+Al-Riyadh,0,0,DAM,Saudi Pro League
+Al-Shabab,3,1,AHL,Saudi Pro League
+Al-Shabab,0,1,ETT,Saudi Pro League
+Al-Shabab,2,2,FAT,Saudi Pro League
+Al-Shabab,2,1,FAY,Saudi Pro League
+Al-Shabab,1,2,HIL,Saudi Pro League
+Al-Shabab,2,3,ITT,Saudi Pro League
+Al-Shabab,5,1,KHJ,Saudi Pro League
+Al-Shabab,2,0,KHO,Saudi Pro League
+Al-Shabab,1,2,NSR,Saudi Pro League
+Al-Shabab,0,0,OKH,Saudi Pro League
+Al-Shabab,6,0,ORO,Saudi Pro League
+Al-Shabab,2,3,QAD,Saudi Pro League
+Al-Shabab,2,1,RAE,Saudi Pro League
+Al-Shabab,2,1,RIY,Saudi Pro League
+Al-Shabab,1,0,TWN,Saudi Pro League
+Al-Shabab,3,1,WHD,Saudi Pro League
+Al-Shabab,2,0,DAM,Saudi Pro League
+Al-Taawoun,2,4,AHL,Saudi Pro League
+Al-Taawoun,1,1,ETT,Saudi Pro League
+Al-Taawoun,2,0,FAT,Saudi Pro League
+Al-Taawoun,1,0,FAY,Saudi Pro League
+Al-Taawoun,0,2,HIL,Saudi Pro League
+Al-Taawoun,1,2,ITT,Saudi Pro League
+Al-Taawoun,2,0,KHJ,Saudi Pro League
+Al-Taawoun,1,1,KHO,Saudi Pro League
+Al-Taawoun,1,1,NSR,Saudi Pro League
+Al-Taawoun,1,0,OKH,Saudi Pro League
+Al-Taawoun,0,0,ORO,Saudi Pro League
+Al-Taawoun,0,1,QAD,Saudi Pro League
+Al-Taawoun,4,3,RAE,Saudi Pro League
+Al-Taawoun,3,2,RIY,Saudi Pro League
+Al-Taawoun,2,2,SHB,Saudi Pro League
+Al-Taawoun,0,2,WHD,Saudi Pro League
+Al-Taawoun,3,0,DAM,Saudi Pro League
+Al-Wehda,2,3,AHL,Saudi Pro League
+Al-Wehda,2,2,ETT,Saudi Pro League
+Al-Wehda,1,0,FAT,Saudi Pro League
+Al-Wehda,2,2,FAY,Saudi Pro League
+Al-Wehda,1,1,HIL,Saudi Pro League
+Al-Wehda,1,4,ITT,Saudi Pro League
+Al-Wehda,1,3,KHJ,Saudi Pro League
+Al-Wehda,0,1,KHO,Saudi Pro League
+Al-Wehda,0,2,NSR,Saudi Pro League
+Al-Wehda,2,3,OKH,Saudi Pro League
+Al-Wehda,2,1,ORO,Saudi Pro League
+Al-Wehda,0,3,QAD,Saudi Pro League
+Al-Wehda,3,1,RAE,Saudi Pro League
+Al-Wehda,3,3,RIY,Saudi Pro League
+Al-Wehda,1,3,SHB,Saudi Pro League
+Al-Wehda,1,0,TWN,Saudi Pro League
+Al-Wehda,2,3,DAM,Saudi Pro League
+Damac,0,2,AHL,Saudi Pro League
+Damac,0,3,ETT,Saudi Pro League
+Damac,0,1,FAT,Saudi Pro League
+Damac,2,2,FAY,Saudi Pro League
+Damac,2,2,HIL,Saudi Pro League
+Damac,2,1,ITT,Saudi Pro League
+Damac,0,1,KHJ,Saudi Pro League
+Damac,2,1,KHO,Saudi Pro League
+Damac,2,3,NSR,Saudi Pro League
+Damac,3,1,OKH,Saudi Pro League
+Damac,1,2,ORO,Saudi Pro League
+Damac,1,0,QAD,Saudi Pro League
+Damac,1,0,RAE,Saudi Pro League
+Damac,2,2,RIY,Saudi Pro League
+Damac,1,0,SHB,Saudi Pro League
+Damac,2,2,TWN,Saudi Pro League
+Damac,0,1,WHD,Saudi Pro League
+Albirex Niigata,0,1,AFU,J1 League
+Albirex Niigata,2,2,COS,J1 League
+Albirex Niigata,1,1,FOK,J1 League
+Albirex Niigata,3,3,GOS,J1 League
+Albirex Niigata,1,2,KSA,J1 League
+Albirex Niigata,1,3,KSR,J1 League
+Albirex Niigata,1,1,KWF,J1 League
+Albirex Niigata,1,2,KYS,J1 League
+Albirex Niigata,0,4,MCZ,J1 League
+Albirex Niigata,0,0,NGR,J1 League
+Albirex Niigata,0,2,SHI,J1 League
+Albirex Niigata,2,1,SHB,J1 League
+Albirex Niigata,0,1,SSP,J1 League
+Albirex Niigata,2,3,TOK,J1 League
+Albirex Niigata,2,2,TOV,J1 League
+Albirex Niigata,1,1,URD,J1 League
+Albirex Niigata,2,2,VKO,J1 League
+Albirex Niigata,0,0,YOK,J1 League
+Albirex Niigata,1,0,YFM,J1 League
+Avispa Fukuoka,3,2,ANI,J1 League
+Avispa Fukuoka,2,4,COS,J1 League
+Avispa Fukuoka,1,1,FOK,J1 League
+Avispa Fukuoka,1,0,GOS,J1 League
+Avispa Fukuoka,0,1,KSA,J1 League
+Avispa Fukuoka,0,1,KSR,J1 League
+Avispa Fukuoka,1,2,KWF,J1 League
+Avispa Fukuoka,2,2,KYS,J1 League
+Avispa Fukuoka,2,2,MCZ,J1 League
+Avispa Fukuoka,1,1,NGR,J1 League
+Avispa Fukuoka,1,2,SHI,J1 League
+Avispa Fukuoka,1,0,SHB,J1 League
+Avispa Fukuoka,0,0,SSP,J1 League
+Avispa Fukuoka,1,0,TOK,J1 League
+Avispa Fukuoka,0,0,TOV,J1 League
+Avispa Fukuoka,1,0,URD,J1 League
+Avispa Fukuoka,0,0,VKO,J1 League
+Avispa Fukuoka,1,0,YOK,J1 League
+Avispa Fukuoka,2,1,YFM,J1 League
+Cerezo Osaka,3,1,ANI,J1 League
+Cerezo Osaka,2,0,AFU,J1 League
+Cerezo Osaka,2,1,FOK,J1 League
+Cerezo Osaka,0,1,GOS,J1 League
+Cerezo Osaka,1,0,KSA,J1 League
+Cerezo Osaka,1,1,KSR,J1 League
+Cerezo Osaka,2,0,KWF,J1 League
+Cerezo Osaka,1,2,KYS,J1 League
+Cerezo Osaka,1,2,MCZ,J1 League
+Cerezo Osaka,1,1,NGR,J1 League
+Cerezo Osaka,1,1,SHI,J1 League
+Cerezo Osaka,1,2,SHB,J1 League
+Cerezo Osaka,4,2,SSP,J1 League
+Cerezo Osaka,1,1,TOK,J1 League
+Cerezo Osaka,2,1,TOV,J1 League
+Cerezo Osaka,1,1,URD,J1 League
+Cerezo Osaka,1,1,VKO,J1 League
+Cerezo Osaka,1,3,YOK,J1 League
+Cerezo Osaka,1,0,YFM,J1 League
+Fagiano Okayama,2,1,ANI,J1 League
+Fagiano Okayama,0,1,AFU,J1 League
+Fagiano Okayama,1,2,COS,J1 League
+Fagiano Okayama,2,0,GOS,J1 League
+Fagiano Okayama,1,2,KSA,J1 League
+Fagiano Okayama,2,1,KSR,J1 League
+Fagiano Okayama,0,0,KWF,J1 League
+Fagiano Okayama,2,0,KYS,J1 League
+Fagiano Okayama,2,2,MCZ,J1 League
+Fagiano Okayama,0,1,NGR,J1 League
+Fagiano Okayama,0,1,SHI,J1 League
+Fagiano Okayama,1,0,SHB,J1 League
+Fagiano Okayama,1,1,SSP,J1 League
+Fagiano Okayama,1,0,TOK,J1 League
+Fagiano Okayama,0,1,TOV,J1 League
+Fagiano Okayama,0,1,URD,J1 League
+Fagiano Okayama,1,2,VKO,J1 League
+Fagiano Okayama,0,0,YOK,J1 League
+Fagiano Okayama,1,0,YFM,J1 League
+Gamba Osaka,4,2,ANI,J1 League
+Gamba Osaka,2,1,AFU,J1 League
+Gamba Osaka,2,5,COS,J1 League
+Gamba Osaka,0,3,FOK,J1 League
+Gamba Osaka,0,1,KSA,J1 League
+Gamba Osaka,0,5,KSR,J1 League
+Gamba Osaka,2,1,KWF,J1 League
+Gamba Osaka,2,1,KYS,J1 League
+Gamba Osaka,0,1,MCZ,J1 League
+Gamba Osaka,2,0,NGR,J1 League
+Gamba Osaka,0,1,SHI,J1 League
+Gamba Osaka,4,0,SHB,J1 League
+Gamba Osaka,1,0,SSP,J1 League
+Gamba Osaka,2,0,TOK,J1 League
+Gamba Osaka,4,1,TOV,J1 League
+Gamba Osaka,1,0,URD,J1 League
+Gamba Osaka,1,1,VKO,J1 League
+Gamba Osaka,3,2,YOK,J1 League
+Gamba Osaka,3,1,YFM,J1 League
+Kashima Antlers,2,1,ANI,J1 League
+Kashima Antlers,1,1,AFU,J1 League
+Kashima Antlers,3,1,COS,J1 League
+Kashima Antlers,1,2,FOK,J1 League
+Kashima Antlers,0,0,GOS,J1 League
+Kashima Antlers,3,2,KSR,J1 League
+Kashima Antlers,2,1,KWF,J1 League
+Kashima Antlers,3,4,KYS,J1 League
+Kashima Antlers,1,0,MCZ,J1 League
+Kashima Antlers,1,0,NGR,J1 League
+Kashima Antlers,1,1,SHI,J1 League
+Kashima Antlers,3,0,SHB,J1 League
+Kashima Antlers,1,0,SSP,J1 League
+Kashima Antlers,2,0,TOK,J1 League
+Kashima Antlers,4,0,TOV,J1 League
+Kashima Antlers,1,1,URD,J1 League
+Kashima Antlers,1,0,VKO,J1 League
+Kashima Antlers,2,1,YOK,J1 League
+Kashima Antlers,2,1,YFM,J1 League
+Kashiwa Reysol,1,1,ANI,J1 League
+Kashiwa Reysol,2,1,AFU,J1 League
+Kashiwa Reysol,2,1,COS,J1 League
+Kashiwa Reysol,2,0,FOK,J1 League
+Kashiwa Reysol,1,0,GOS,J1 League
+Kashiwa Reysol,1,3,KSA,J1 League
+Kashiwa Reysol,1,1,KWF,J1 League
+Kashiwa Reysol,3,3,KYS,J1 League
+Kashiwa Reysol,1,0,MCZ,J1 League
+Kashiwa Reysol,1,0,NGR,J1 League
+Kashiwa Reysol,0,0,SHI,J1 League
+Kashiwa Reysol,2,0,SHB,J1 League
+Kashiwa Reysol,1,0,SSP,J1 League
+Kashiwa Reysol,1,0,TOK,J1 League
+Kashiwa Reysol,0,0,TOV,J1 League
+Kashiwa Reysol,4,2,URD,J1 League
+Kashiwa Reysol,1,3,VKO,J1 League
+Kashiwa Reysol,2,0,YOK,J1 League
+Kashiwa Reysol,1,0,YFM,J1 League
+Kawasaki Frontale,3,1,ANI,J1 League
+Kawasaki Frontale,2,5,AFU,J1 League
+Kawasaki Frontale,2,0,COS,J1 League
+Kawasaki Frontale,1,1,FOK,J1 League
+Kawasaki Frontale,2,2,GOS,J1 League
+Kawasaki Frontale,2,1,KSA,J1 League
+Kawasaki Frontale,4,4,KSR,J1 League
+Kawasaki Frontale,0,1,KYS,J1 League
+Kawasaki Frontale,5,3,MCZ,J1 League
+Kawasaki Frontale,4,0,NGR,J1 League
+Kawasaki Frontale,1,2,SHI,J1 League
+Kawasaki Frontale,2,0,SHB,J1 League
+Kawasaki Frontale,5,3,SSP,J1 League
+Kawasaki Frontale,0,1,TOK,J1 League
+Kawasaki Frontale,0,0,TOV,J1 League
+Kawasaki Frontale,2,2,URD,J1 League
+Kawasaki Frontale,1,2,VKO,J1 League
+Kawasaki Frontale,2,1,YOK,J1 League
+Kawasaki Frontale,3,3,YFM,J1 League
+Kyoto Sanga,2,1,ANI,J1 League
+Kyoto Sanga,0,1,AFU,J1 League
+Kyoto Sanga,2,3,COS,J1 League
+Kyoto Sanga,5,0,FOK,J1 League
+Kyoto Sanga,3,1,GOS,J1 League
+Kyoto Sanga,1,1,KSA,J1 League
+Kyoto Sanga,1,1,KSR,J1 League
+Kyoto Sanga,1,1,KWF,J1 League
+Kyoto Sanga,1,1,MCZ,J1 League
+Kyoto Sanga,1,1,NGR,J1 League
+Kyoto Sanga,1,0,SHI,J1 League
+Kyoto Sanga,2,0,SHB,J1 League
+Kyoto Sanga,0,1,SSP,J1 League
+Kyoto Sanga,3,0,TOK,J1 League
+Kyoto Sanga,1,0,TOV,J1 League
+Kyoto Sanga,1,1,URD,J1 League
+Kyoto Sanga,2,0,VKO,J1 League
+Kyoto Sanga,2,1,YOK,J1 League
+Kyoto Sanga,0,3,YFM,J1 League
+Machida Zelvia,1,0,ANI,J1 League
+Machida Zelvia,0,0,AFU,J1 League
+Machida Zelvia,3,0,COS,J1 League
+Machida Zelvia,1,0,FOK,J1 League
+Machida Zelvia,3,1,GOS,J1 League
+Machida Zelvia,2,1,KSA,J1 League
+Machida Zelvia,3,0,KSR,J1 League
+Machida Zelvia,2,2,KWF,J1 League
+Machida Zelvia,1,2,KYS,J1 League
+Machida Zelvia,3,1,NGR,J1 League
+Machida Zelvia,1,2,SHI,J1 League
+Machida Zelvia,0,1,SHB,J1 League
+Machida Zelvia,3,0,SSP,J1 League
+Machida Zelvia,0,1,TOK,J1 League
+Machida Zelvia,0,1,TOV,J1 League
+Machida Zelvia,0,2,URD,J1 League
+Machida Zelvia,2,0,VKO,J1 League
+Machida Zelvia,1,1,YOK,J1 League
+Machida Zelvia,0,3,YFM,J1 League
+Nagoya Grampus,3,0,ANI,J1 League
+Nagoya Grampus,1,0,AFU,J1 League
+Nagoya Grampus,2,1,COS,J1 League
+Nagoya Grampus,0,0,FOK,J1 League
+Nagoya Grampus,0,2,GOS,J1 League
+Nagoya Grampus,0,4,KSA,J1 League
+Nagoya Grampus,1,2,KSR,J1 League
+Nagoya Grampus,3,4,KWF,J1 League
+Nagoya Grampus,1,2,KYS,J1 League
+Nagoya Grampus,1,2,MCZ,J1 League
+Nagoya Grampus,2,1,SHI,J1 League
+Nagoya Grampus,3,1,SHB,J1 League
+Nagoya Grampus,1,1,SSP,J1 League
+Nagoya Grampus,1,1,TOK,J1 League
+Nagoya Grampus,0,0,TOV,J1 League
+Nagoya Grampus,2,1,URD,J1 League
+Nagoya Grampus,2,2,VKO,J1 League
+Nagoya Grampus,2,1,YOK,J1 League
+Nagoya Grampus,2,0,YFM,J1 League
+Sanfrecce Hiroshima,0,1,ANI,J1 League
+Sanfrecce Hiroshima,2,1,AFU,J1 League
+Sanfrecce Hiroshima,2,1,COS,J1 League
+Sanfrecce Hiroshima,0,1,FOK,J1 League
+Sanfrecce Hiroshima,1,0,GOS,J1 League
+Sanfrecce Hiroshima,1,0,KSA,J1 League
+Sanfrecce Hiroshima,1,1,KSR,J1 League
+Sanfrecce Hiroshima,1,2,KWF,J1 League
+Sanfrecce Hiroshima,1,1,KYS,J1 League
+Sanfrecce Hiroshima,2,1,MCZ,J1 League
+Sanfrecce Hiroshima,1,2,NGR,J1 League
+Sanfrecce Hiroshima,2,1,SHB,J1 League
+Sanfrecce Hiroshima,0,0,SSP,J1 League
+Sanfrecce Hiroshima,0,0,TOK,J1 League
+Sanfrecce Hiroshima,2,1,TOV,J1 League
+Sanfrecce Hiroshima,3,0,URD,J1 League
+Sanfrecce Hiroshima,0,1,VKO,J1 League
+Sanfrecce Hiroshima,1,0,YOK,J1 League
+Sanfrecce Hiroshima,1,0,YFM,J1 League
+Shonan Bellmare,5,2,ANI,J1 League
+Shonan Bellmare,0,0,AFU,J1 League
+Shonan Bellmare,3,3,COS,J1 League
+Shonan Bellmare,1,1,FOK,J1 League
+Shonan Bellmare,4,5,GOS,J1 League
+Shonan Bellmare,1,0,KSA,J1 League
+Shonan Bellmare,0,1,KSR,J1 League
+Shonan Bellmare,1,2,KWF,J1 League
+Shonan Bellmare,1,1,KYS,J1 League
+Shonan Bellmare,1,2,MCZ,J1 League
+Shonan Bellmare,2,1,NGR,J1 League
+Shonan Bellmare,0,1,SHI,J1 League
+Shonan Bellmare,1,0,SSP,J1 League
+Shonan Bellmare,2,2,TOK,J1 League
+Shonan Bellmare,0,1,TOV,J1 League
+Shonan Bellmare,2,1,URD,J1 League
+Shonan Bellmare,1,2,VKO,J1 League
+Shonan Bellmare,0,1,YOK,J1 League
+Shonan Bellmare,1,1,YFM,J1 League
+Shimizu S-Pulse,2,0,ANI,J1 League
+Shimizu S-Pulse,3,1,AFU,J1 League
+Shimizu S-Pulse,1,4,COS,J1 League
+Shimizu S-Pulse,1,2,FOK,J1 League
+Shimizu S-Pulse,0,0,GOS,J1 League
+Shimizu S-Pulse,1,1,KSA,J1 League
+Shimizu S-Pulse,0,2,KSR,J1 League
+Shimizu S-Pulse,1,1,KWF,J1 League
+Shimizu S-Pulse,1,2,KYS,J1 League
+Shimizu S-Pulse,2,2,MCZ,J1 League
+Shimizu S-Pulse,0,3,NGR,J1 League
+Shimizu S-Pulse,1,1,SHI,J1 League
+Shimizu S-Pulse,3,0,SHB,J1 League
+Shimizu S-Pulse,1,1,TOK,J1 League
+Shimizu S-Pulse,1,0,TOV,J1 League
+Shimizu S-Pulse,0,0,URD,J1 League
+Shimizu S-Pulse,3,2,VKO,J1 League
+Shimizu S-Pulse,2,0,YOK,J1 League
+Shimizu S-Pulse,1,3,YFM,J1 League
+FC Tokyo,1,1,ANI,J1 League
+FC Tokyo,1,0,AFU,J1 League
+FC Tokyo,2,2,COS,J1 League
+FC Tokyo,3,1,FOK,J1 League
+FC Tokyo,3,0,GOS,J1 League
+FC Tokyo,0,1,KSA,J1 League
+FC Tokyo,1,1,KSR,J1 League
+FC Tokyo,0,3,KWF,J1 League
+FC Tokyo,0,4,KYS,J1 League
+FC Tokyo,0,1,MCZ,J1 League
+FC Tokyo,3,1,NGR,J1 League
+FC Tokyo,0,3,SHI,J1 League
+FC Tokyo,0,0,SHB,J1 League
+FC Tokyo,0,2,SSP,J1 League
+FC Tokyo,1,0,TOV,J1 League
+FC Tokyo,3,2,URD,J1 League
+FC Tokyo,1,0,VKO,J1 League
+FC Tokyo,2,1,YOK,J1 League
+FC Tokyo,2,3,YFM,J1 League
+Tokyo Verdy,1,0,ANI,J1 League
+Tokyo Verdy,0,0,AFU,J1 League
+Tokyo Verdy,1,0,COS,J1 League
+Tokyo Verdy,4,2,FOK,J1 League
+Tokyo Verdy,0,1,GOS,J1 League
+Tokyo Verdy,0,1,KSA,J1 League
+Tokyo Verdy,0,3,KSR,J1 League
+Tokyo Verdy,1,0,KWF,J1 League
+Tokyo Verdy,1,0,KYS,J1 League
+Tokyo Verdy,0,1,MCZ,J1 League
+Tokyo Verdy,2,1,NGR,J1 League
+Tokyo Verdy,0,3,SHI,J1 League
+Tokyo Verdy,0,2,SHB,J1 League
+Tokyo Verdy,0,1,SSP,J1 League
+Tokyo Verdy,2,2,TOK,J1 League
+Tokyo Verdy,0,0,URD,J1 League
+Tokyo Verdy,0,1,VKO,J1 League
+Tokyo Verdy,2,0,YOK,J1 League
+Tokyo Verdy,1,0,YFM,J1 League
+Urawa Red Diamonds,1,0,ANI,J1 League
+Urawa Red Diamonds,0,0,AFU,J1 League
+Urawa Red Diamonds,0,0,COS,J1 League
+Urawa Red Diamonds,1,0,FOK,J1 League
+Urawa Red Diamonds,0,1,GOS,J1 League
+Urawa Red Diamonds,0,1,KSA,J1 League
+Urawa Red Diamonds,0,2,KSR,J1 League
+Urawa Red Diamonds,4,0,KWF,J1 League
+Urawa Red Diamonds,2,1,KYS,J1 League
+Urawa Red Diamonds,0,0,MCZ,J1 League
+Urawa Red Diamonds,2,1,NGR,J1 League
+Urawa Red Diamonds,1,0,SHI,J1 League
+Urawa Red Diamonds,4,1,SHB,J1 League
+Urawa Red Diamonds,2,1,SSP,J1 League
+Urawa Red Diamonds,3,2,TOK,J1 League
+Urawa Red Diamonds,2,0,TOV,J1 League
+Urawa Red Diamonds,1,0,VKO,J1 League
+Urawa Red Diamonds,2,1,YOK,J1 League
+Urawa Red Diamonds,3,1,YFM,J1 League
+Vissel Kobe,0,1,ANI,J1 League
+Vissel Kobe,0,1,AFU,J1 League
+Vissel Kobe,1,3,COS,J1 League
+Vissel Kobe,2,0,FOK,J1 League
+Vissel Kobe,3,2,GOS,J1 League
+Vissel Kobe,0,0,KSA,J1 League
+Vissel Kobe,0,0,KSR,J1 League
+Vissel Kobe,2,1,KWF,J1 League
+Vissel Kobe,1,1,KYS,J1 League
+Vissel Kobe,1,0,MCZ,J1 League
+Vissel Kobe,2,1,NGR,J1 League
+Vissel Kobe,1,0,SHI,J1 League
+Vissel Kobe,4,0,SHB,J1 League
+Vissel Kobe,2,1,SSP,J1 League
+Vissel Kobe,0,0,TOK,J1 League
+Vissel Kobe,4,0,TOV,J1 League
+Vissel Kobe,0,0,URD,J1 League
+Vissel Kobe,0,1,YOK,J1 League
+Vissel Kobe,1,0,YFM,J1 League
+Yokohama FC,1,0,ANI,J1 League
+Yokohama FC,1,0,AFU,J1 League
+Yokohama FC,2,0,COS,J1 League
+Yokohama FC,1,0,FOK,J1 League
+Yokohama FC,1,1,GOS,J1 League
+Yokohama FC,0,3,KSA,J1 League
+Yokohama FC,1,1,KSR,J1 League
+Yokohama FC,0,1,KWF,J1 League
+Yokohama FC,0,1,KYS,J1 League
+Yokohama FC,0,2,MCZ,J1 League
+Yokohama FC,2,2,NGR,J1 League
+Yokohama FC,0,4,SHI,J1 League
+Yokohama FC,1,0,SHB,J1 League
+Yokohama FC,2,0,SSP,J1 League
+Yokohama FC,0,1,TOK,J1 League
+Yokohama FC,0,0,TOV,J1 League
+Yokohama FC,1,2,URD,J1 League
+Yokohama FC,0,1,VKO,J1 League
+Yokohama FC,0,1,YFM,J1 League
+Yokohama F. Marinos,1,1,ANI,J1 League
+Yokohama F. Marinos,2,0,AFU,J1 League
+Yokohama F. Marinos,3,1,COS,J1 League
+Yokohama F. Marinos,0,1,FOK,J1 League
+Yokohama F. Marinos,2,0,GOS,J1 League
+Yokohama F. Marinos,3,1,KSA,J1 League
+Yokohama F. Marinos,0,2,KSR,J1 League
+Yokohama F. Marinos,0,3,KWF,J1 League
+Yokohama F. Marinos,0,3,KYS,J1 League
+Yokohama F. Marinos,0,0,MCZ,J1 League
+Yokohama F. Marinos,3,0,NGR,J1 League
+Yokohama F. Marinos,3,0,SHI,J1 League
+Yokohama F. Marinos,1,1,SHB,J1 League
+Yokohama F. Marinos,2,3,SSP,J1 League
+Yokohama F. Marinos,0,3,TOK,J1 League
+Yokohama F. Marinos,0,0,TOV,J1 League
+Yokohama F. Marinos,4,0,URD,J1 League
+Yokohama F. Marinos,1,2,VKO,J1 League
+Yokohama F. Marinos,0,0,YOK,J1 League
+FC Anyang,2,2,DGU,K League 1
+FC Anyang,1,1,DHC,K League 1
+FC Anyang,2,0,GWN,K League 1
+FC Anyang,1,3,GCS,K League 1
+FC Anyang,1,2,GJU,K League 1
+FC Anyang,2,1,JSK,K League 1
+FC Anyang,0,1,JHM,K League 1
+FC Anyang,0,2,PHS,K League 1
+FC Anyang,1,1,SEL,K League 1
+FC Anyang,3,1,SWN,K League 1
+FC Anyang,0,1,USH,K League 1
+Daegu FC,0,1,AYG,K League 1
+Daegu FC,1,2,DHC,K League 1
+Daegu FC,2,1,GWN,K League 1
+Daegu FC,2,3,GCS,K League 1
+Daegu FC,1,1,GJU,K League 1
+Daegu FC,3,1,JSK,K League 1
+Daegu FC,0,4,JHM,K League 1
+Daegu FC,1,1,PHS,K League 1
+Daegu FC,0,1,SEL,K League 1
+Daegu FC,3,1,SWN,K League 1
+Daegu FC,0,1,USH,K League 1
+Daejeon Hana Citizen,2,1,AYG,K League 1
+Daejeon Hana Citizen,2,1,DGU,K League 1
+Daejeon Hana Citizen,1,0,GWN,K League 1
+Daejeon Hana Citizen,0,0,GCS,K League 1
+Daejeon Hana Citizen,1,1,GJU,K League 1
+Daejeon Hana Citizen,1,1,JSK,K League 1
+Daejeon Hana Citizen,0,2,JHM,K League 1
+Daejeon Hana Citizen,1,3,PHS,K League 1
+Daejeon Hana Citizen,0,0,SEL,K League 1
+Daejeon Hana Citizen,1,0,SWN,K League 1
+Daejeon Hana Citizen,0,2,USH,K League 1
+Gangwon FC,1,3,AYG,K League 1
+Gangwon FC,3,0,DGU,K League 1
+Gangwon FC,2,2,DHC,K League 1
+Gangwon FC,0,4,GCS,K League 1
+Gangwon FC,1,0,GJU,K League 1
+Gangwon FC,0,0,JSK,K League 1
+Gangwon FC,0,3,JHM,K League 1
+Gangwon FC,2,1,PHS,K League 1
+Gangwon FC,0,1,SEL,K League 1
+Gangwon FC,0,0,SWN,K League 1
+Gangwon FC,1,1,USH,K League 1
+Gimcheon Sangmu,1,0,AYG,K League 1
+Gimcheon Sangmu,2,0,DGU,K League 1
+Gimcheon Sangmu,0,2,DHC,K League 1
+Gimcheon Sangmu,1,0,GWN,K League 1
+Gimcheon Sangmu,0,0,GJU,K League 1
+Gimcheon Sangmu,1,1,JSK,K League 1
+Gimcheon Sangmu,1,2,JHM,K League 1
+Gimcheon Sangmu,1,0,PHS,K League 1
+Gimcheon Sangmu,0,1,SEL,K League 1
+Gimcheon Sangmu,1,1,SWN,K League 1
+Gimcheon Sangmu,2,0,USH,K League 1
+Gwangju FC,2,1,AYG,K League 1
+Gwangju FC,2,1,DGU,K League 1
+Gwangju FC,2,2,DHC,K League 1
+Gwangju FC,0,1,GWN,K League 1
+Gwangju FC,1,0,GCS,K League 1
+Gwangju FC,1,0,JSK,K League 1
+Gwangju FC,0,1,JHM,K League 1
+Gwangju FC,2,3,PHS,K League 1
+Gwangju FC,1,3,SEL,K League 1
+Gwangju FC,0,0,SWN,K League 1
+Gwangju FC,1,1,USH,K League 1
+Jeju SK,2,0,AYG,K League 1
+Jeju SK,2,1,DGU,K League 1
+Jeju SK,1,3,DHC,K League 1
+Jeju SK,0,3,GWN,K League 1
+Jeju SK,2,3,GCS,K League 1
+Jeju SK,0,1,GJU,K League 1
+Jeju SK,0,0,JHM,K League 1
+Jeju SK,2,0,PHS,K League 1
+Jeju SK,2,0,SEL,K League 1
+Jeju SK,1,0,SWN,K League 1
+Jeju SK,1,2,USH,K League 1
+Jeonbuk Hyundai Motors,2,0,AYG,K League 1
+Jeonbuk Hyundai Motors,3,1,DGU,K League 1
+Jeonbuk Hyundai Motors,1,1,DHC,K League 1
+Jeonbuk Hyundai Motors,0,1,GWN,K League 1
+Jeonbuk Hyundai Motors,2,1,GCS,K League 1
+Jeonbuk Hyundai Motors,2,2,GJU,K League 1
+Jeonbuk Hyundai Motors,1,1,JSK,K League 1
+Jeonbuk Hyundai Motors,2,2,PHS,K League 1
+Jeonbuk Hyundai Motors,1,1,SEL,K League 1
+Jeonbuk Hyundai Motors,3,2,SWN,K League 1
+Jeonbuk Hyundai Motors,3,1,USH,K League 1
+Pohang Steelers,2,1,AYG,K League 1
+Pohang Steelers,0,0,DGU,K League 1
+Pohang Steelers,0,3,DHC,K League 1
+Pohang Steelers,2,1,GWN,K League 1
+Pohang Steelers,1,2,GCS,K League 1
+Pohang Steelers,0,1,GJU,K League 1
+Pohang Steelers,2,1,JSK,K League 1
+Pohang Steelers,2,3,JHM,K League 1
+Pohang Steelers,1,0,SEL,K League 1
+Pohang Steelers,2,0,SWN,K League 1
+Pohang Steelers,1,0,USH,K League 1
+FC Seoul,2,1,AYG,K League 1
+FC Seoul,3,2,DGU,K League 1
+FC Seoul,2,2,DHC,K League 1
+FC Seoul,1,1,GWN,K League 1
+FC Seoul,0,0,GCS,K League 1
+FC Seoul,1,2,GJU,K League 1
+FC Seoul,1,3,JSK,K League 1
+FC Seoul,0,1,JHM,K League 1
+FC Seoul,4,1,PHS,K League 1
+FC Seoul,1,1,SWN,K League 1
+FC Seoul,1,0,USH,K League 1
+Suwon FC,1,2,AYG,K League 1
+Suwon FC,2,1,DGU,K League 1
+Suwon FC,3,0,DHC,K League 1
+Suwon FC,1,2,GWN,K League 1
+Suwon FC,3,2,GCS,K League 1
+Suwon FC,2,1,GJU,K League 1
+Suwon FC,0,1,JSK,K League 1
+Suwon FC,1,2,JHM,K League 1
+Suwon FC,1,1,PHS,K League 1
+Suwon FC,0,0,SEL,K League 1
+Suwon FC,1,1,USH,K League 1
+Ulsan HD,0,1,AYG,K League 1
+Ulsan HD,2,2,DGU,K League 1
+Ulsan HD,2,3,DHC,K League 1
+Ulsan HD,1,2,GWN,K League 1
+Ulsan HD,3,2,GCS,K League 1
+Ulsan HD,3,0,GJU,K League 1
+Ulsan HD,2,0,JSK,K League 1
+Ulsan HD,1,0,JHM,K League 1
+Ulsan HD,1,1,PHS,K League 1
+Ulsan HD,0,0,SEL,K League 1
+Ulsan HD,2,3,SWN,K League 1
+Al Ahly,5,2,CER,Egyptian Premier League
+Al Ahly,1,0,GMH,Egyptian Premier League
+Al Ahly,2,0,GOU,Egyptian Premier League
+Al Ahly,1,1,ITH,Egyptian Premier League
+Al Ahly,2,1,PET,Egyptian Premier League
+Al Ahly,2,2,PYR,Egyptian Premier League
+Al Ahly,2,0,SMO,Egyptian Premier League
+Al Ahly,2,0,TGS,Egyptian Premier League
+Al Ahly,1,1,ZAM,Egyptian Premier League
+Ceramica Cleopatra,2,2,ENP,Egyptian Premier League
+Ceramica Cleopatra,1,0,ISM,Egyptian Premier League
+Ceramica Cleopatra,1,1,ITH,Egyptian Premier League
+Ceramica Cleopatra,1,1,MAS,Egyptian Premier League
+Ceramica Cleopatra,4,1,MOD,Egyptian Premier League
+Ceramica Cleopatra,4,1,PET,Egyptian Premier League
+Ceramica Cleopatra,1,2,PHA,Egyptian Premier League
+Ceramica Cleopatra,0,1,SMO,Egyptian Premier League
+ENPPI,0,0,AHL,Egyptian Premier League
+ENPPI,1,0,ISM,Egyptian Premier League
+ENPPI,1,1,ITH,Egyptian Premier League
+ENPPI,0,1,NBE,Egyptian Premier League
+ENPPI,1,2,PYR,Egyptian Premier League
+ENPPI,1,0,SMO,Egyptian Premier League
+ENPPI,0,1,TGS,Egyptian Premier League
+ENPPI,0,3,ZAM,Egyptian Premier League
+Ghazl El Mahalla,0,1,CER,Egyptian Premier League
+Ghazl El Mahalla,3,0,ENP,Egyptian Premier League
+Ghazl El Mahalla,0,1,HRS,Egyptian Premier League
+Ghazl El Mahalla,0,0,ITH,Egyptian Premier League
+Ghazl El Mahalla,1,0,MAS,Egyptian Premier League
+Ghazl El Mahalla,2,1,MOD,Egyptian Premier League
+Ghazl El Mahalla,0,1,NBE,Egyptian Premier League
+Ghazl El Mahalla,2,3,TGS,Egyptian Premier League
+Ghazl El Mahalla,0,4,ZAM,Egyptian Premier League
+El Gouna,2,0,CER,Egyptian Premier League
+El Gouna,1,0,ENP,Egyptian Premier League
+El Gouna,0,1,GMH,Egyptian Premier League
+El Gouna,0,1,HRS,Egyptian Premier League
+El Gouna,2,0,ISM,Egyptian Premier League
+El Gouna,1,2,NBE,Egyptian Premier League
+El Gouna,0,1,PYR,Egyptian Premier League
+El Gouna,0,0,ZED,Egyptian Premier League
+Haras El Hodoud,0,1,AHL,Egyptian Premier League
+Haras El Hodoud,0,0,CER,Egyptian Premier League
+Haras El Hodoud,1,0,ENP,Egyptian Premier League
+Haras El Hodoud,0,0,MAS,Egyptian Premier League
+Haras El Hodoud,1,0,MOD,Egyptian Premier League
+Haras El Hodoud,2,0,PHA,Egyptian Premier League
+Haras El Hodoud,1,3,SMO,Egyptian Premier League
+Haras El Hodoud,3,0,TGS,Egyptian Premier League
+Ismaily,0,4,AHL,Egyptian Premier League
+Ismaily,0,0,GMH,Egyptian Premier League
+Ismaily,2,2,HRS,Egyptian Premier League
+Ismaily,1,0,PET,Egyptian Premier League
+Ismaily,0,2,PHA,Egyptian Premier League
+Ismaily,1,1,PYR,Egyptian Premier League
+Ismaily,1,0,SMO,Egyptian Premier League
+Ismaily,1,2,TGS,Egyptian Premier League
+Al Ittihad,1,0,GOU,Egyptian Premier League
+Al Ittihad,1,0,HRS,Egyptian Premier League
+Al Ittihad,1,0,ISM,Egyptian Premier League
+Al Ittihad,1,2,MAS,Egyptian Premier League
+Al Ittihad,0,0,MOD,Egyptian Premier League
+Al Ittihad,1,3,PYR,Egyptian Premier League
+Al Ittihad,0,1,SMO,Egyptian Premier League
+Al Ittihad,0,1,TGS,Egyptian Premier League
+Al Ittihad,0,1,ZED,Egyptian Premier League
+Al Masry,0,2,AHL,Egyptian Premier League
+Al Masry,2,1,ENP,Egyptian Premier League
+Al Masry,0,0,GOU,Egyptian Premier League
+Al Masry,0,0,ISM,Egyptian Premier League
+Al Masry,4,2,MOD,Egyptian Premier League
+Al Masry,0,0,NBE,Egyptian Premier League
+Al Masry,1,0,PHA,Egyptian Premier League
+Al Masry,1,0,PYR,Egyptian Premier League
+Modern Sport,1,3,AHL,Egyptian Premier League
+Modern Sport,0,0,ENP,Egyptian Premier League
+Modern Sport,2,3,GOU,Egyptian Premier League
+Modern Sport,0,3,ISM,Egyptian Premier League
+Modern Sport,0,1,NBE,Egyptian Premier League
+Modern Sport,0,1,PYR,Egyptian Premier League
+Modern Sport,0,0,TGS,Egyptian Premier League
+Modern Sport,1,0,ZAM,Egyptian Premier League
+Modern Sport,0,0,ZED,Egyptian Premier League
+National Bank of Egypt,0,0,AHL,Egyptian Premier League
+National Bank of Egypt,1,2,CER,Egyptian Premier League
+National Bank of Egypt,2,1,HRS,Egyptian Premier League
+National Bank of Egypt,1,0,ISM,Egyptian Premier League
+National Bank of Egypt,3,2,ITH,Egyptian Premier League
+National Bank of Egypt,0,2,PET,Egyptian Premier League
+National Bank of Egypt,0,0,PHA,Egyptian Premier League
+National Bank of Egypt,1,1,ZED,Egyptian Premier League
+Petrojet,0,0,ENP,Egyptian Premier League
+Petrojet,2,1,GMH,Egyptian Premier League
+Petrojet,1,0,GOU,Egyptian Premier League
+Petrojet,2,2,HRS,Egyptian Premier League
+Petrojet,0,0,ITH,Egyptian Premier League
+Petrojet,2,1,MAS,Egyptian Premier League
+Petrojet,1,1,MOD,Egyptian Premier League
+Petrojet,1,2,PHA,Egyptian Premier League
+Petrojet,0,1,SMO,Egyptian Premier League
+Pharco,1,1,AHL,Egyptian Premier League
+Pharco,4,3,ENP,Egyptian Premier League
+Pharco,3,2,GMH,Egyptian Premier League
+Pharco,0,0,GOU,Egyptian Premier League
+Pharco,0,1,ITH,Egyptian Premier League
+Pharco,0,0,MOD,Egyptian Premier League
+Pharco,2,1,SMO,Egyptian Premier League
+Pharco,0,1,ZAM,Egyptian Premier League
+Pharco,1,2,ZED,Egyptian Premier League
+Pyramids,2,1,CER,Egyptian Premier League
+Pyramids,3,0,GMH,Egyptian Premier League
+Pyramids,3,0,HRS,Egyptian Premier League
+Pyramids,3,1,NBE,Egyptian Premier League
+Pyramids,1,1,PET,Egyptian Premier League
+Pyramids,3,0,PHA,Egyptian Premier League
+Pyramids,2,1,TGS,Egyptian Premier League
+Pyramids,3,0,ZAM,Egyptian Premier League
+Smouha,2,4,GMH,Egyptian Premier League
+Smouha,0,0,GOU,Egyptian Premier League
+Smouha,0,3,MAS,Egyptian Premier League
+Smouha,1,0,MOD,Egyptian Premier League
+Smouha,1,4,NBE,Egyptian Premier League
+Smouha,0,1,PYR,Egyptian Premier League
+Smouha,0,2,ZAM,Egyptian Premier League
+Smouha,2,1,ZED,Egyptian Premier League
+Tala'ea El Gaish,0,1,CER,Egyptian Premier League
+Tala'ea El Gaish,0,0,GOU,Egyptian Premier League
+Tala'ea El Gaish,0,2,MAS,Egyptian Premier League
+Tala'ea El Gaish,2,2,NBE,Egyptian Premier League
+Tala'ea El Gaish,0,1,PET,Egyptian Premier League
+Tala'ea El Gaish,0,0,PHA,Egyptian Premier League
+Tala'ea El Gaish,0,0,SMO,Egyptian Premier League
+Tala'ea El Gaish,2,2,ZAM,Egyptian Premier League
+Tala'ea El Gaish,1,0,ZED,Egyptian Premier League
+Zamalek,1,1,CER,Egyptian Premier League
+Zamalek,4,1,GOU,Egyptian Premier League
+Zamalek,3,2,HRS,Egyptian Premier League
+Zamalek,2,0,ISM,Egyptian Premier League
+Zamalek,2,0,ITH,Egyptian Premier League
+Zamalek,0,1,MAS,Egyptian Premier League
+Zamalek,3,2,NBE,Egyptian Premier League
+Zamalek,1,1,PET,Egyptian Premier League
+Zamalek,1,1,ZED,Egyptian Premier League
+ZED,0,1,AHL,Egyptian Premier League
+ZED,1,1,CER,Egyptian Premier League
+ZED,0,0,ENP,Egyptian Premier League
+ZED,2,0,GMH,Egyptian Premier League
+ZED,2,0,HRS,Egyptian Premier League
+ZED,2,2,ISM,Egyptian Premier League
+ZED,1,1,MAS,Egyptian Premier League
+ZED,1,1,PET,Egyptian Premier League
+ZED,0,1,PYR,Egyptian Premier League
+Adelaide United,2,2,AKL,A-League
+Adelaide United,1,1,BRI,A-League
+Adelaide United,1,1,CCM,A-League
+Adelaide United,4,5,MAC,A-League
+Adelaide United,1,0,MCY,A-League
+Adelaide United,3,2,MVC,A-League
+Adelaide United,1,2,NEW,A-League
+Adelaide United,2,2,PER,A-League
+Adelaide United,3,3,SYD,A-League
+Adelaide United,3,2,WEL,A-League
+Adelaide United,2,3,WSW,A-League
+Adelaide United,2,1,WUN,A-League
+Adelaide United,2,3,SYD,A-League
+Auckland FC,4,4,ADL,A-League
+Auckland FC,2,0,BRI,A-League
+Auckland FC,2,2,CCM,A-League
+Auckland FC,2,1,MAC,A-League
+Auckland FC,3,0,MCY,A-League
+Auckland FC,0,0,MVC,A-League
+Auckland FC,2,0,NEW,A-League
+Auckland FC,1,0,PER,A-League
+Auckland FC,1,0,SYD,A-League
+Auckland FC,2,0,WEL,A-League
+Auckland FC,1,1,WSW,A-League
+Auckland FC,0,4,WUN,A-League
+Auckland FC,6,1,WEL,A-League
+Brisbane Roar,2,3,ADL,A-League
+Brisbane Roar,0,2,AKL,A-League
+Brisbane Roar,1,3,CCM,A-League
+Brisbane Roar,1,5,MAC,A-League
+Brisbane Roar,1,4,MCY,A-League
+Brisbane Roar,1,1,MVC,A-League
+Brisbane Roar,0,1,NEW,A-League
+Brisbane Roar,0,1,PER,A-League
+Brisbane Roar,2,3,SYD,A-League
+Brisbane Roar,1,0,WEL,A-League
+Brisbane Roar,0,1,WSW,A-League
+Brisbane Roar,2,1,WUN,A-League
+Brisbane Roar,1,1,ADL,A-League
+Central Coast Mariners,0,4,ADL,A-League
+Central Coast Mariners,1,4,AKL,A-League
+Central Coast Mariners,1,2,BRI,A-League
+Central Coast Mariners,2,2,MAC,A-League
+Central Coast Mariners,1,1,MCY,A-League
+Central Coast Mariners,0,0,MVC,A-League
+Central Coast Mariners,2,2,NEW,A-League
+Central Coast Mariners,0,0,PER,A-League
+Central Coast Mariners,2,1,SYD,A-League
+Central Coast Mariners,0,3,WEL,A-League
+Central Coast Mariners,0,4,WSW,A-League
+Central Coast Mariners,1,3,WUN,A-League
+Central Coast Mariners,3,1,PER,A-League
+Macarthur FC,1,2,ADL,A-League
+Macarthur FC,0,1,AKL,A-League
+Macarthur FC,4,4,BRI,A-League
+Macarthur FC,1,1,CCM,A-League
+Macarthur FC,1,0,MCY,A-League
+Macarthur FC,1,2,MVC,A-League
+Macarthur FC,1,2,NEW,A-League
+Macarthur FC,6,1,PER,A-League
+Macarthur FC,0,2,SYD,A-League
+Macarthur FC,1,2,WEL,A-League
+Macarthur FC,1,3,WSW,A-League
+Macarthur FC,2,2,WUN,A-League
+Macarthur FC,3,3,NEW,A-League
+Melbourne City,0,0,ADL,A-League
+Melbourne City,2,2,AKL,A-League
+Melbourne City,1,0,BRI,A-League
+Melbourne City,1,0,CCM,A-League
+Melbourne City,2,0,MAC,A-League
+Melbourne City,1,3,MVC,A-League
+Melbourne City,0,1,NEW,A-League
+Melbourne City,1,0,PER,A-League
+Melbourne City,5,1,SYD,A-League
+Melbourne City,2,0,WEL,A-League
+Melbourne City,0,2,WSW,A-League
+Melbourne City,2,0,WUN,A-League
+Melbourne City,3,2,BRI,A-League
+Melbourne Victory,5,3,ADL,A-League
+Melbourne Victory,0,2,AKL,A-League
+Melbourne Victory,2,0,BRI,A-League
+Melbourne Victory,3,0,CCM,A-League
+Melbourne Victory,2,1,MAC,A-League
+Melbourne Victory,1,1,MCY,A-League
+Melbourne Victory,1,1,NEW,A-League
+Melbourne Victory,2,0,PER,A-League
+Melbourne Victory,2,0,SYD,A-League
+Melbourne Victory,1,0,WEL,A-League
+Melbourne Victory,2,2,WSW,A-League
+Melbourne Victory,3,4,WUN,A-League
+Melbourne Victory,2,2,MCY,A-League
+Newcastle Jets,0,1,ADL,A-League
+Newcastle Jets,1,1,AKL,A-League
+Newcastle Jets,3,1,BRI,A-League
+Newcastle Jets,1,2,CCM,A-League
+Newcastle Jets,1,3,MAC,A-League
+Newcastle Jets,0,1,MCY,A-League
+Newcastle Jets,3,0,MVC,A-League
+Newcastle Jets,2,2,PER,A-League
+Newcastle Jets,2,2,SYD,A-League
+Newcastle Jets,1,2,WEL,A-League
+Newcastle Jets,0,1,WSW,A-League
+Newcastle Jets,2,6,WUN,A-League
+Newcastle Jets,6,0,CCM,A-League
+Perth Glory,4,1,ADL,A-League
+Perth Glory,1,0,AKL,A-League
+Perth Glory,1,3,BRI,A-League
+Perth Glory,1,1,CCM,A-League
+Perth Glory,0,3,MAC,A-League
+Perth Glory,0,5,MCY,A-League
+Perth Glory,0,2,MVC,A-League
+Perth Glory,0,4,NEW,A-League
+Perth Glory,0,0,SYD,A-League
+Perth Glory,0,2,WEL,A-League
+Perth Glory,1,2,WSW,A-League
+Perth Glory,1,3,WUN,A-League
+Perth Glory,2,3,WUN,A-League
+Sydney FC,4,1,ADL,A-League
+Sydney FC,2,2,AKL,A-League
+Sydney FC,3,4,BRI,A-League
+Sydney FC,4,1,CCM,A-League
+Sydney FC,1,2,MAC,A-League
+Sydney FC,2,3,MCY,A-League
+Sydney FC,3,0,MVC,A-League
+Sydney FC,3,2,NEW,A-League
+Sydney FC,3,0,PER,A-League
+Sydney FC,1,1,WEL,A-League
+Sydney FC,4,2,WSW,A-League
+Sydney FC,3,4,WUN,A-League
+Sydney FC,3,3,WSW,A-League
+Wellington Phoenix,1,2,ADL,A-League
+Wellington Phoenix,0,2,AKL,A-League
+Wellington Phoenix,1,1,BRI,A-League
+Wellington Phoenix,0,0,CCM,A-League
+Wellington Phoenix,1,2,MAC,A-League
+Wellington Phoenix,0,1,MCY,A-League
+Wellington Phoenix,1,0,MVC,A-League
+Wellington Phoenix,2,1,NEW,A-League
+Wellington Phoenix,0,2,PER,A-League
+Wellington Phoenix,0,0,SYD,A-League
+Wellington Phoenix,2,2,WSW,A-League
+Wellington Phoenix,1,1,WUN,A-League
+Wellington Phoenix,2,3,MVC,A-League
+Western Sydney Wanderers,3,4,ADL,A-League
+Western Sydney Wanderers,0,1,AKL,A-League
+Western Sydney Wanderers,2,2,BRI,A-League
+Western Sydney Wanderers,1,3,CCM,A-League
+Western Sydney Wanderers,2,3,MAC,A-League
+Western Sydney Wanderers,2,2,MCY,A-League
+Western Sydney Wanderers,4,2,MVC,A-League
+Western Sydney Wanderers,4,1,NEW,A-League
+Western Sydney Wanderers,4,1,PER,A-League
+Western Sydney Wanderers,1,2,SYD,A-League
+Western Sydney Wanderers,4,1,WEL,A-League
+Western Sydney Wanderers,2,0,WUN,A-League
+Western Sydney Wanderers,2,1,MAC,A-League
+Western United,3,0,ADL,A-League
+Western United,0,2,AKL,A-League
+Western United,1,0,BRI,A-League
+Western United,2,2,CCM,A-League
+Western United,0,0,MAC,A-League
+Western United,0,1,MCY,A-League
+Western United,1,3,MVC,A-League
+Western United,3,1,NEW,A-League
+Western United,3,1,PER,A-League
+Western United,1,0,SYD,A-League
+Western United,4,1,WEL,A-League
+Western United,1,1,WSW,A-League
+Western United,4,2,AKL,A-League
+Genk,3,2,Club Brugge,Belgian Pro League
+Genk,2,1,Union Sg,Belgian Pro League
+Genk,2,0,Anderlecht,Belgian Pro League
+Genk,2,0,Antwerp,Belgian Pro League
+Genk,0,0,Gent,Belgian Pro League
+Genk,0,0,Standard Liège,Belgian Pro League
+Genk,2,1,Mechelen,Belgian Pro League
+Genk,1,0,Westerlo,Belgian Pro League
+Genk,3,0,Charleroi,Belgian Pro League
+Genk,2,0,Oh Leuven,Belgian Pro League
+Genk,4,0,Dender Eh,Belgian Pro League
+Genk,2,1,Cercle Brugge,Belgian Pro League
+Genk,3,2,Sint-Truiden,Belgian Pro League
+Genk,3,2,Kortrijk,Belgian Pro League
+Genk,1,0,Beerschot,Belgian Pro League
+Club Brugge,2,0,Genk,Belgian Pro League
+Club Brugge,1,1,Union Sg,Belgian Pro League
+Club Brugge,2,1,Anderlecht,Belgian Pro League
+Club Brugge,1,0,Antwerp,Belgian Pro League
+Club Brugge,2,4,Gent,Belgian Pro League
+Club Brugge,1,2,Standard Liège,Belgian Pro League
+Club Brugge,1,1,Mechelen,Belgian Pro League
+Club Brugge,4,3,Westerlo,Belgian Pro League
+Club Brugge,4,2,Charleroi,Belgian Pro League
+Club Brugge,1,0,Oh Leuven,Belgian Pro League
+Club Brugge,4,1,Dender Eh,Belgian Pro League
+Club Brugge,3,0,Cercle Brugge,Belgian Pro League
+Club Brugge,7,0,Sint-Truiden,Belgian Pro League
+Club Brugge,1,1,Kortrijk,Belgian Pro League
+Club Brugge,4,2,Beerschot,Belgian Pro League
+Union Sg,4,0,Genk,Belgian Pro League
+Union Sg,2,2,Club Brugge,Belgian Pro League
+Union Sg,0,0,Anderlecht,Belgian Pro League
+Union Sg,2,1,Antwerp,Belgian Pro League
+Union Sg,0,0,Gent,Belgian Pro League
+Union Sg,3,0,Standard Liège,Belgian Pro League
+Union Sg,0,1,Mechelen,Belgian Pro League
+Union Sg,3,1,Westerlo,Belgian Pro League
+Union Sg,1,0,Charleroi,Belgian Pro League
+Union Sg,1,0,Oh Leuven,Belgian Pro League
+Union Sg,4,1,Dender Eh,Belgian Pro League
+Union Sg,1,3,Cercle Brugge,Belgian Pro League
+Union Sg,2,1,Sint-Truiden,Belgian Pro League
+Union Sg,3,0,Kortrijk,Belgian Pro League
+Union Sg,3,1,Beerschot,Belgian Pro League
+Anderlecht,0,2,Genk,Belgian Pro League
+Anderlecht,0,3,Club Brugge,Belgian Pro League
+Anderlecht,0,2,Union Sg,Belgian Pro League
+Anderlecht,2,0,Antwerp,Belgian Pro League
+Anderlecht,6,0,Gent,Belgian Pro League
+Anderlecht,3,0,Standard Liège,Belgian Pro League
+Anderlecht,4,1,Mechelen,Belgian Pro League
+Anderlecht,2,2,Westerlo,Belgian Pro League
+Anderlecht,0,0,Charleroi,Belgian Pro League
+Anderlecht,1,1,Oh Leuven,Belgian Pro League
+Anderlecht,2,3,Dender Eh,Belgian Pro League
+Anderlecht,3,0,Cercle Brugge,Belgian Pro League
+Anderlecht,1,0,Sint-Truiden,Belgian Pro League
+Anderlecht,4,0,Kortrijk,Belgian Pro League
+Anderlecht,2,1,Beerschot,Belgian Pro League
+Antwerp,2,2,Genk,Belgian Pro League
+Antwerp,2,1,Club Brugge,Belgian Pro League
+Antwerp,2,0,Union Sg,Belgian Pro League
+Antwerp,1,2,Anderlecht,Belgian Pro League
+Antwerp,0,1,Gent,Belgian Pro League
+Antwerp,3,0,Standard Liège,Belgian Pro League
+Antwerp,0,1,Mechelen,Belgian Pro League
+Antwerp,3,2,Westerlo,Belgian Pro League
+Antwerp,1,3,Charleroi,Belgian Pro League
+Antwerp,2,2,Oh Leuven,Belgian Pro League
+Antwerp,1,1,Dender Eh,Belgian Pro League
+Antwerp,3,0,Cercle Brugge,Belgian Pro League
+Antwerp,6,1,Sint-Truiden,Belgian Pro League
+Antwerp,2,1,Kortrijk,Belgian Pro League
+Antwerp,5,0,Beerschot,Belgian Pro League
+Gent,0,2,Genk,Belgian Pro League
+Gent,1,1,Club Brugge,Belgian Pro League
+Gent,1,3,Union Sg,Belgian Pro League
+Gent,1,0,Anderlecht,Belgian Pro League
+Gent,1,1,Antwerp,Belgian Pro League
+Gent,5,0,Standard Liège,Belgian Pro League
+Gent,2,0,Mechelen,Belgian Pro League
+Gent,4,1,Westerlo,Belgian Pro League
+Gent,1,1,Charleroi,Belgian Pro League
+Gent,3,0,Oh Leuven,Belgian Pro League
+Gent,1,2,Dender Eh,Belgian Pro League
+Gent,1,1,Cercle Brugge,Belgian Pro League
+Gent,2,0,Sint-Truiden,Belgian Pro League
+Gent,1,2,Kortrijk,Belgian Pro League
+Gent,3,2,Beerschot,Belgian Pro League
+Standard Liège,1,2,Genk,Belgian Pro League
+Standard Liège,1,0,Club Brugge,Belgian Pro League
+Standard Liège,0,0,Union Sg,Belgian Pro League
+Standard Liège,0,2,Anderlecht,Belgian Pro League
+Standard Liège,0,0,Antwerp,Belgian Pro League
+Standard Liège,0,1,Gent,Belgian Pro League
+Standard Liège,0,0,Mechelen,Belgian Pro League
+Standard Liège,1,2,Westerlo,Belgian Pro League
+Standard Liège,2,1,Charleroi,Belgian Pro League
+Standard Liège,1,1,Oh Leuven,Belgian Pro League
+Standard Liège,1,0,Dender Eh,Belgian Pro League
+Standard Liège,1,0,Cercle Brugge,Belgian Pro League
+Standard Liège,2,1,Sint-Truiden,Belgian Pro League
+Standard Liège,1,0,Kortrijk,Belgian Pro League
+Standard Liège,1,0,Beerschot,Belgian Pro League
+Mechelen,1,2,Genk,Belgian Pro League
+Mechelen,1,2,Club Brugge,Belgian Pro League
+Mechelen,1,1,Union Sg,Belgian Pro League
+Mechelen,1,3,Anderlecht,Belgian Pro League
+Mechelen,1,1,Antwerp,Belgian Pro League
+Mechelen,3,3,Gent,Belgian Pro League
+Mechelen,0,0,Standard Liège,Belgian Pro League
+Mechelen,2,4,Westerlo,Belgian Pro League
+Mechelen,5,2,Charleroi,Belgian Pro League
+Mechelen,5,0,Oh Leuven,Belgian Pro League
+Mechelen,2,1,Dender Eh,Belgian Pro League
+Mechelen,2,0,Cercle Brugge,Belgian Pro League
+Mechelen,1,1,Sint-Truiden,Belgian Pro League
+Mechelen,3,0,Kortrijk,Belgian Pro League
+Mechelen,3,0,Beerschot,Belgian Pro League
+Westerlo,1,2,Genk,Belgian Pro League
+Westerlo,1,2,Club Brugge,Belgian Pro League
+Westerlo,4,3,Union Sg,Belgian Pro League
+Westerlo,2,0,Anderlecht,Belgian Pro League
+Westerlo,1,2,Antwerp,Belgian Pro League
+Westerlo,2,2,Gent,Belgian Pro League
+Westerlo,4,2,Standard Liège,Belgian Pro League
+Westerlo,1,1,Mechelen,Belgian Pro League
+Westerlo,1,3,Charleroi,Belgian Pro League
+Westerlo,1,1,Oh Leuven,Belgian Pro League
+Westerlo,2,0,Dender Eh,Belgian Pro League
+Westerlo,3,0,Cercle Brugge,Belgian Pro League
+Westerlo,1,2,Sint-Truiden,Belgian Pro League
+Westerlo,4,0,Kortrijk,Belgian Pro League
+Westerlo,2,2,Beerschot,Belgian Pro League
+Charleroi,1,1,Genk,Belgian Pro League
+Charleroi,1,1,Club Brugge,Belgian Pro League
+Charleroi,1,2,Union Sg,Belgian Pro League
+Charleroi,0,1,Anderlecht,Belgian Pro League
+Charleroi,0,1,Antwerp,Belgian Pro League
+Charleroi,1,0,Gent,Belgian Pro League
+Charleroi,1,1,Standard Liège,Belgian Pro League
+Charleroi,0,1,Mechelen,Belgian Pro League
+Charleroi,1,0,Westerlo,Belgian Pro League
+Charleroi,0,2,Oh Leuven,Belgian Pro League
+Charleroi,5,0,Dender Eh,Belgian Pro League
+Charleroi,1,1,Cercle Brugge,Belgian Pro League
+Charleroi,2,1,Sint-Truiden,Belgian Pro League
+Charleroi,1,0,Kortrijk,Belgian Pro League
+Charleroi,3,0,Beerschot,Belgian Pro League
+Oh Leuven,3,1,Genk,Belgian Pro League
+Oh Leuven,0,1,Club Brugge,Belgian Pro League
+Oh Leuven,1,1,Union Sg,Belgian Pro League
+Oh Leuven,0,0,Anderlecht,Belgian Pro League
+Oh Leuven,1,1,Antwerp,Belgian Pro League
+Oh Leuven,0,0,Gent,Belgian Pro League
+Oh Leuven,2,0,Standard Liège,Belgian Pro League
+Oh Leuven,1,0,Mechelen,Belgian Pro League
+Oh Leuven,0,0,Westerlo,Belgian Pro League
+Oh Leuven,1,0,Charleroi,Belgian Pro League
+Oh Leuven,3,2,Dender Eh,Belgian Pro League
+Oh Leuven,1,1,Cercle Brugge,Belgian Pro League
+Oh Leuven,3,2,Sint-Truiden,Belgian Pro League
+Oh Leuven,1,1,Kortrijk,Belgian Pro League
+Oh Leuven,2,0,Beerschot,Belgian Pro League
+Dender Eh,0,1,Genk,Belgian Pro League
+Dender Eh,1,2,Club Brugge,Belgian Pro League
+Dender Eh,0,0,Union Sg,Belgian Pro League
+Dender Eh,1,1,Anderlecht,Belgian Pro League
+Dender Eh,1,3,Antwerp,Belgian Pro League
+Dender Eh,0,0,Gent,Belgian Pro League
+Dender Eh,0,2,Standard Liège,Belgian Pro League
+Dender Eh,2,5,Mechelen,Belgian Pro League
+Dender Eh,1,0,Westerlo,Belgian Pro League
+Dender Eh,1,0,Charleroi,Belgian Pro League
+Dender Eh,1,1,Oh Leuven,Belgian Pro League
+Dender Eh,0,1,Cercle Brugge,Belgian Pro League
+Dender Eh,2,1,Sint-Truiden,Belgian Pro League
+Dender Eh,4,1,Kortrijk,Belgian Pro League
+Dender Eh,0,0,Beerschot,Belgian Pro League
+Cercle Brugge,2,3,Genk,Belgian Pro League
+Cercle Brugge,1,3,Club Brugge,Belgian Pro League
+Cercle Brugge,0,0,Union Sg,Belgian Pro League
+Cercle Brugge,0,5,Anderlecht,Belgian Pro League
+Cercle Brugge,0,0,Antwerp,Belgian Pro League
+Cercle Brugge,2,1,Gent,Belgian Pro League
+Cercle Brugge,1,1,Standard Liège,Belgian Pro League
+Cercle Brugge,1,0,Mechelen,Belgian Pro League
+Cercle Brugge,1,1,Westerlo,Belgian Pro League
+Cercle Brugge,2,0,Charleroi,Belgian Pro League
+Cercle Brugge,1,0,Oh Leuven,Belgian Pro League
+Cercle Brugge,0,0,Dender Eh,Belgian Pro League
+Cercle Brugge,1,1,Sint-Truiden,Belgian Pro League
+Cercle Brugge,1,2,Kortrijk,Belgian Pro League
+Cercle Brugge,4,1,Beerschot,Belgian Pro League
+Sint-Truiden,2,2,Genk,Belgian Pro League
+Sint-Truiden,2,2,Club Brugge,Belgian Pro League
+Sint-Truiden,0,0,Union Sg,Belgian Pro League
+Sint-Truiden,0,2,Anderlecht,Belgian Pro League
+Sint-Truiden,1,1,Antwerp,Belgian Pro League
+Sint-Truiden,1,1,Gent,Belgian Pro League
+Sint-Truiden,1,2,Standard Liège,Belgian Pro League
+Sint-Truiden,2,1,Mechelen,Belgian Pro League
+Sint-Truiden,2,0,Westerlo,Belgian Pro League
+Sint-Truiden,1,4,Charleroi,Belgian Pro League
+Sint-Truiden,2,1,Oh Leuven,Belgian Pro League
+Sint-Truiden,3,3,Dender Eh,Belgian Pro League
+Sint-Truiden,1,1,Cercle Brugge,Belgian Pro League
+Sint-Truiden,4,2,Kortrijk,Belgian Pro League
+Sint-Truiden,2,0,Beerschot,Belgian Pro League
+Kortrijk,2,1,Genk,Belgian Pro League
+Kortrijk,0,3,Club Brugge,Belgian Pro League
+Kortrijk,1,2,Union Sg,Belgian Pro League
+Kortrijk,0,2,Anderlecht,Belgian Pro League
+Kortrijk,1,2,Antwerp,Belgian Pro League
+Kortrijk,0,1,Gent,Belgian Pro League
+Kortrijk,1,0,Standard Liège,Belgian Pro League
+Kortrijk,3,1,Mechelen,Belgian Pro League
+Kortrijk,1,2,Westerlo,Belgian Pro League
+Kortrijk,0,1,Charleroi,Belgian Pro League
+Kortrijk,2,0,Oh Leuven,Belgian Pro League
+Kortrijk,0,3,Dender Eh,Belgian Pro League
+Kortrijk,1,1,Cercle Brugge,Belgian Pro League
+Kortrijk,1,1,Sint-Truiden,Belgian Pro League
+Kortrijk,1,0,Beerschot,Belgian Pro League
+Beerschot,3,4,Genk,Belgian Pro League
+Beerschot,2,2,Club Brugge,Belgian Pro League
+Beerschot,0,4,Union Sg,Belgian Pro League
+Beerschot,2,1,Anderlecht,Belgian Pro League
+Beerschot,1,1,Antwerp,Belgian Pro League
+Beerschot,0,0,Gent,Belgian Pro League
+Beerschot,0,0,Standard Liège,Belgian Pro League
+Beerschot,1,0,Mechelen,Belgian Pro League
+Beerschot,1,2,Westerlo,Belgian Pro League
+Beerschot,1,1,Charleroi,Belgian Pro League
+Beerschot,0,0,Oh Leuven,Belgian Pro League
+Beerschot,1,2,Dender Eh,Belgian Pro League
+Beerschot,3,2,Cercle Brugge,Belgian Pro League
+Beerschot,0,3,Sint-Truiden,Belgian Pro League
+Beerschot,2,2,Kortrijk,Belgian Pro League
+América,3,0,Atlas,Liga MX
+América,1,0,Guadalajara,Liga MX
+América,2,1,Monterrey,Liga MX
+América,2,1,Pachuca,Liga MX
+América,0,1,Puebla,Liga MX
+América,3,1,Querétaro,Liga MX
+América,3,0,Santos Laguna,Liga MX
+América,0,1,Pumas Unam,Liga MX
+Atlas,1,1,Cruz Azul,Liga MX
+Atlas,0,0,Mazatlán,Liga MX
+Atlas,2,0,Pachuca,Liga MX
+Atlas,0,1,Querétaro,Liga MX
+Atlas,1,0,Santos Laguna,Liga MX
+Atlas,0,0,Tijuana,Liga MX
+Atlas,1,1,Tigres Uan,Liga MX
+Atlas,2,1,Pumas Unam,Liga MX
+Atlético San Luis,2,1,América,Liga MX
+Atlético San Luis,2,1,Atlas,Liga MX
+Atlético San Luis,3,1,Cruz Azul,Liga MX
+Atlético San Luis,1,0,Monterrey,Liga MX
+Atlético San Luis,2,0,Puebla,Liga MX
+Atlético San Luis,4,0,Querétaro,Liga MX
+Atlético San Luis,3,1,Santos Laguna,Liga MX
+Atlético San Luis,1,1,Tijuana,Liga MX
+Cruz Azul,4,1,América,Liga MX
+Cruz Azul,1,0,Guadalajara,Liga MX
+Cruz Azul,4,0,Juárez,Liga MX
+Cruz Azul,1,0,Mazatlán,Liga MX
+Cruz Azul,3,0,Necaxa,Liga MX
+Cruz Azul,2,0,Santos Laguna,Liga MX
+Cruz Azul,3,0,Tijuana,Liga MX
+Cruz Azul,1,1,Toluca,Liga MX
+Cruz Azul,1,1,Tigres Uan,Liga MX
+Guadalajara,2,3,Atlas,Liga MX
+Guadalajara,0,1,Atlético San Luis,Liga MX
+Guadalajara,5,0,Juárez,Liga MX
+Guadalajara,2,0,León,Liga MX
+Guadalajara,2,0,Mazatlán,Liga MX
+Guadalajara,1,1,Monterrey,Liga MX
+Guadalajara,3,2,Necaxa,Liga MX
+Guadalajara,0,0,Toluca,Liga MX
+Guadalajara,0,0,Pumas Unam,Liga MX
+Juárez,1,2,América,Liga MX
+Juárez,2,2,Atlas,Liga MX
+Juárez,2,4,Atlético San Luis,Liga MX
+Juárez,2,3,León,Liga MX
+Juárez,1,0,Mazatlán,Liga MX
+Juárez,1,1,Tijuana,Liga MX
+Juárez,0,1,Tigres Uan,Liga MX
+Juárez,1,2,Pumas Unam,Liga MX
+León,1,1,América,Liga MX
+León,0,0,Atlas,Liga MX
+León,1,0,Atlético San Luis,Liga MX
+León,1,2,Cruz Azul,Liga MX
+León,0,0,Mazatlán,Liga MX
+León,1,1,Necaxa,Liga MX
+León,0,0,Pachuca,Liga MX
+León,4,0,Querétaro,Liga MX
+León,1,1,Santos Laguna,Liga MX
+Mazatlán,0,5,América,Liga MX
+Mazatlán,2,2,Atlético San Luis,Liga MX
+Mazatlán,0,0,Necaxa,Liga MX
+Mazatlán,3,0,Pachuca,Liga MX
+Mazatlán,1,1,Puebla,Liga MX
+Mazatlán,2,2,Querétaro,Liga MX
+Mazatlán,2,0,Tigres Uan,Liga MX
+Mazatlán,0,1,Pumas Unam,Liga MX
+Monterrey,4,0,Atlas,Liga MX
+Monterrey,0,4,Cruz Azul,Liga MX
+Monterrey,3,2,Juárez,Liga MX
+Monterrey,2,1,León,Liga MX
+Monterrey,0,0,Mazatlán,Liga MX
+Monterrey,2,1,Querétaro,Liga MX
+Monterrey,1,2,Toluca,Liga MX
+Monterrey,4,2,Tigres Uan,Liga MX
+Monterrey,0,0,Pumas Unam,Liga MX
+Necaxa,1,1,América,Liga MX
+Necaxa,0,0,Atlas,Liga MX
+Necaxa,1,1,Atlético San Luis,Liga MX
+Necaxa,3,0,Juárez,Liga MX
+Necaxa,0,1,Monterrey,Liga MX
+Necaxa,4,1,Puebla,Liga MX
+Necaxa,1,2,Tijuana,Liga MX
+Necaxa,1,3,Toluca,Liga MX
+Necaxa,2,0,Pumas Unam,Liga MX
+Pachuca,2,0,Atlético San Luis,Liga MX
+Pachuca,2,4,Cruz Azul,Liga MX
+Pachuca,0,2,Guadalajara,Liga MX
+Pachuca,0,1,Juárez,Liga MX
+Pachuca,0,1,Monterrey,Liga MX
+Pachuca,6,2,Necaxa,Liga MX
+Pachuca,1,1,Querétaro,Liga MX
+Pachuca,2,2,Toluca,Liga MX
+Puebla,1,2,Atlas,Liga MX
+Puebla,1,2,Cruz Azul,Liga MX
+Puebla,1,0,Guadalajara,Liga MX
+Puebla,2,3,Juárez,Liga MX
+Puebla,2,2,León,Liga MX
+Puebla,1,2,Monterrey,Liga MX
+Puebla,2,3,Pachuca,Liga MX
+Puebla,2,1,Querétaro,Liga MX
+Puebla,1,0,Santos Laguna,Liga MX
+Querétaro,0,2,Cruz Azul,Liga MX
+Querétaro,0,2,Guadalajara,Liga MX
+Querétaro,1,2,Juárez,Liga MX
+Querétaro,0,0,Necaxa,Liga MX
+Querétaro,3,2,Santos Laguna,Liga MX
+Querétaro,1,2,Tijuana,Liga MX
+Querétaro,0,1,Toluca,Liga MX
+Querétaro,1,0,Tigres Uan,Liga MX
+Santos Laguna,0,2,Guadalajara,Liga MX
+Santos Laguna,0,2,Juárez,Liga MX
+Santos Laguna,0,0,Mazatlán,Liga MX
+Santos Laguna,0,2,Monterrey,Liga MX
+Santos Laguna,3,2,Necaxa,Liga MX
+Santos Laguna,1,1,Pachuca,Liga MX
+Santos Laguna,2,0,Toluca,Liga MX
+Santos Laguna,0,3,Tigres Uan,Liga MX
+Santos Laguna,1,1,Pumas Unam,Liga MX
+Tijuana,2,2,América,Liga MX
+Tijuana,4,2,Guadalajara,Liga MX
+Tijuana,2,1,León,Liga MX
+Tijuana,1,0,Mazatlán,Liga MX
+Tijuana,2,2,Monterrey,Liga MX
+Tijuana,2,1,Pachuca,Liga MX
+Tijuana,2,1,Puebla,Liga MX
+Tijuana,3,1,Santos Laguna,Liga MX
+Tijuana,0,3,Tigres Uan,Liga MX
+Toluca,4,0,América,Liga MX
+Toluca,4,1,Atlas,Liga MX
+Toluca,2,1,Atlético San Luis,Liga MX
+Toluca,3,2,Juárez,Liga MX
+Toluca,2,2,León,Liga MX
+Toluca,3,0,Mazatlán,Liga MX
+Toluca,5,0,Puebla,Liga MX
+Toluca,4,0,Tijuana,Liga MX
+Toluca,1,1,Pumas Unam,Liga MX
+Tigres Uan,1,0,América,Liga MX
+Tigres Uan,1,0,Atlético San Luis,Liga MX
+Tigres Uan,1,1,Guadalajara,Liga MX
+Tigres Uan,2,2,León,Liga MX
+Tigres Uan,1,0,Necaxa,Liga MX
+Tigres Uan,2,1,Pachuca,Liga MX
+Tigres Uan,1,0,Puebla,Liga MX
+Tigres Uan,2,1,Toluca,Liga MX
+Pumas Unam,3,0,Atlético San Luis,Liga MX
+Pumas Unam,0,2,Cruz Azul,Liga MX
+Pumas Unam,4,1,León,Liga MX
+Pumas Unam,2,0,Pachuca,Liga MX
+Pumas Unam,1,0,Puebla,Liga MX
+Pumas Unam,2,0,Querétaro,Liga MX
+Pumas Unam,1,0,Tijuana,Liga MX
+Pumas Unam,1,3,Tigres Uan,Liga MX
+Aso Chlef,1,1,Cr Belouizdad,Algerian Ligue Pro
+Aso Chlef,0,0,Cs Constantine,Algerian Ligue Pro
+Aso Chlef,2,0,Es Mostaganem,Algerian Ligue Pro
+Aso Chlef,0,1,Es Sétif,Algerian Ligue Pro
+Aso Chlef,1,0,Js Kabylie,Algerian Ligue Pro
+Aso Chlef,1,2,Js Saoura,Algerian Ligue Pro
+Aso Chlef,0,0,Mc Alger,Algerian Ligue Pro
+Aso Chlef,2,0,Mc El Bayadh,Algerian Ligue Pro
+Aso Chlef,1,0,Mc Oran,Algerian Ligue Pro
+Aso Chlef,2,2,Nc Magra,Algerian Ligue Pro
+Aso Chlef,0,0,Olympique Akbou,Algerian Ligue Pro
+Aso Chlef,2,0,Paradou Ac,Algerian Ligue Pro
+Aso Chlef,1,1,Us Biskra,Algerian Ligue Pro
+Aso Chlef,0,0,Usm Alger,Algerian Ligue Pro
+Aso Chlef,1,1,Usm Khenchela,Algerian Ligue Pro
+Cr Belouizdad,2,0,Aso Chlef,Algerian Ligue Pro
+Cr Belouizdad,0,2,Cs Constantine,Algerian Ligue Pro
+Cr Belouizdad,3,2,Es Mostaganem,Algerian Ligue Pro
+Cr Belouizdad,0,0,Es Sétif,Algerian Ligue Pro
+Cr Belouizdad,1,1,Js Kabylie,Algerian Ligue Pro
+Cr Belouizdad,3,0,Js Saoura,Algerian Ligue Pro
+Cr Belouizdad,1,1,Mc Alger,Algerian Ligue Pro
+Cr Belouizdad,2,3,Mc El Bayadh,Algerian Ligue Pro
+Cr Belouizdad,2,0,Mc Oran,Algerian Ligue Pro
+Cr Belouizdad,4,0,Nc Magra,Algerian Ligue Pro
+Cr Belouizdad,1,0,Olympique Akbou,Algerian Ligue Pro
+Cr Belouizdad,2,1,Paradou Ac,Algerian Ligue Pro
+Cr Belouizdad,2,0,Us Biskra,Algerian Ligue Pro
+Cr Belouizdad,1,1,Usm Alger,Algerian Ligue Pro
+Cr Belouizdad,3,0,Usm Khenchela,Algerian Ligue Pro
+Cs Constantine,2,2,Aso Chlef,Algerian Ligue Pro
+Cs Constantine,0,2,Cr Belouizdad,Algerian Ligue Pro
+Cs Constantine,0,0,Es Mostaganem,Algerian Ligue Pro
+Cs Constantine,2,1,Es Sétif,Algerian Ligue Pro
+Cs Constantine,1,1,Js Kabylie,Algerian Ligue Pro
+Cs Constantine,2,2,Js Saoura,Algerian Ligue Pro
+Cs Constantine,0,0,Mc Alger,Algerian Ligue Pro
+Cs Constantine,0,1,Mc El Bayadh,Algerian Ligue Pro
+Cs Constantine,2,2,Mc Oran,Algerian Ligue Pro
+Cs Constantine,0,0,Nc Magra,Algerian Ligue Pro
+Cs Constantine,2,1,Olympique Akbou,Algerian Ligue Pro
+Cs Constantine,2,1,Paradou Ac,Algerian Ligue Pro
+Cs Constantine,3,0,Us Biskra,Algerian Ligue Pro
+Cs Constantine,1,0,Usm Alger,Algerian Ligue Pro
+Cs Constantine,2,1,Usm Khenchela,Algerian Ligue Pro
+Es Mostaganem,1,0,Aso Chlef,Algerian Ligue Pro
+Es Mostaganem,0,2,Cr Belouizdad,Algerian Ligue Pro
+Es Mostaganem,0,0,Cs Constantine,Algerian Ligue Pro
+Es Mostaganem,1,0,Es Sétif,Algerian Ligue Pro
+Es Mostaganem,0,0,Js Kabylie,Algerian Ligue Pro
+Es Mostaganem,1,1,Js Saoura,Algerian Ligue Pro
+Es Mostaganem,1,1,Mc Alger,Algerian Ligue Pro
+Es Mostaganem,0,0,Mc El Bayadh,Algerian Ligue Pro
+Es Mostaganem,2,1,Mc Oran,Algerian Ligue Pro
+Es Mostaganem,2,1,Nc Magra,Algerian Ligue Pro
+Es Mostaganem,1,1,Olympique Akbou,Algerian Ligue Pro
+Es Mostaganem,0,2,Paradou Ac,Algerian Ligue Pro
+Es Mostaganem,1,0,Us Biskra,Algerian Ligue Pro
+Es Mostaganem,0,1,Usm Alger,Algerian Ligue Pro
+Es Mostaganem,2,0,Usm Khenchela,Algerian Ligue Pro
+Es Sétif,1,0,Aso Chlef,Algerian Ligue Pro
+Es Sétif,1,0,Cr Belouizdad,Algerian Ligue Pro
+Es Sétif,0,1,Cs Constantine,Algerian Ligue Pro
+Es Sétif,1,0,Es Mostaganem,Algerian Ligue Pro
+Es Sétif,2,2,Js Kabylie,Algerian Ligue Pro
+Es Sétif,1,0,Js Saoura,Algerian Ligue Pro
+Es Sétif,0,0,Mc Alger,Algerian Ligue Pro
+Es Sétif,1,0,Mc El Bayadh,Algerian Ligue Pro
+Es Sétif,1,0,Mc Oran,Algerian Ligue Pro
+Es Sétif,0,0,Nc Magra,Algerian Ligue Pro
+Es Sétif,1,0,Olympique Akbou,Algerian Ligue Pro
+Es Sétif,1,2,Paradou Ac,Algerian Ligue Pro
+Es Sétif,1,0,Us Biskra,Algerian Ligue Pro
+Es Sétif,1,1,Usm Alger,Algerian Ligue Pro
+Es Sétif,0,1,Usm Khenchela,Algerian Ligue Pro
+Js Kabylie,1,0,Aso Chlef,Algerian Ligue Pro
+Js Kabylie,3,2,Cr Belouizdad,Algerian Ligue Pro
+Js Kabylie,2,3,Cs Constantine,Algerian Ligue Pro
+Js Kabylie,2,1,Es Mostaganem,Algerian Ligue Pro
+Js Kabylie,2,0,Es Sétif,Algerian Ligue Pro
+Js Kabylie,1,2,Js Saoura,Algerian Ligue Pro
+Js Kabylie,1,2,Mc Alger,Algerian Ligue Pro
+Js Kabylie,3,0,Mc El Bayadh,Algerian Ligue Pro
+Js Kabylie,2,1,Mc Oran,Algerian Ligue Pro
+Js Kabylie,2,1,Nc Magra,Algerian Ligue Pro
+Js Kabylie,2,1,Olympique Akbou,Algerian Ligue Pro
+Js Kabylie,2,1,Paradou Ac,Algerian Ligue Pro
+Js Kabylie,0,0,Us Biskra,Algerian Ligue Pro
+Js Kabylie,0,0,Usm Alger,Algerian Ligue Pro
+Js Kabylie,1,0,Usm Khenchela,Algerian Ligue Pro
+Js Saoura,1,1,Aso Chlef,Algerian Ligue Pro
+Js Saoura,1,3,Cr Belouizdad,Algerian Ligue Pro
+Js Saoura,2,0,Cs Constantine,Algerian Ligue Pro
+Js Saoura,0,0,Es Mostaganem,Algerian Ligue Pro
+Js Saoura,3,2,Es Sétif,Algerian Ligue Pro
+Js Saoura,1,1,Js Kabylie,Algerian Ligue Pro
+Js Saoura,0,0,Mc Alger,Algerian Ligue Pro
+Js Saoura,1,0,Mc El Bayadh,Algerian Ligue Pro
+Js Saoura,2,0,Mc Oran,Algerian Ligue Pro
+Js Saoura,1,0,Nc Magra,Algerian Ligue Pro
+Js Saoura,2,1,Olympique Akbou,Algerian Ligue Pro
+Js Saoura,3,2,Paradou Ac,Algerian Ligue Pro
+Js Saoura,2,0,Us Biskra,Algerian Ligue Pro
+Js Saoura,2,1,Usm Alger,Algerian Ligue Pro
+Js Saoura,1,1,Usm Khenchela,Algerian Ligue Pro
+Mc Alger,0,0,Aso Chlef,Algerian Ligue Pro
+Mc Alger,1,3,Cr Belouizdad,Algerian Ligue Pro
+Mc Alger,2,1,Cs Constantine,Algerian Ligue Pro
+Mc Alger,5,2,Es Mostaganem,Algerian Ligue Pro
+Mc Alger,4,1,Es Sétif,Algerian Ligue Pro
+Mc Alger,3,2,Js Kabylie,Algerian Ligue Pro
+Mc Alger,2,0,Js Saoura,Algerian Ligue Pro
+Mc Alger,0,0,Mc El Bayadh,Algerian Ligue Pro
+Mc Alger,1,0,Mc Oran,Algerian Ligue Pro
+Mc Alger,0,0,Nc Magra,Algerian Ligue Pro
+Mc Alger,0,0,Olympique Akbou,Algerian Ligue Pro
+Mc Alger,1,1,Paradou Ac,Algerian Ligue Pro
+Mc Alger,0,0,Us Biskra,Algerian Ligue Pro
+Mc Alger,1,0,Usm Alger,Algerian Ligue Pro
+Mc Alger,2,2,Usm Khenchela,Algerian Ligue Pro
+Mc El Bayadh,2,1,Aso Chlef,Algerian Ligue Pro
+Mc El Bayadh,0,0,Cr Belouizdad,Algerian Ligue Pro
+Mc El Bayadh,1,1,Cs Constantine,Algerian Ligue Pro
+Mc El Bayadh,1,1,Es Mostaganem,Algerian Ligue Pro
+Mc El Bayadh,1,0,Es Sétif,Algerian Ligue Pro
+Mc El Bayadh,1,2,Js Kabylie,Algerian Ligue Pro
+Mc El Bayadh,1,0,Js Saoura,Algerian Ligue Pro
+Mc El Bayadh,0,1,Mc Alger,Algerian Ligue Pro
+Mc El Bayadh,1,0,Mc Oran,Algerian Ligue Pro
+Mc El Bayadh,4,0,Nc Magra,Algerian Ligue Pro
+Mc El Bayadh,0,1,Olympique Akbou,Algerian Ligue Pro
+Mc El Bayadh,1,1,Paradou Ac,Algerian Ligue Pro
+Mc El Bayadh,0,1,Us Biskra,Algerian Ligue Pro
+Mc El Bayadh,2,1,Usm Alger,Algerian Ligue Pro
+Mc El Bayadh,1,2,Usm Khenchela,Algerian Ligue Pro
+Mc Oran,0,0,Aso Chlef,Algerian Ligue Pro
+Mc Oran,1,2,Cr Belouizdad,Algerian Ligue Pro
+Mc Oran,1,0,Cs Constantine,Algerian Ligue Pro
+Mc Oran,1,0,Es Mostaganem,Algerian Ligue Pro
+Mc Oran,1,0,Es Sétif,Algerian Ligue Pro
+Mc Oran,2,0,Js Kabylie,Algerian Ligue Pro
+Mc Oran,2,0,Js Saoura,Algerian Ligue Pro
+Mc Oran,0,2,Mc Alger,Algerian Ligue Pro
+Mc Oran,3,2,Mc El Bayadh,Algerian Ligue Pro
+Mc Oran,2,1,Nc Magra,Algerian Ligue Pro
+Mc Oran,1,0,Olympique Akbou,Algerian Ligue Pro
+Mc Oran,2,0,Paradou Ac,Algerian Ligue Pro
+Mc Oran,1,0,Us Biskra,Algerian Ligue Pro
+Mc Oran,4,0,Usm Alger,Algerian Ligue Pro
+Mc Oran,0,0,Usm Khenchela,Algerian Ligue Pro
+Nc Magra,2,0,Aso Chlef,Algerian Ligue Pro
+Nc Magra,1,0,Cr Belouizdad,Algerian Ligue Pro
+Nc Magra,2,1,Cs Constantine,Algerian Ligue Pro
+Nc Magra,1,0,Es Mostaganem,Algerian Ligue Pro
+Nc Magra,0,0,Es Sétif,Algerian Ligue Pro
+Nc Magra,1,3,Js Kabylie,Algerian Ligue Pro
+Nc Magra,2,0,Js Saoura,Algerian Ligue Pro
+Nc Magra,1,2,Mc Alger,Algerian Ligue Pro
+Nc Magra,0,0,Mc El Bayadh,Algerian Ligue Pro
+Nc Magra,2,1,Mc Oran,Algerian Ligue Pro
+Nc Magra,1,1,Olympique Akbou,Algerian Ligue Pro
+Nc Magra,1,1,Paradou Ac,Algerian Ligue Pro
+Nc Magra,2,2,Us Biskra,Algerian Ligue Pro
+Nc Magra,0,0,Usm Alger,Algerian Ligue Pro
+Nc Magra,2,0,Usm Khenchela,Algerian Ligue Pro
+Olympique Akbou,0,0,Aso Chlef,Algerian Ligue Pro
+Olympique Akbou,0,0,Cr Belouizdad,Algerian Ligue Pro
+Olympique Akbou,0,0,Cs Constantine,Algerian Ligue Pro
+Olympique Akbou,1,2,Es Mostaganem,Algerian Ligue Pro
+Olympique Akbou,0,1,Es Sétif,Algerian Ligue Pro
+Olympique Akbou,0,0,Js Kabylie,Algerian Ligue Pro
+Olympique Akbou,2,1,Js Saoura,Algerian Ligue Pro
+Olympique Akbou,1,0,Mc Alger,Algerian Ligue Pro
+Olympique Akbou,0,1,Mc El Bayadh,Algerian Ligue Pro
+Olympique Akbou,3,1,Mc Oran,Algerian Ligue Pro
+Olympique Akbou,1,0,Nc Magra,Algerian Ligue Pro
+Olympique Akbou,1,2,Paradou Ac,Algerian Ligue Pro
+Olympique Akbou,2,0,Us Biskra,Algerian Ligue Pro
+Olympique Akbou,0,0,Usm Alger,Algerian Ligue Pro
+Olympique Akbou,2,1,Usm Khenchela,Algerian Ligue Pro
+Paradou Ac,2,0,Aso Chlef,Algerian Ligue Pro
+Paradou Ac,1,2,Cr Belouizdad,Algerian Ligue Pro
+Paradou Ac,2,0,Cs Constantine,Algerian Ligue Pro
+Paradou Ac,1,3,Es Mostaganem,Algerian Ligue Pro
+Paradou Ac,0,0,Es Sétif,Algerian Ligue Pro
+Paradou Ac,0,3,Js Kabylie,Algerian Ligue Pro
+Paradou Ac,2,0,Js Saoura,Algerian Ligue Pro
+Paradou Ac,1,3,Mc Alger,Algerian Ligue Pro
+Paradou Ac,0,0,Mc El Bayadh,Algerian Ligue Pro
+Paradou Ac,2,2,Mc Oran,Algerian Ligue Pro
+Paradou Ac,2,0,Nc Magra,Algerian Ligue Pro
+Paradou Ac,1,3,Olympique Akbou,Algerian Ligue Pro
+Paradou Ac,2,1,Us Biskra,Algerian Ligue Pro
+Paradou Ac,3,1,Usm Alger,Algerian Ligue Pro
+Paradou Ac,4,0,Usm Khenchela,Algerian Ligue Pro
+Us Biskra,1,2,Aso Chlef,Algerian Ligue Pro
+Us Biskra,0,0,Cr Belouizdad,Algerian Ligue Pro
+Us Biskra,1,1,Cs Constantine,Algerian Ligue Pro
+Us Biskra,0,0,Es Mostaganem,Algerian Ligue Pro
+Us Biskra,0,0,Es Sétif,Algerian Ligue Pro
+Us Biskra,0,1,Js Kabylie,Algerian Ligue Pro
+Us Biskra,2,1,Js Saoura,Algerian Ligue Pro
+Us Biskra,0,1,Mc Alger,Algerian Ligue Pro
+Us Biskra,0,0,Mc El Bayadh,Algerian Ligue Pro
+Us Biskra,0,2,Mc Oran,Algerian Ligue Pro
+Us Biskra,1,0,Nc Magra,Algerian Ligue Pro
+Us Biskra,0,1,Olympique Akbou,Algerian Ligue Pro
+Us Biskra,0,1,Paradou Ac,Algerian Ligue Pro
+Us Biskra,0,0,Usm Alger,Algerian Ligue Pro
+Us Biskra,1,2,Usm Khenchela,Algerian Ligue Pro
+Usm Alger,1,2,Aso Chlef,Algerian Ligue Pro
+Usm Alger,0,0,Cr Belouizdad,Algerian Ligue Pro
+Usm Alger,2,1,Cs Constantine,Algerian Ligue Pro
+Usm Alger,1,0,Es Mostaganem,Algerian Ligue Pro
+Usm Alger,1,0,Es Sétif,Algerian Ligue Pro
+Usm Alger,0,1,Js Kabylie,Algerian Ligue Pro
+Usm Alger,2,0,Js Saoura,Algerian Ligue Pro
+Usm Alger,0,3,Mc Alger,Algerian Ligue Pro
+Usm Alger,1,0,Mc El Bayadh,Algerian Ligue Pro
+Usm Alger,3,0,Mc Oran,Algerian Ligue Pro
+Usm Alger,2,0,Nc Magra,Algerian Ligue Pro
+Usm Alger,1,1,Olympique Akbou,Algerian Ligue Pro
+Usm Alger,1,1,Paradou Ac,Algerian Ligue Pro
+Usm Alger,2,1,Us Biskra,Algerian Ligue Pro
+Usm Alger,3,0,Usm Khenchela,Algerian Ligue Pro
+Usm Khenchela,3,2,Aso Chlef,Algerian Ligue Pro
+Usm Khenchela,0,0,Cr Belouizdad,Algerian Ligue Pro
+Usm Khenchela,1,0,Cs Constantine,Algerian Ligue Pro
+Usm Khenchela,2,0,Es Mostaganem,Algerian Ligue Pro
+Usm Khenchela,2,3,Es Sétif,Algerian Ligue Pro
+Usm Khenchela,0,1,Js Kabylie,Algerian Ligue Pro
+Usm Khenchela,1,3,Js Saoura,Algerian Ligue Pro
+Usm Khenchela,0,1,Mc Alger,Algerian Ligue Pro
+Usm Khenchela,1,0,Mc El Bayadh,Algerian Ligue Pro
+Usm Khenchela,2,1,Mc Oran,Algerian Ligue Pro
+Usm Khenchela,1,0,Nc Magra,Algerian Ligue Pro
+Usm Khenchela,1,0,Olympique Akbou,Algerian Ligue Pro
+Usm Khenchela,2,2,Paradou Ac,Algerian Ligue Pro
+Usm Khenchela,0,0,Us Biskra,Algerian Ligue Pro
+Usm Khenchela,1,0,Usm Alger,Algerian Ligue Pro
