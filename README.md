@@ -1,0 +1,1 @@
+# predworldcup2026
